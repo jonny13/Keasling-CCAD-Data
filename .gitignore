@@ -1,0 +1,4 @@
+extracted_pdb_files/
+split_pdb_output/
+__pycache__/
+*.pdb
