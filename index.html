@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Structure Viewer – JSON Alignment Loader</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/ngl@2.0.0-dev.38/dist/ngl.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: "Inter", sans-serif; }
+    .seq { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 13px; }
+    .cell { display:inline-block; width: 1.1em; text-align: center; cursor:pointer; user-select:none; }
+    .cell.sel { outline: 1px solid #111; }
+    .row { white-space: nowrap; overflow-x: auto; }
+    .label { width: 340px; display:inline-block; overflow:hidden; text-overflow:ellipsis; vertical-align:top; font-weight:700; }
+    .gridline { border-top: 1px solid #e5e7eb; padding-top: 6px; margin-top: 6px; }
+    .index { width: 36px; display:inline-block; text-align:right; color:#6b7280; }
+    .score-cell { font-size: 10px; color: #374151; }
+    #tree-container ul { padding-left: 1.25rem; }
+    #tree-container li { list-style-type: none; }
+    #tree-container .tree-node { cursor: pointer; }
+    #tree-container .tree-node:hover { text-decoration: underline; }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <div class="max-w-screen-2xl mx-auto p-4 space-y-4">
+    <h1 class="text-2xl font-bold">Structure Viewer – JSON Alignment Loader</h1>
+
+    <div class="bg-white rounded-lg shadow p-4 flex flex-wrap items-center gap-3">
+      <div class="flex-1 min-w-[250px]">
+        <label class="block text-sm font-medium">1. Select Alignment JSON</label>
+        <input type="file" id="json-file-input" accept=".json" class="block text-sm mt-1" />
+      </div>
+      <div class="flex-1 min-w-[250px]">
+        <label class="block text-sm font-medium">2. Select PDB Files</label>
+        <input type="file" id="pdb-file-input" multiple accept=".pdb,.cif" webkitdirectory directory class="block text-sm mt-1" />
+      </div>
+      <div class="ml-auto flex items-center gap-2">
+        <button id="btn-load-align" class="px-3 py-2 bg-green-600 text-white rounded">Load & Align</button>
+        <button id="btn-recenter" class="px-3 py-2 bg-blue-100 text-blue-800 rounded">Recenter</button>
+        <button id="btn-clear-all" class="px-3 py-2 bg-gray-100 rounded">Clear All</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+      <div class="lg-col-span-2 bg-black rounded-lg h-[60vh] relative">
+        <div id="viewport" class="absolute inset-0"></div>
+      </div>
+      <div class="bg-white rounded-lg shadow p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-semibold">Aligned Sequences</h2>
+          <button id="btn-clear-selection" class="px-2 py-1 text-sm bg-gray-200 rounded">Clear Selection</button>
+        </div>
+        <div class="space-y-2">
+          <h3 class="font-semibold text-sm">Phylogenetic Tree</h3>
+          <div id="tree-container" class="flex flex-wrap gap-x-3 gap-y-1 text-sm font-mono"></div>
+        </div>
+        <div class="gridline"></div>
+        <div class="flex items-end gap-4">
+          <div class="flex-1">
+            <label class="block text-sm font-medium">Selected Alignment Positions</label>
+            <input id="ranges-input" class="w-full border rounded p-2 text-sm font-mono" placeholder="e.g., 1-50, 75-80" />
+          </div>
+          <div class="flex-shrink-0">
+            <label class="block text-sm font-medium">Score Cutoff</label>
+            <div class="flex items-center gap-2">
+              <input id="score-cutoff-input" type="number" class="w-24 border rounded p-2 text-sm" placeholder="e.g., 90" />
+              <button id="btn-select-by-score" class="px-3 py-2 text-sm bg-blue-100 text-blue-800 rounded">Select ≥</button>
+            </div>
+          </div>
+        </div>
+        <p class="text-xs text-gray-500 -mt-1">Double-click to start, drag to adjust, single-click to end. Selects by alignment column.</p>
+        <div id="align-container" class="space-y-3"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- All logic lives in app.js so you only edit one file going forward -->
+  <script src="app.js"></script>
+</body>
+</html>
