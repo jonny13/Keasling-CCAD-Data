@@ -1,4 +1,11 @@
 extracted_pdb_files/
 split_pdb_output/
 __pycache__/
+chainA_alignments_json/
+chainA_alignments_pdbs/
+data/
+foldmason_by_domain_architecture/
+OpenFoldStructures/
+pdb_by_domain_architecture/
+pdbs/
 *.pdb
