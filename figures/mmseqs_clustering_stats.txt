@@ -1,0 +1,12 @@
+50% minimum sequence identity, 70% coverage. 
+
+Two sequences only cluster together if 
+their aligned region is at least 50% identical (same amino acid at that position).
+The aligned part must cover at least 70% of both sequences 
+(by default MMseqs2 uses “coverage of query and target”).
+
+Total sequences: 1611
+Number of clusters: 186
+Singletons (cluster size 1): 86
+Mean cluster size: 8.66
+Max cluster size: 395
