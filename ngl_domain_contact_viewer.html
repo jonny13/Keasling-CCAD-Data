@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGL Protein Domain + Contacts Viewer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/ngl@2.0.0-dev.38/dist/ngl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    #viewport { width: 100%; height: 72vh; background: #fff; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .legend-swatch { width: 14px; height: 14px; border-radius: 4px; border: 1px solid rgba(0,0,0,0.15); }
+    .boundary-chip { font-size: 11px; line-height: 1.2; }
+    .status-good { color: #166534; }
+    .status-warn { color: #92400e; }
+    .status-bad  { color: #991b1b; }
+    .domain-row:hover { background: #f8fafc; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <div class="max-w-screen-2xl mx-auto p-4 space-y-4">
+    <div class="flex items-start justify-between gap-4 flex-wrap">
+      <div>
+        <h1 class="text-2xl font-bold">Protein Domain + Contacts Viewer</h1>
+        <p class="text-sm text-slate-600 mt-1">
+          Load a PDB/mmCIF, a domain annotations CSV with <span class="mono">pdb_filename</span> and
+          <span class="mono">fragment_domain_annotations_parsed</span>, and a contacts CSV with <span class="mono">residue_idx_1,residue_idx_2</span>.
+        </p>
+      </div>
+      <div id="status" class="text-sm px-3 py-2 rounded-lg bg-white border border-slate-200 shadow-sm">Ready.</div>
+    </div>
+
+    <div class="grid grid-cols-1 xl:grid-cols-4 gap-4">
+      <div class="xl:col-span-3 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div id="viewport"></div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 space-y-4">
+        <div class="space-y-3">
+          <div>
+            <label class="block text-sm font-medium">1. Structure file</label>
+            <input id="structure-file" type="file" accept=".pdb,.cif,.mmcif" class="block mt-1 text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">2. Domain annotations CSV</label>
+            <input id="domain-csv-file" type="file" accept=".csv,.txt" class="block mt-1 text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">3. Contacts CSV</label>
+            <input id="csv-file" type="file" accept=".csv,.txt" class="block mt-1 text-sm" />
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <button id="load-btn" class="px-3 py-2 rounded-lg bg-sky-600 text-white text-sm font-medium">Load Viewer</button>
+            <button id="example-btn" class="px-3 py-2 rounded-lg bg-slate-100 text-slate-800 text-sm font-medium">Load Example</button>
+            <button id="reset-view-btn" class="px-3 py-2 rounded-lg bg-slate-100 text-slate-800 text-sm font-medium">Recenter</button>
+            <button id="clear-btn" class="px-3 py-2 rounded-lg bg-slate-100 text-slate-800 text-sm font-medium">Clear</button>
+          </div>
+        </div>
+
+        <div class="border-t border-slate-200 pt-4 space-y-3">
+          <div>
+            <label class="block text-sm font-medium">Residue index selection</label>
+            <div class="flex gap-2 mt-1">
+              <input id="residue-input" type="number" min="1" step="1" placeholder="e.g. 1685" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+              <button id="apply-contact-btn" class="px-3 py-2 rounded-lg bg-emerald-600 text-white text-sm font-medium">Apply</button>
+            </div>
+            <p class="text-xs text-slate-500 mt-1">Selected residue(s) turn magenta; contact partner residues turn lime. Domain colors remain distinct.</p>
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Chain</label>
+            <select id="chain-select" class="w-full mt-1 border border-slate-300 rounded-lg px-3 py-2 text-sm">
+              <option value="">All chains</option>
+            </select>
+          </div>
+          <div class="flex gap-2 flex-wrap">
+            <button id="clear-contact-btn" class="px-3 py-2 rounded-lg bg-slate-100 text-slate-800 text-sm font-medium">Clear Contacts</button>
+            <button id="toggle-labels-btn" class="px-3 py-2 rounded-lg bg-slate-100 text-slate-800 text-sm font-medium">Hide Labels</button>
+          </div>
+        </div>
+
+        <div class="border-t border-slate-200 pt-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">Domain legend</h2>
+            <span id="domain-count" class="text-xs text-slate-500">0 domains</span>
+          </div>
+          <div id="domain-legend" class="space-y-1"></div>
+        </div>
+
+        <div class="border-t border-slate-200 pt-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="font-semibold">Contact summary</h2>
+            <span id="contact-count" class="text-xs text-slate-500">0 pairs</span>
+          </div>
+          <div id="contact-summary" class="text-sm text-slate-600">No contact residue selected.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DOMAIN_PALETTE = [
+      '#2563eb', '#ea580c', '#7c3aed', '#0f766e', '#dc2626', '#0891b2', '#65a30d', '#c026d3', '#9333ea', '#b45309',
+      '#1d4ed8', '#be123c', '#0d9488', '#4f46e5'
+    ];
+    const CONTACT_SELECTED_COLOR = '#ec4899';
+    const CONTACT_PARTNER_COLOR = '#84cc16';
+    const BOUNDARY_COLOR = '#111827';
+    const EXAMPLE_FILES = {
+      structure: 'extracted_pdb_files/fold_bgc0000001p1_abyb1_singlemodule_m0_core_model_0.pdb',
+      domainCsv: 'fragments_for_splitting_COREONLY.csv',
+      contacts: 'contact_lists_any_atom_5A/fold_BGC0000001p1_abyB1_SingleModule_M0_Core_model_0_contacts.csv',
+    };
+
+    const state = {
+      stage: null,
+      structureComponent: null,
+      domains: [],
+      contacts: [],
+      contactMap: new Map(),
+      residueNumbers: [],
+      residueToChainMap: new Map(),
+      residueLabelComponent: null,
+      domainLabelComponents: [],
+      labelsVisible: true,
+      loadedStructureName: '',
+    };
+
+    const ui = {
+      structureFile: document.getElementById('structure-file'),
+      domainCsvFile: document.getElementById('domain-csv-file'),
+      csvFile: document.getElementById('csv-file'),
+      loadBtn: document.getElementById('load-btn'),
+      exampleBtn: document.getElementById('example-btn'),
+      resetViewBtn: document.getElementById('reset-view-btn'),
+      clearBtn: document.getElementById('clear-btn'),
+      residueInput: document.getElementById('residue-input'),
+      applyContactBtn: document.getElementById('apply-contact-btn'),
+      clearContactBtn: document.getElementById('clear-contact-btn'),
+      chainSelect: document.getElementById('chain-select'),
+      toggleLabelsBtn: document.getElementById('toggle-labels-btn'),
+      status: document.getElementById('status'),
+      domainLegend: document.getElementById('domain-legend'),
+      domainCount: document.getElementById('domain-count'),
+      contactCount: document.getElementById('contact-count'),
+      contactSummary: document.getElementById('contact-summary'),
+    };
+
+    function setStatus(message, kind='good') {
+      ui.status.textContent = message;
+      ui.status.className = 'text-sm px-3 py-2 rounded-lg bg-white border border-slate-200 shadow-sm';
+      ui.status.classList.add(kind === 'good' ? 'status-good' : kind === 'warn' ? 'status-warn' : 'status-bad');
+    }
+
+    function ensureStage() {
+      if (!state.stage) {
+        state.stage = new NGL.Stage('viewport', { backgroundColor: 'white' });
+        window.addEventListener('resize', () => state.stage.handleResize());
+      }
+    }
+
+    function clearViewer() {
+      if (state.stage) state.stage.removeAllComponents();
+      state.structureComponent = null;
+      state.domains = [];
+      state.contacts = [];
+      state.contactMap = new Map();
+      state.residueNumbers = [];
+      state.residueToChainMap = new Map();
+      state.domainLabelComponents = [];
+      state.residueLabelComponent = null;
+      state.loadedStructureName = '';
+      ui.domainLegend.innerHTML = '';
+      ui.domainCount.textContent = '0 domains';
+      ui.contactCount.textContent = '0 pairs';
+      ui.contactSummary.textContent = 'No contact residue selected.';
+      ui.chainSelect.innerHTML = '<option value="">All chains</option>';
+      ui.residueInput.value = '';
+      setStatus('Cleared.', 'good');
+    }
+
+    function getFileExt(name) {
+      const lower = name.toLowerCase();
+      if (lower.endsWith('.cif') || lower.endsWith('.mmcif')) return 'cif';
+      return 'pdb';
+    }
+
+    async function parseDomainCSVFile(file, structureFilename) {
+      const text = await file.text();
+      return parseDomainCSVText(text, structureFilename);
+    }
+
+    function parseDomainCSVText(text, structureFilename) {
+      const result = Papa.parse(text, { header: true, skipEmptyLines: true, dynamicTyping: false });
+      if (result.errors?.length) {
+        throw new Error(result.errors[0].message || 'Failed to parse domain annotations CSV.');
+      }
+
+      const fields = result.meta?.fields || [];
+      if (!fields.includes('pdb_filename')) {
+        throw new Error('Domain annotations CSV must include a pdb_filename column.');
+      }
+      if (!fields.includes('fragment_domain_annotations_parsed')) {
+        throw new Error('Domain annotations CSV must include a fragment_domain_annotations_parsed column.');
+      }
+
+      const targetFilename = normalizeFilename(structureFilename);
+      const exactMatch = result.data.find(row => normalizeFilename(row.pdb_filename) === targetFilename);
+      const fallbackMatch = result.data.find(row => normalizeFilename(row.pdb_filename).toLowerCase() === targetFilename.toLowerCase());
+      const matchingRow = exactMatch || fallbackMatch;
+
+      if (!matchingRow) {
+        const examples = result.data
+          .map(row => normalizeFilename(row.pdb_filename))
+          .filter(Boolean)
+          .slice(0, 5)
+          .join(', ');
+        const suffix = examples ? ` Examples from CSV: ${examples}.` : '';
+        throw new Error(`No domain annotation row found where pdb_filename matches ${structureFilename}.${suffix}`);
+      }
+
+      return parsePythonLikeDomainString(matchingRow.fragment_domain_annotations_parsed);
+    }
+
+    function normalizeFilename(value) {
+      return String(value ?? '').trim().split(/[\\/]/).pop();
+    }
+
+    function parsePythonLikeDomainString(value) {
+      const raw = String(value ?? '').trim();
+      if (!raw) {
+        throw new Error('fragment_domain_annotations_parsed is empty for the matching PDB.');
+      }
+      const normalized = raw
+        .replace(/'/g, '"')
+        .replace(/\bNone\b/g, 'null')
+        .replace(/\bTrue\b/g, 'true')
+        .replace(/\bFalse\b/g, 'false');
+      const parsed = JSON.parse(normalized);
+      if (!Array.isArray(parsed)) throw new Error('fragment_domain_annotations_parsed is not a list.');
+      return parsed;
+    }
+
+    async function parseContactsCSV(file) {
+      const text = await file.text();
+      return parseContactsCSVText(text);
+    }
+
+    function parseContactsCSVText(text) {
+      const result = Papa.parse(text, { header: true, skipEmptyLines: true, dynamicTyping: true });
+      if (result.errors?.length) {
+        throw new Error(result.errors[0].message || 'Failed to parse contacts CSV.');
+      }
+      const rows = result.data
+        .map(row => ({ residue1: Number(row.residue_idx_1), residue2: Number(row.residue_idx_2) }))
+        .filter(row => Number.isFinite(row.residue1) && Number.isFinite(row.residue2));
+      return rows;
+    }
+
+    function sanitizeDomains(domains) {
+      return domains
+        .map((d, idx) => ({
+          type: String(d.type ?? `Domain ${idx + 1}`),
+          start: Number(d.start),
+          stop: Number(d.stop),
+          color: DOMAIN_PALETTE[idx % DOMAIN_PALETTE.length],
+        }))
+        .filter(d => Number.isFinite(d.start) && Number.isFinite(d.stop))
+        .sort((a, b) => a.start - b.start);
+    }
+
+    function buildContactMap(rows) {
+      const map = new Map();
+      for (const { residue1, residue2 } of rows) {
+        if (!map.has(residue1)) map.set(residue1, new Set());
+        if (!map.has(residue2)) map.set(residue2, new Set());
+        map.get(residue1).add(residue2);
+        map.get(residue2).add(residue1);
+      }
+      return map;
+    }
+
+    function scanResidues(structure) {
+      const residueNumbers = [];
+      const residueToChainMap = new Map();
+      const chains = new Set();
+      structure.eachResidue(residue => {
+        const resno = residue.resno;
+        const chain = residue.chainname || '';
+        residueNumbers.push(resno);
+        chains.add(chain);
+        if (!residueToChainMap.has(resno)) residueToChainMap.set(resno, new Set());
+        residueToChainMap.get(resno).add(chain);
+      });
+      return {
+        residueNumbers: Array.from(new Set(residueNumbers)).sort((a, b) => a - b),
+        residueToChainMap,
+        chains: Array.from(chains).sort(),
+      };
+    }
+
+    function domainSelection(domain, chain='') {
+      const chainPart = chain ? ` and :${chain}` : '';
+      return `${domain.start}-${domain.stop}${chainPart}`;
+    }
+
+    function residueSelection(residueNumbers, chain='') {
+      if (!residueNumbers || residueNumbers.length === 0) return 'none';
+      const parts = residueNumbers
+        .slice()
+        .sort((a, b) => a - b)
+        .join(' or ');
+      const chainPart = chain ? ` and :${chain}` : '';
+      return `(${parts})${chainPart}`;
+    }
+
+    function updateChainSelector(chains) {
+      ui.chainSelect.innerHTML = '<option value="">All chains</option>';
+      for (const chain of chains) {
+        const opt = document.createElement('option');
+        opt.value = chain;
+        opt.textContent = chain || '(blank chain)';
+        ui.chainSelect.appendChild(opt);
+      }
+    }
+
+    function addBaseRepresentations() {
+      const comp = state.structureComponent;
+      comp.addRepresentation('cartoon', {
+        name: 'base',
+        color: '#d1d5db',
+        opacity: 0.28,
+        sele: 'polymer'
+      });
+      comp.addRepresentation('ball+stick', {
+        name: 'domain-boundaries',
+        color: BOUNDARY_COLOR,
+        sele: 'none',
+        scale: 2.2,
+        aspectRatio: 1.6,
+        opacity: 1.0,
+        multipleBond: false
+      });
+      comp.addRepresentation('spacefill', {
+        name: 'contact-partners',
+        color: CONTACT_PARTNER_COLOR,
+        sele: 'none',
+        scale: 1.1,
+        opacity: 0.95,
+      });
+      comp.addRepresentation('spacefill', {
+        name: 'contact-selected',
+        color: CONTACT_SELECTED_COLOR,
+        sele: 'none',
+        scale: 1.4,
+        opacity: 1.0,
+      });
+    }
+
+    function addDomainRepresentations(chain='') {
+      const comp = state.structureComponent;
+      state.domains.forEach((domain, idx) => {
+        comp.addRepresentation('cartoon', {
+          name: `domain-${idx}`,
+          sele: domainSelection(domain, chain),
+          color: domain.color,
+          opacity: 0.92,
+        });
+      });
+    }
+
+    function updateDomainRepresentations(chain='') {
+      if (!state.structureComponent) return;
+      state.domains.forEach((domain, idx) => {
+        const rep = state.structureComponent.reprList.find(r => r.name === `domain-${idx}`);
+        rep?.setSelection(domainSelection(domain, chain));
+      });
+      updateBoundaryRepresentation(chain);
+      rebuildDomainLabels(chain);
+      applyContactHighlighting();
+    }
+
+    function updateBoundaryRepresentation(chain='') {
+      const boundaryResidues = [];
+      for (const d of state.domains) {
+        boundaryResidues.push(d.start, d.stop);
+      }
+      const rep = state.structureComponent?.reprList.find(r => r.name === 'domain-boundaries');
+      rep?.setSelection(residueSelection(boundaryResidues, chain));
+    }
+
+    function hexToRgbArray(hex) {
+      const normalized = String(hex || '').trim().replace(/^#/, '');
+      if (!/^[0-9a-fA-F]{6}$/.test(normalized)) return [1, 1, 1];
+      const value = Number.parseInt(normalized, 16);
+      return [
+        ((value >> 16) & 255) / 255,
+        ((value >> 8) & 255) / 255,
+        (value & 255) / 255,
+      ];
+    }
+
+    function clearLabelComponents() {
+      for (const comp of state.domainLabelComponents) {
+        state.stage.removeComponent(comp);
+      }
+      state.domainLabelComponents = [];
+      if (state.residueLabelComponent) {
+        state.stage.removeComponent(state.residueLabelComponent);
+        state.residueLabelComponent = null;
+      }
+    }
+
+    async function rebuildDomainLabels(chain='') {
+      clearLabelComponents();
+      if (!state.labelsVisible || !state.structureComponent) return;
+
+      for (const domain of state.domains) {
+        const mid = Math.round((domain.start + domain.stop) / 2);
+        const shape = new NGL.Shape(domain.type, { dashedCylinder: true, opacity: 1.0 });
+        const atoms = [];
+        state.structureComponent.structure.eachAtom(atom => {
+          if (atom.resno === mid && (!chain || atom.chainname === chain) && atom.atomname === 'CA') {
+            atoms.push(atom);
+          }
+        });
+        if (atoms.length) {
+          const a = atoms[0];
+          shape.addText([a.x, a.y, a.z], hexToRgbArray(domain.color), 1.2, `${domain.type} (${domain.start}-${domain.stop})`);
+          const labelComp = state.stage.addComponentFromObject(shape);
+          labelComp.addRepresentation('buffer');
+          state.domainLabelComponents.push(labelComp);
+        }
+      }
+    }
+
+    function renderDomainLegend() {
+      ui.domainLegend.innerHTML = '';
+      ui.domainCount.textContent = `${state.domains.length} domain${state.domains.length === 1 ? '' : 's'}`;
+      for (const domain of state.domains) {
+        const row = document.createElement('div');
+        row.className = 'domain-row flex items-center justify-between gap-3 rounded-lg px-2 py-1';
+        row.innerHTML = `
+          <div class="flex items-center gap-2 min-w-0">
+            <div class="legend-swatch" style="background:${domain.color}"></div>
+            <div class="min-w-0">
+              <div class="text-sm font-medium truncate">${escapeHtml(domain.type)}</div>
+              <div class="text-xs text-slate-500 mono">${domain.start}-${domain.stop}</div>
+            </div>
+          </div>
+          <div class="boundary-chip text-slate-500 mono">start ${domain.start} · stop ${domain.stop}</div>
+        `;
+        ui.domainLegend.appendChild(row);
+      }
+    }
+
+    function applyContactHighlighting() {
+      if (!state.structureComponent) return;
+      const chain = ui.chainSelect.value;
+      const residueVal = Number(ui.residueInput.value);
+      const selectedRep = state.structureComponent.reprList.find(r => r.name === 'contact-selected');
+      const partnerRep = state.structureComponent.reprList.find(r => r.name === 'contact-partners');
+
+      if (!Number.isFinite(residueVal)) {
+        selectedRep?.setSelection('none');
+        partnerRep?.setSelection('none');
+        ui.contactSummary.textContent = 'No contact residue selected.';
+        return;
+      }
+
+      const partners = Array.from(state.contactMap.get(residueVal) || []).sort((a, b) => a - b);
+      selectedRep?.setSelection(residueSelection([residueVal], chain));
+      partnerRep?.setSelection(partners.length ? residueSelection(partners, chain) : 'none');
+
+      ui.contactSummary.innerHTML = partners.length
+        ? `<span class="font-medium mono">${residueVal}</span> contacts <span class="font-medium">${partners.length}</span> residue(s): <span class="mono">${partners.join(', ')}</span>`
+        : `No contacts found for residue <span class="mono">${residueVal}</span>.`;
+    }
+
+    function escapeHtml(value) {
+      return String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    async function fetchTextAsset(path) {
+      const response = await fetch(path, { cache: 'no-store' });
+      if (!response.ok) {
+        throw new Error(`Could not load ${path} (${response.status}).`);
+      }
+      return response.text();
+    }
+
+    async function loadViewerFromText({ structureName, structureText, domainCsvText, contactsText }) {
+      setStatus('Parsing inputs...', 'good');
+      ensureStage();
+      clearViewer();
+
+      state.domains = sanitizeDomains(parseDomainCSVText(domainCsvText, structureName));
+      state.contacts = parseContactsCSVText(contactsText);
+      state.contactMap = buildContactMap(state.contacts);
+      ui.contactCount.textContent = `${state.contacts.length} pair${state.contacts.length === 1 ? '' : 's'}`;
+
+      const blob = new Blob([structureText], { type: 'text/plain' });
+      state.structureComponent = await state.stage.loadFile(blob, { ext: getFileExt(structureName) });
+      state.loadedStructureName = structureName;
+      const scan = scanResidues(state.structureComponent.structure);
+      state.residueNumbers = scan.residueNumbers;
+      state.residueToChainMap = scan.residueToChainMap;
+      updateChainSelector(scan.chains);
+
+      addBaseRepresentations();
+      addDomainRepresentations();
+      updateBoundaryRepresentation();
+      renderDomainLegend();
+      await rebuildDomainLabels();
+      state.stage.autoView();
+
+      setStatus(`Loaded ${structureName} with ${state.domains.length} domains and ${state.contacts.length} contacts.`, 'good');
+    }
+
+    async function loadExample() {
+      try {
+        setStatus('Loading example...', 'good');
+        const [structureText, domainCsvText, contactsText] = await Promise.all([
+          fetchTextAsset(EXAMPLE_FILES.structure),
+          fetchTextAsset(EXAMPLE_FILES.domainCsv),
+          fetchTextAsset(EXAMPLE_FILES.contacts),
+        ]);
+        await loadViewerFromText({
+          structureName: normalizeFilename(EXAMPLE_FILES.structure),
+          structureText,
+          domainCsvText,
+          contactsText,
+        });
+      } catch (err) {
+        console.error(err);
+        const fileProtocolMessage = 'Example preload needs this page served from localhost instead of opened as file://.';
+        setStatus(window.location.protocol === 'file:' ? fileProtocolMessage : (err.message || 'Failed to load example.'), 'bad');
+      }
+    }
+
+    async function loadAll() {
+      const structureFile = ui.structureFile.files?.[0];
+      const domainCsvFile = ui.domainCsvFile.files?.[0];
+      const csvFile = ui.csvFile.files?.[0];
+      if (!structureFile || !domainCsvFile || !csvFile) {
+        setStatus('Load a structure file, a domain annotations CSV, and a contacts CSV.', 'warn');
+        return;
+      }
+
+      try {
+        await loadViewerFromText({
+          structureName: structureFile.name,
+          structureText: await structureFile.text(),
+          domainCsvText: await domainCsvFile.text(),
+          contactsText: await csvFile.text(),
+        });
+      } catch (err) {
+        console.error(err);
+        setStatus(err.message || 'Failed to load viewer.', 'bad');
+      }
+    }
+
+    ui.loadBtn.addEventListener('click', loadAll);
+    ui.exampleBtn.addEventListener('click', loadExample);
+    ui.resetViewBtn.addEventListener('click', () => state.stage?.autoView());
+    ui.clearBtn.addEventListener('click', clearViewer);
+    ui.applyContactBtn.addEventListener('click', applyContactHighlighting);
+    ui.clearContactBtn.addEventListener('click', () => {
+      ui.residueInput.value = '';
+      applyContactHighlighting();
+    });
+    ui.chainSelect.addEventListener('change', () => updateDomainRepresentations(ui.chainSelect.value));
+    ui.toggleLabelsBtn.addEventListener('click', async () => {
+      state.labelsVisible = !state.labelsVisible;
+      ui.toggleLabelsBtn.textContent = state.labelsVisible ? 'Hide Labels' : 'Show Labels';
+      await rebuildDomainLabels(ui.chainSelect.value);
+    });
+    ui.residueInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter') applyContactHighlighting();
+    });
+
+    ensureStage();
+    loadExample();
+  </script>
+</body>
+</html>

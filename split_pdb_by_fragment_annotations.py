@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+
 import csv
 import re
 from dataclasses import dataclass
@@ -131,19 +132,21 @@ def lines_for_range(lines: Iterable[str], start: int, stop: int) -> List[str]:
 def split_one_pdb(
     pdb_path: Path,
     ranges: List[DomainRange],
-    output_dir: Path,
+    output_root: Path,
     overwrite: bool = False,
 ) -> Tuple[int, int]:
-    output_dir.mkdir(parents=True, exist_ok=True)
+    output_root.mkdir(parents=True, exist_ok=True)
     lines = pdb_path.read_text(encoding="utf-8", errors="ignore").splitlines(keepends=True)
 
     written = 0
     skipped = 0
 
-    for idx, d in enumerate(ranges, start=1):
+    for d in ranges:
         label = sanitize_label(d.label)
-        out_name = f"{pdb_path.stem}_{idx:02d}_{label}_{d.start}_{d.stop}.pdb"
-        out_path = output_dir / out_name
+        annotation_dir = output_root / label
+        annotation_dir.mkdir(parents=True, exist_ok=True)
+        out_name = f"{pdb_path.stem}_{label}_{d.start:04d}-{d.stop:04d}.pdb"
+        out_path = annotation_dir / out_name
 
         if out_path.exists() and not overwrite:
             skipped += 1
@@ -224,7 +227,7 @@ def main() -> None:
         written, skipped = split_one_pdb(
             pdb_path=pdb_path,
             ranges=ranges,
-            output_dir=per_pdb_out,
+            output_root=output_root,
             overwrite=args.overwrite,
         )
         total_written += written

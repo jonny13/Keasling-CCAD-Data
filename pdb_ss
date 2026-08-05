@@ -1,0 +1,2057 @@
+REM  -------------------- Secondary structure summary -------------------  ~~~~
+REM                                                                        ~~~~
+CHN  /mnt/c/Users/jonat/OneDrive/Desktop/Keas A                            ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1    IAIVAMACRYPGGVTSAEELWRLVAEGRGATSDFPNDRGWDIDRIYDPRS   50          ~~~~
+STR        EEEEEEEEBTTTB  HHHHHHHHHH     EE TTTTT  HHHHBTTTT               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  51   ERPGTVYVREGGFLDDVAGFDADFFGISPHEAASMDPQQRLLLETSWEAL  100          ~~~~
+STR        TTTTB   EEB TTTTTEE GGGG   HHHHHH  HHHHHHHHHHHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  101  ERAGLDPTSLRGSRTGVFAGMMHHDYAYSSNSGALASGRVAYVLGLEGPA  150          ~~~~
+STR       HHH   GGGTTTT EEEEEEE    TTTTTTHHHHHHHHHHHHH     E               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  151  VSVDTACSSSLVALHWAIQALRSGECTLALAGGVTVMSTPETFLYFGEQR  200          ~~~~
+STR       EEE  GGGHHHHHHHHHHHHHHHTTTTEEEEEEEE TTTHHHHHHHHHH                ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  201  GLARDSRCKSFADGADGTALSEGVGMLVVERLSDARRLGHPVMAVVRGSA  250          ~~~~
+STR        BTTTT  TTTBTTT  B BB EEEEEEEE HHHHHHH     EEEEEEE               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  251  VNQDGASNGLTAPSGPAQQRVIRQALNAAGLTPADVDVVEAHGTGTALGD  300          ~~~~
+STR       EEETTTT TTTT  HHHHHHHHHHHHHHH   GGG  EEE       HHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  301  PIEAQAVLATYGQGRPEDRPLWLGSVKSNIGHTQAAAGVAGIIKMVEAMR  350          ~~~~
+STR       HHHHHHHHHTTTTTTTTTTTEEEE HHHHH B GGGHHHHHHHHHHHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  351  HGEVPKTLHVDQPSKEVDWSAGAVELPTEARPWPEVDGRPRRAGVSSFGI  400          ~~~~
+STR       H EE     TTTBTTTTTTTTT EE TTTTEE  TBTTB  EEEEEEETT               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  401  SGTNAHVVIEQAPTGEAIPERAAVAGPVVVPVSAKSPGALRDQARRLHAL  450          ~~~~
+STR       TTEEEEEEEEE                EEEEEEE  HHHHHHHHHHHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  451  AASDAAPAAADLGYSLATTRAAFEHRAVVVAAERAEVAAGLAALADDTAS  500          ~~~~
+STR       HHTTTT  HHHHHHHHHHH   TTEEEEEEE  HHHHHHHHHHHHH   T               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  501  GQVVTGRVTGRRTAFLFSGQGSQRLGMGRELSARHPAFARAFDAVLGELE  550          ~~~~
+STR       TTEEEEE    EEEEEE TTTTTTTTTTHHHHHH HHHHHHHHHHHHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  551  PHVEHSLREVVWGGEAHVLDRTEFAQPALFAVEVALFRLLASWGVRPEFV  600          ~~~~
+STR       TTT   HHHHHH   HHHHH HHHHHHHHHHHHHHHHHHHHHH   TTEE               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  601  AGHSVGELAAAHVAGVLSLADAARLVAARGRLMQALPSAGAMVAVEAGEA  650          ~~~~
+STR       EE  HHHHHHHHHHTTBTHHHHHHHHHHHHHHHHH    EEEEEETT HH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  651  EVLPLLGASVSVAAVNGPSSVVVSGEEAAVEAVVGRFAGLGRRTSRLRTS  700          ~~~~
+STR       HHGGG TTTEEEEEEEETTEEEEEEEHHHHHHHHHHHHHH   EEE                   ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  701  HAFHSPLMEPMLAEFRAVAEELTYHEPEIPVVSNLTGALVEEFTADYWVR  750          ~~~~
+STR        TTTTGGGGGGHHHHHHHHHH  B  TTTTEETTTTT BTTTT HHHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  751  HVREAVRFADGVAWLRGEGVTRFVELGPDGVLAGMARQLIDAPETVTVAM  800          ~~~~
+STR       HHH  B HHHHHHHHHHH EEEEEEE    HHHHHHHHH  TTTTEEEET               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  801  LRKDRPEPTAVLTALGQLHVTGVQVDWEGFFAGTGARRVDLPTYAFQHRR  850          ~~~~
+STR       TTTTT HHHHHHHHHHHHHHH     HHHHHTTT              EE               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  851  FWLDGATTGGDPAALGVGSVEHPLLGAMVPLPDSDGVVFTGRLSLATHPW  900          ~~~~
+STR           GGG    GGGG  EEEEETTEEEEEEETTTTEEEEEEEEETTTTGG               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  901  LADHVVGETVLLPGAAFVELAIRAGDQVGCGRIEELTLQAPLMLPMTGAV  950          ~~~~
+STR       GGGEEETTEEB  HHHHHHHHHHHHHHH   EEEEEEE    B TTTTEE               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  951  GVHVTVSGADDSGRRSVTVFAGDADADVPWTRHAAGVVVPSTEGSGSDLS 1000          ~~~~
+STR       EEEEEE   TTTT EEEEEEEEETTT EEEEEEEEEEEE  TTT    TT               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1001 SWPPAGAEVVDLDGLYGELAAVGLAYGPVFRGLRAAWRRGDEVFAEVALP 1050          ~~~~
+STR       TTTTTTTEEE TTTHHHHHHHH EEE GGG  EEEEEEETTEEEEEEE                 ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1051 DEVAGEAGRYGLHPALLDAALHTGAFTAVAGERAALPFSWSDVELYASGA 1100          ~~~~
+STR       HHHHH GGGTTBTHHHHHHHHHGGGGTTTT    EEEEEEEEEEE    B               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1101 SAVRVRMRPVGERAVAVDLADGSGQPVASVAALTVRETAPEALSSIGTGV 1150          ~~~~
+STR       TEEEEEEEEEETTEEEEEEETTTT EEEEEEEEEEEE  HHHHHHTTTTT               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1151 RDLLHRVAWTPVPVVAPVVGVEAVAWEALEPAGGVPDVVVLRCGGGGDPE 1200          ~~~~
+STR       GGGEEEEEEEE  TTTTTTTT EEEGGG TTTT  TTEEEEE      HH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1201 AVRAETGRVLGVLRSWSGEERFAGSRLVVVTEGAVGLPGEAVPDLAGAAV 1250          ~~~~
+STR       HHHHHHHHHHHHHHHHHH GGGTTTEEEEEEETTTTTTTT TTTHHHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1251 WGLVRSAQSEEPGRMVLVDVDAGADFAVGAVLGSGEPQVVVRDGVVRAAR 1300          ~~~~
+STR       HHHHHHHHHHTTTTEEEEEETTTT   HHHHHHH TTEEEEETTEEEEEE               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1301 LTRVSAEADGAVSFGDGMVLVTGGTGGLGRLLARHLVAEHGVRRLLLTSR 1350          ~~~~
+STR       EEE              EEEEETTTTHHHHHHHHHHHHH    EEEEEET               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1351 RGPVAPGAGELVAELAEAGAEVEVVACDVADRDAVAELLSGRRLSAVVHC 1400          ~~~~
+STR       TGGGTTTHHHHHHHHHHH  EEEEEE TTTTHHHHHHHHTTT EEEEEE                ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1401 AGVLDDGTIASLTPERLDAVLRPKADAAWHLHELTRDMDLHAFVLFSSAA 1450          ~~~~
+STR             B GGG  HHHHHHHHHHHHHHHHHHHHHHH   TTEEEEEEEHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1451 GVLGALGQGNYAAANAYLDALAVHRRAQGLPAHSLAWGLWDAADGMNATL 1500          ~~~~
+STR       HHH TTTBHHHHHHHHHHHHHHHHHHHH    EEEEE  B TTTTGGGG                ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1501 SAGDQARMTQSGVLPLSPDDGLALLDLAVTLDAPALVPMRLDRKALVGTE 1550          ~~~~
+STR        HHHHHHHHHH EE B HHHHHHHHHHHHH  TTEEEE EE HHHHTTT                ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1551 VPTLLSGLVGPARRTADPGHRADEALRGRLAALGPSERHDALLDLVRTHA 1600          ~~~~
+STR         GGGTTTT            HHHHHHHHHHH  HHHHHHHHHHHHHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .         .         .         .         .               ~~~~
+SEQ  1601 ARTLGHVGPEAIEPARAFGDLGFDSLSAVEFRNALNAATGLRLPATLIFD 1650          ~~~~
+STR       HHHH    GGG TTTT GGGG   HHHHHHHHHHHHHHH      HHHHH               ~~~~
+REM                                                                        ~~~~
+REM                .                                                       ~~~~
+SEQ  1651 YPDPQQLAARLGTE                                     1664          ~~~~
+STR          HHHHHHHHH                                                     ~~~~
+REM                                                                        ~~~~
+REM                                                                        ~~~~
+REM                                                                        ~~~~
+LOC  AlphaHelix   ALA    17 A      GLU     26 A                            ~~~~
+LOC  AlphaHelix   ILE    42 A      ILE     45 A                            ~~~~
+LOC  AlphaHelix   PRO    79 A      SER     84 A                            ~~~~
+LOC  AlphaHelix   PRO    87 A      ALA    103 A                            ~~~~
+LOC  AlphaHelix   SER   132 A      LEU    144 A                            ~~~~
+LOC  AlphaHelix   SER   159 A      SER    173 A                            ~~~~
+LOC  AlphaHelix   PRO   190 A      GLN    199 A                            ~~~~
+LOC  AlphaHelix   LEU   232 A      LEU    238 A                            ~~~~
+LOC  AlphaHelix   GLY   265 A      ALA    279 A                            ~~~~
+LOC  AlphaHelix   LEU   298 A      ALA    309 A                            ~~~~
+LOC  AlphaHelix   VAL   326 A      ILE    330 A                            ~~~~
+LOC  AlphaHelix   ALA   337 A      HIS    351 A                            ~~~~
+LOC  AlphaHelix   PRO   437 A      ALA    452 A                            ~~~~
+LOC  AlphaHelix   ALA   459 A      THR    469 A                            ~~~~
+LOC  AlphaHelix   ARG   484 A      ASP    496 A                            ~~~~
+LOC  AlphaHelix   ARG   529 A      ARG    534 A                            ~~~~
+LOC  AlphaHelix   PRO   536 A      GLU    550 A                            ~~~~
+LOC  AlphaHelix   LEU   557 A      TRP    562 A                            ~~~~
+LOC  AlphaHelix   ALA   566 A      ASP    570 A                            ~~~~
+LOC  AlphaHelix   THR   572 A      TRP    593 A                            ~~~~
+LOC  AlphaHelix   VAL   605 A      ALA    614 A                            ~~~~
+LOC  AlphaHelix   LEU   619 A      ALA    635 A                            ~~~~
+LOC  AlphaHelix   GLU   649 A      VAL    652 A                            ~~~~
+LOC  AlphaHelix   GLU   677 A      LEU    690 A                            ~~~~
+LOC  AlphaHelix   LEU   712 A      GLU    721 A                            ~~~~
+LOC  AlphaHelix   ALA   745 A      ARG    753 A                            ~~~~
+LOC  AlphaHelix   PHE   758 A      GLU    768 A                            ~~~~
+LOC  AlphaHelix   VAL   781 A      LEU    789 A                            ~~~~
+LOC  AlphaHelix   GLU   807 A      THR    821 A                            ~~~~
+LOC  AlphaHelix   TRP   827 A      PHE    831 A                            ~~~~
+LOC  AlphaHelix   GLY   914 A      VAL    928 A                            ~~~~
+LOC  AlphaHelix   LEU  1015 A      VAL   1022 A                            ~~~~
+LOC  AlphaHelix   ASP  1051 A      GLY   1055 A                            ~~~~
+LOC  AlphaHelix   PRO  1064 A      HIS   1072 A                            ~~~~
+LOC  AlphaHelix   PRO  1140 A      SER   1145 A                            ~~~~
+LOC  AlphaHelix   PRO  1199 A      GLY   1218 A                            ~~~~
+LOC  AlphaHelix   LEU  1245 A      GLU   1260 A                            ~~~~
+LOC  AlphaHelix   VAL  1278 A      SER   1284 A                            ~~~~
+LOC  AlphaHelix   GLY  1327 A      GLU   1339 A                            ~~~~
+LOC  AlphaHelix   ALA  1358 A      ALA   1368 A                            ~~~~
+LOC  AlphaHelix   ARG  1382 A      LEU   1389 A                            ~~~~
+LOC  AlphaHelix   PRO  1414 A      ARG   1436 A                            ~~~~
+LOC  AlphaHelix   ALA  1449 A      LEU   1453 A                            ~~~~
+LOC  AlphaHelix   GLY  1459 A      GLN   1478 A                            ~~~~
+LOC  AlphaHelix   ALA  1502 A      SER   1511 A                            ~~~~
+LOC  AlphaHelix   PRO  1518 A      THR   1530 A                            ~~~~
+LOC  AlphaHelix   ARG  1543 A      LEU   1546 A                            ~~~~
+LOC  AlphaHelix   ALA  1572 A      ALA   1582 A                            ~~~~
+LOC  AlphaHelix   PRO  1585 A      LEU   1604 A                            ~~~~
+LOC  AlphaHelix   SER  1625 A      THR   1639 A                            ~~~~
+LOC  AlphaHelix   THR  1646 A      ASP   1650 A                            ~~~~
+LOC  AlphaHelix   PRO  1654 A      GLY   1662 A                            ~~~~
+LOC  310Helix     ALA    72 A      PHE     75 A                            ~~~~
+LOC  310Helix     PRO   107 A      SER    109 A                            ~~~~
+LOC  310Helix     ALA   156 A      SER    158 A                            ~~~~
+LOC  310Helix     PRO   283 A      ASP    285 A                            ~~~~
+LOC  310Helix     GLN   334 A      ALA    336 A                            ~~~~
+LOC  310Helix     LEU   653 A      LEU    655 A                            ~~~~
+LOC  310Helix     PRO   706 A      MET    711 A                            ~~~~
+LOC  310Helix     GLY   855 A      THR    857 A                            ~~~~
+LOC  310Helix     PRO   862 A      LEU    865 A                            ~~~~
+LOC  310Helix     PRO   899 A      ASP    903 A                            ~~~~
+LOC  310Helix     PRO  1028 A      PHE   1030 A                            ~~~~
+LOC  310Helix     ALA  1057 A      ARG   1059 A                            ~~~~
+LOC  310Helix     THR  1073 A      PHE   1076 A                            ~~~~
+LOC  310Helix     ARG  1151 A      LEU   1153 A                            ~~~~
+LOC  310Helix     TRP  1176 A      ALA   1178 A                            ~~~~
+LOC  310Helix     GLU  1220 A      PHE   1222 A                            ~~~~
+LOC  310Helix     GLY  1352 A      VAL   1354 A                            ~~~~
+LOC  310Helix     ILE  1409 A      SER   1411 A                            ~~~~
+LOC  310Helix     MET  1496 A      THR   1499 A                            ~~~~
+LOC  310Helix     THR  1553 A      LEU   1555 A                            ~~~~
+LOC  310Helix     PRO  1609 A      ALA   1611 A                            ~~~~
+LOC  310Helix     PHE  1618 A      LEU   1621 A                            ~~~~
+LOC  Strand       ALA     2 A      ARG      9 A                            ~~~~
+LOC  Strand       SER    32 A      ASP     33 A                            ~~~~
+LOC  Strand       GLU    60 A      GLY     61 A                            ~~~~
+LOC  Strand       GLY    69 A      PHE     70 A                            ~~~~
+LOC  Strand       THR   115 A      MET    121 A                            ~~~~
+LOC  Strand       ALA   150 A      VAL    153 A                            ~~~~
+LOC  Strand       LEU   178 A      THR    185 A                            ~~~~
+LOC  Strand       GLY   223 A      GLU    230 A                            ~~~~
+LOC  Strand       ALA   244 A      GLN    253 A                            ~~~~
+LOC  Strand       VAL   288 A      GLU    290 A                            ~~~~
+LOC  Strand       LEU   321 A      GLY    324 A                            ~~~~
+LOC  Strand       GLU   353 A      VAL    354 A                            ~~~~
+LOC  Strand       VAL   374 A      GLU    375 A                            ~~~~
+LOC  Strand       ARG   381 A      PRO    382 A                            ~~~~
+LOC  Strand       ARG   392 A      PHE    398 A                            ~~~~
+LOC  Strand       THR   403 A      GLN    411 A                            ~~~~
+LOC  Strand       VAL   428 A      ALA    434 A                            ~~~~
+LOC  Strand       HIS   475 A      ALA    481 A                            ~~~~
+LOC  Strand       VAL   503 A      ARG    507 A                            ~~~~
+LOC  Strand       ARG   512 A      PHE    517 A                            ~~~~
+LOC  Strand       PHE   599 A      GLY    602 A                            ~~~~
+LOC  Strand       GLY   640 A      VAL    645 A                            ~~~~
+LOC  Strand       VAL   660 A      GLY    667 A                            ~~~~
+LOC  Strand       SER   670 A      GLU    676 A                            ~~~~
+LOC  Strand       THR   694 A      ARG    696 A                            ~~~~
+LOC  Strand       VAL   731 A      VAL    732 A                            ~~~~
+LOC  Strand       VAL   770 A      LEU    776 A                            ~~~~
+LOC  Strand       VAL   796 A      ALA    799 A                            ~~~~
+LOC  Strand       ARG   849 A      ARG    850 A                            ~~~~
+LOC  Strand       GLY   868 A      HIS    872 A                            ~~~~
+LOC  Strand       LEU   875 A      LEU    881 A                            ~~~~
+LOC  Strand       GLY   886 A      SER    894 A                            ~~~~
+LOC  Strand       HIS   904 A      VAL    906 A                            ~~~~
+LOC  Strand       THR   909 A      VAL    910 A                            ~~~~
+LOC  Strand       ARG   932 A      LEU    938 A                            ~~~~
+LOC  Strand       ALA   949 A      VAL    956 A                            ~~~~
+LOC  Strand       ARG   965 A      ASP    973 A                            ~~~~
+LOC  Strand       VAL   978 A      VAL    989 A                            ~~~~
+LOC  Strand       GLU  1008 A      VAL   1010 A                            ~~~~
+LOC  Strand       LEU  1024 A      TYR   1026 A                            ~~~~
+LOC  Strand       LEU  1033 A      ARG   1039 A                            ~~~~
+LOC  Strand       GLU  1042 A      ALA   1048 A                            ~~~~
+LOC  Strand       ALA  1085 A      LEU   1095 A                            ~~~~
+LOC  Strand       ALA  1102 A      GLY   1111 A                            ~~~~
+LOC  Strand       ALA  1114 A      ALA   1120 A                            ~~~~
+LOC  Strand       PRO  1126 A      GLU   1137 A                            ~~~~
+LOC  Strand       LEU  1154 A      PRO   1161 A                            ~~~~
+LOC  Strand       ALA  1173 A      ALA   1175 A                            ~~~~
+LOC  Strand       VAL  1188 A      ARG   1192 A                            ~~~~
+LOC  Strand       ARG  1226 A      GLU   1232 A                            ~~~~
+LOC  Strand       MET  1265 A      VAL   1270 A                            ~~~~
+LOC  Strand       GLN  1288 A      ARG   1292 A                            ~~~~
+LOC  Strand       VAL  1295 A      ARG   1303 A                            ~~~~
+LOC  Strand       MET  1318 A      THR   1322 A                            ~~~~
+LOC  Strand       ARG  1344 A      SER   1349 A                            ~~~~
+LOC  Strand       GLU  1371 A      ALA   1376 A                            ~~~~
+LOC  Strand       LEU  1394 A      HIS   1399 A                            ~~~~
+LOC  Strand       ALA  1442 A      SER   1448 A                            ~~~~
+LOC  Strand       HIS  1483 A      TRP   1487 A                            ~~~~
+LOC  Strand       VAL  1513 A      LEU   1514 A                            ~~~~
+LOC  Strand       ALA  1535 A      PRO   1538 A                            ~~~~
+LOC  Strand       ARG  1540 A      LEU   1541 A                            ~~~~
+LOC  TurnII       TYR    10 A      GLY     13 A                            ~~~~
+LOC  TurnI'       PRO    11 A      VAL     14 A                            ~~~~
+LOC  TurnI        PRO    35 A      ARG     38 A                            ~~~~
+LOC  TurnIV       ASN    36 A      GLY     39 A                            ~~~~
+LOC  TurnI        ASP    47 A      SER     50 A                            ~~~~
+LOC  TurnII       ARG    52 A      THR     55 A                            ~~~~
+LOC  TurnIV       LEU    64 A      VAL     67 A                            ~~~~
+LOC  TurnI        ASP    66 A      GLY     69 A                            ~~~~
+LOC  TurnII       LEU   110 A      SER    113 A                            ~~~~
+LOC  TurnII       TYR   126 A      SER    129 A                            ~~~~
+LOC  TurnI        SER   129 A      SER    132 A                            ~~~~
+LOC  TurnVIII     GLY   174 A      THR    177 A                            ~~~~
+LOC  TurnIV       CYS   176 A      ALA    179 A                            ~~~~
+LOC  TurnVIII     MET   187 A      PRO    190 A                            ~~~~
+LOC  TurnI        ALA   203 A      SER    206 A                            ~~~~
+LOC  TurnII       LYS   209 A      ALA    212 A                            ~~~~
+LOC  TurnI        ALA   212 A      ALA    215 A                            ~~~~
+LOC  TurnIV       ASP   254 A      SER    257 A                            ~~~~
+LOC  TurnI        GLY   259 A      ALA    262 A                            ~~~~
+LOC  TurnIV       ALA   309 A      GLY    312 A                            ~~~~
+LOC  TurnI        THR   310 A      GLN    313 A                            ~~~~
+LOC  TurnII       GLY   312 A      ARG    315 A                            ~~~~
+LOC  TurnI        PRO   316 A      ARG    319 A                            ~~~~
+LOC  TurnIV       GLU   317 A      PRO    320 A                            ~~~~
+LOC  TurnVIII     VAL   360 A      PRO    363 A                            ~~~~
+LOC  TurnI        SER   364 A      VAL    367 A                            ~~~~
+LOC  TurnI        ASP   368 A      ALA    371 A                            ~~~~
+LOC  TurnI        TRP   369 A      GLY    372 A                            ~~~~
+LOC  TurnVIII     PRO   377 A      ALA    380 A                            ~~~~
+LOC  TurnIV       GLU   385 A      GLY    388 A                            ~~~~
+LOC  TurnI'       VAL   386 A      ARG    389 A                            ~~~~
+LOC  TurnI        GLY   399 A      GLY    402 A                            ~~~~
+LOC  TurnI        SER   453 A      ALA    456 A                            ~~~~
+LOC  TurnVIII     PHE   473 A      ARG    476 A                            ~~~~
+LOC  TurnI        SER   500 A      VAL    503 A                            ~~~~
+LOC  TurnII       GLY   519 A      SER    522 A                            ~~~~
+LOC  TurnIV       GLN   520 A      GLN    523 A                            ~~~~
+LOC  TurnII       ARG   524 A      MET    527 A                            ~~~~
+LOC  TurnII       GLY   526 A      ARG    529 A                            ~~~~
+LOC  TurnI        GLU   550 A      VAL    553 A                            ~~~~
+LOC  TurnVIII     PRO   597 A      VAL    600 A                            ~~~~
+LOC  TurnVIII     GLY   615 A      SER    618 A                            ~~~~
+LOC  TurnI        GLY   657 A      VAL    660 A                            ~~~~
+LOC  TurnI        GLY   667 A      SER    670 A                            ~~~~
+LOC  TurnIV       ALA   702 A      SER    705 A                            ~~~~
+LOC  TurnVIII     PRO   727 A      PRO    730 A                            ~~~~
+LOC  TurnI        SER   733 A      THR    736 A                            ~~~~
+LOC  TurnI        ASN   734 A      GLY    737 A                            ~~~~
+LOC  TurnVIII     VAL   740 A      PHE    743 A                            ~~~~
+LOC  TurnI        ALA   792 A      THR    795 A                            ~~~~
+LOC  TurnVIII     ALA   799 A      ARG    802 A                            ~~~~
+LOC  TurnI        ARG   802 A      ARG    805 A                            ~~~~
+LOC  TurnII       PHE   831 A      THR    834 A                            ~~~~
+LOC  TurnI        HIS   872 A      LEU    875 A                            ~~~~
+LOC  TurnI        LEU   881 A      SER    884 A                            ~~~~
+LOC  TurnI        PRO   882 A      ASP    885 A                            ~~~~
+LOC  TurnI        SER   894 A      THR    897 A                            ~~~~
+LOC  TurnI        LEU   895 A      HIS    898 A                            ~~~~
+LOC  TurnIV       ALA   896 A      PRO    899 A                            ~~~~
+LOC  TurnIV       VAL   905 A      GLU    908 A                            ~~~~
+LOC  TurnII'      VAL   906 A      THR    909 A                            ~~~~
+LOC  TurnVIII     ILE   933 A      LEU    936 A                            ~~~~
+LOC  TurnVIII     PRO   945 A      GLY    948 A                            ~~~~
+LOC  TurnI        ASP   960 A      GLY    963 A                            ~~~~
+LOC  TurnI        ASP   973 A      ALA    976 A                            ~~~~
+LOC  TurnVIII     LEU   999 A      TRP   1002 A                            ~~~~
+LOC  TurnIV       SER  1001 A      PRO   1004 A                            ~~~~
+LOC  TurnII       PRO  1004 A      ALA   1007 A                            ~~~~
+LOC  TurnII       LEU  1012 A      LEU   1015 A                            ~~~~
+LOC  TurnII'      ARG  1039 A      GLU   1042 A                            ~~~~
+LOC  TurnVIII     TYR  1060 A      HIS   1063 A                            ~~~~
+LOC  TurnI        THR  1077 A      ALA   1080 A                            ~~~~
+LOC  TurnIV       TRP  1090 A      VAL   1093 A                            ~~~~
+LOC  TurnVIII     ALA  1100 A      VAL   1103 A                            ~~~~
+LOC  TurnI        GLY  1111 A      ALA   1114 A                            ~~~~
+LOC  TurnI        ASP  1121 A      GLY   1124 A                            ~~~~
+LOC  TurnVIII     VAL  1130 A      LEU   1133 A                            ~~~~
+LOC  TurnVIII     VAL  1164 A      PRO   1167 A                            ~~~~
+LOC  TurnII       VAL  1168 A      VAL   1171 A                            ~~~~
+LOC  TurnI        GLU  1180 A      GLY   1183 A                            ~~~~
+LOC  TurnVIII     PRO  1186 A      VAL   1189 A                            ~~~~
+LOC  TurnI        PHE  1222 A      SER   1225 A                            ~~~~
+LOC  TurnIV       THR  1231 A      ALA   1234 A                            ~~~~
+LOC  TurnVIII     GLY  1233 A      GLY   1236 A                            ~~~~
+LOC  TurnII       LEU  1237 A      GLU   1240 A                            ~~~~
+LOC  TurnVIII     VAL  1242 A      LEU   1245 A                            ~~~~
+LOC  TurnII       GLU  1261 A      ARG   1264 A                            ~~~~
+LOC  TurnII       ASP  1271 A      ALA   1274 A                            ~~~~
+LOC  TurnVIII     GLU  1286 A      VAL   1289 A                            ~~~~
+LOC  TurnIV       VAL  1291 A      GLY   1294 A                            ~~~~
+LOC  TurnI'       ARG  1292 A      VAL   1295 A                            ~~~~
+LOC  TurnII       VAL  1321 A      GLY   1324 A                            ~~~~
+LOC  TurnI        GLY  1323 A      GLY   1326 A                            ~~~~
+LOC  TurnI        SER  1349 A      GLY   1352 A                            ~~~~
+LOC  TurnII       ALA  1355 A      ALA   1358 A                            ~~~~
+LOC  TurnI        ASP  1378 A      ASP   1381 A                            ~~~~
+LOC  TurnVIII     VAL  1379 A      ARG   1382 A                            ~~~~
+LOC  TurnII       LEU  1389 A      ARG   1392 A                            ~~~~
+LOC  TurnVIII     LEU  1440 A      PHE   1443 A                            ~~~~
+LOC  TurnII       ALA  1455 A      GLN   1458 A                            ~~~~
+LOC  TurnI        ALA  1492 A      GLY   1495 A                            ~~~~
+LOC  TurnVIII     ALA  1533 A      LEU   1536 A                            ~~~~
+LOC  TurnII       LEU  1546 A      THR   1549 A                            ~~~~
+LOC  TurnI        LEU  1555 A      LEU   1558 A                            ~~~~
+LOC  TurnI        SER  1556 A      VAL   1559 A                            ~~~~
+LOC  TurnI        GLU  1613 A      ARG   1616 A                            ~~~~
+LOC  GammaInv     VAL   645 A      ALA    647 A                            ~~~~
+LOC  GammaInv     THR   992 A      GLY    994 A                            ~~~~
+LOC  GammaInv     SER  1145 A      GLY   1147 A                            ~~~~
+LOC  GammaInv     THR  1148 A      VAL   1150 A                            ~~~~
+LOC  GammaInv     LEU  1485 A      TRP   1487 A                            ~~~~
+REM                                                                        ~~~~
+REM  --------------- Detailed secondary structure assignment-------------  ~~~~
+REM                                                                        ~~~~
+REM  |---Residue---|    |--Structure--|   |-Phi-|   |-Psi-|  |-Area-|      ~~~~
+ASG  ILE A    1    1    C          Coil    360.00    128.74      19.5      ~~~~
+ASG  ALA A    2    2    E        Strand    -84.59    136.34       0.0      ~~~~
+ASG  ILE A    3    3    E        Strand    -85.30    109.95       0.0      ~~~~
+ASG  VAL A    4    4    E        Strand    -84.97    -41.54       1.1      ~~~~
+ASG  ALA A    5    5    E        Strand   -155.10    164.88       2.7      ~~~~
+ASG  MET A    6    6    E        Strand   -140.60    138.25       2.3      ~~~~
+ASG  ALA A    7    7    E        Strand   -138.10    149.91       2.7      ~~~~
+ASG  CYS A    8    8    E        Strand   -157.74    163.83       0.0      ~~~~
+ASG  ARG A    9    9    E        Strand   -131.26    127.59      29.3      ~~~~
+ASG  TYR A   10   10    B        Bridge   -138.06    162.94       2.3      ~~~~
+ASG  PRO A   11   11    T          Turn    -56.69    157.50       0.0      ~~~~
+ASG  GLY A   12   12    T          Turn     80.47     25.64      37.3      ~~~~
+ASG  GLY A   13   13    T          Turn     74.09     17.27      29.9      ~~~~
+ASG  VAL A   14   14    B        Bridge    -72.60    118.80       4.8      ~~~~
+ASG  THR A   15   15    C          Coil   -122.78      3.92      64.5      ~~~~
+ASG  SER A   16   16    C          Coil   -153.04    166.01      22.1      ~~~~
+ASG  ALA A   17   17    H    AlphaHelix    -61.78    -36.93       0.2      ~~~~
+ASG  GLU A   18   18    H    AlphaHelix    -66.88    -36.26      51.9      ~~~~
+ASG  GLU A   19   19    H    AlphaHelix    -71.23    -38.29      59.9      ~~~~
+ASG  LEU A   20   20    H    AlphaHelix    -60.69    -46.37       0.2      ~~~~
+ASG  TRP A   21   21    H    AlphaHelix    -58.30    -45.71      19.2      ~~~~
+ASG  ARG A   22   22    H    AlphaHelix    -60.80    -43.48     131.5      ~~~~
+ASG  LEU A   23   23    H    AlphaHelix    -59.66    -45.63       1.6      ~~~~
+ASG  VAL A   24   24    H    AlphaHelix    -69.74    -44.78       0.5      ~~~~
+ASG  ALA A   25   25    H    AlphaHelix    -64.87    -37.31      35.0      ~~~~
+ASG  GLU A   26   26    H    AlphaHelix    -74.78    -11.80     104.7      ~~~~
+ASG  GLY A   27   27    C          Coil     65.25     36.06      16.1      ~~~~
+ASG  ARG A   28   28    C          Coil    -83.94    149.89     109.2      ~~~~
+ASG  GLY A   29   29    C          Coil    -93.69    168.29      47.6      ~~~~
+ASG  ALA A   30   30    C          Coil   -133.23     26.64       8.4      ~~~~
+ASG  THR A   31   31    C          Coil    -72.45    134.37      53.6      ~~~~
+ASG  SER A   32   32    E        Strand   -135.81    166.70      47.2      ~~~~
+ASG  ASP A   33   33    E        Strand    -62.82    163.98     100.1      ~~~~
+ASG  PHE A   34   34    C          Coil    -57.16    143.22       3.8      ~~~~
+ASG  PRO A   35   35    T          Turn    -69.28    134.00      14.8      ~~~~
+ASG  ASN A   36   36    T          Turn    -88.47     -2.33      98.8      ~~~~
+ASG  ASP A   37   37    T          Turn   -114.00      8.48      53.7      ~~~~
+ASG  ARG A   38   38    T          Turn   -104.37      7.23       6.3      ~~~~
+ASG  GLY A   39   39    T          Turn     73.10     16.27      21.3      ~~~~
+ASG  TRP A   40   40    C          Coil    -75.21    132.75      13.5      ~~~~
+ASG  ASP A   41   41    C          Coil    -86.38     75.84      35.8      ~~~~
+ASG  ILE A   42   42    H    AlphaHelix    -56.49    -43.91      26.6      ~~~~
+ASG  ASP A   43   43    H    AlphaHelix    -65.70    -27.86      85.4      ~~~~
+ASG  ARG A   44   44    H    AlphaHelix    -84.07    -38.06     130.9      ~~~~
+ASG  ILE A   45   45    H    AlphaHelix    -80.24    -24.18      18.6      ~~~~
+ASG  TYR A   46   46    B        Bridge    -80.05    117.68      38.5      ~~~~
+ASG  ASP A   47   47    T          Turn   -139.56    107.58       2.4      ~~~~
+ASG  PRO A   48   48    T          Turn    -59.27    -10.05      13.9      ~~~~
+ASG  ARG A   49   49    T          Turn   -101.69    -25.91      13.2      ~~~~
+ASG  SER A   50   50    T          Turn     50.17     40.19      23.8      ~~~~
+ASG  GLU A   51   51    C          Coil    -92.69    -22.81      90.0      ~~~~
+ASG  ARG A   52   52    T          Turn    -82.70    135.11      82.8      ~~~~
+ASG  PRO A   53   53    T          Turn    -54.39    141.43     127.5      ~~~~
+ASG  GLY A   54   54    T          Turn     74.55     19.47      50.2      ~~~~
+ASG  THR A   55   55    T          Turn   -118.52    159.01       9.8      ~~~~
+ASG  VAL A   56   56    B        Bridge   -131.93    143.84       0.0      ~~~~
+ASG  TYR A   57   57    C          Coil    -86.24      5.56      21.5      ~~~~
+ASG  VAL A   58   58    C          Coil   -123.32    154.89       5.4      ~~~~
+ASG  ARG A   59   59    C          Coil   -129.15     12.51      84.6      ~~~~
+ASG  GLU A   60   60    E        Strand   -125.92    154.92      65.0      ~~~~
+ASG  GLY A   61   61    E        Strand   -167.72   -170.74       1.0      ~~~~
+ASG  GLY A   62   62    B        Bridge   -104.21     96.13       1.2      ~~~~
+ASG  PHE A   63   63    C          Coil   -106.07    150.63       6.3      ~~~~
+ASG  LEU A   64   64    T          Turn    -77.57    140.99      15.5      ~~~~
+ASG  ASP A   65   65    T          Turn    -67.11    -40.16     120.2      ~~~~
+ASG  ASP A   66   66    T          Turn   -132.20     59.99      75.6      ~~~~
+ASG  VAL A   67   67    T          Turn    -68.28    -27.75       2.0      ~~~~
+ASG  ALA A   68   68    T          Turn    -82.15    -15.75       0.4      ~~~~
+ASG  GLY A   69   69    E        Strand    -72.58    127.94       4.0      ~~~~
+ASG  PHE A   70   70    E        Strand   -153.71    139.54       0.7      ~~~~
+ASG  ASP A   71   71    C          Coil    -89.47     76.19       8.6      ~~~~
+ASG  ALA A   72   72    G      310Helix    -60.15    -41.03       3.8      ~~~~
+ASG  ASP A   73   73    G      310Helix    -62.07    -35.90      98.0      ~~~~
+ASG  PHE A   74   74    G      310Helix    -59.58    -42.97       1.9      ~~~~
+ASG  PHE A   75   75    G      310Helix    -87.82     -0.41      18.0      ~~~~
+ASG  GLY A   76   76    C          Coil     72.17     27.98      66.8      ~~~~
+ASG  ILE A   77   77    C          Coil    -99.29    134.74       8.9      ~~~~
+ASG  SER A   78   78    C          Coil    -69.43    153.25      57.5      ~~~~
+ASG  PRO A   79   79    H    AlphaHelix    -56.34    -36.08      71.2      ~~~~
+ASG  HIS A   80   80    H    AlphaHelix    -68.73    -43.25     152.0      ~~~~
+ASG  GLU A   81   81    H    AlphaHelix    -66.14    -41.70      79.4      ~~~~
+ASG  ALA A   82   82    H    AlphaHelix    -60.56    -40.71       0.0      ~~~~
+ASG  ALA A   83   83    H    AlphaHelix    -64.55    -35.24      20.6      ~~~~
+ASG  SER A   84   84    H    AlphaHelix    -82.92    -10.87      50.6      ~~~~
+ASG  MET A   85   85    C          Coil    -76.68    135.42       4.5      ~~~~
+ASG  ASP A   86   86    C          Coil    -53.68    128.29       0.4      ~~~~
+ASG  PRO A   87   87    H    AlphaHelix    -50.99    -30.26       0.2      ~~~~
+ASG  GLN A   88   88    H    AlphaHelix    -62.45    -37.38       0.0      ~~~~
+ASG  GLN A   89   89    H    AlphaHelix    -66.72    -41.94       4.5      ~~~~
+ASG  ARG A   90   90    H    AlphaHelix    -61.77    -47.87       2.8      ~~~~
+ASG  LEU A   91   91    H    AlphaHelix    -63.21    -39.37      11.4      ~~~~
+ASG  LEU A   92   92    H    AlphaHelix    -64.04    -38.80       1.0      ~~~~
+ASG  LEU A   93   93    H    AlphaHelix    -61.45    -55.10       3.4      ~~~~
+ASG  GLU A   94   94    H    AlphaHelix    -62.21    -47.40       2.6      ~~~~
+ASG  THR A   95   95    H    AlphaHelix    -68.65    -33.93       0.2      ~~~~
+ASG  SER A   96   96    H    AlphaHelix    -66.59    -41.55       0.0      ~~~~
+ASG  TRP A   97   97    H    AlphaHelix    -59.59    -50.09      12.0      ~~~~
+ASG  GLU A   98   98    H    AlphaHelix    -60.22    -42.01       7.8      ~~~~
+ASG  ALA A   99   99    H    AlphaHelix    -60.74    -40.50       0.0      ~~~~
+ASG  LEU A  100  100    H    AlphaHelix    -68.16    -42.63       0.0      ~~~~
+ASG  GLU A  101  101    H    AlphaHelix    -61.11    -41.15       1.9      ~~~~
+ASG  ARG A  102  102    H    AlphaHelix    -66.02    -29.12      41.2      ~~~~
+ASG  ALA A  103  103    H    AlphaHelix    -70.97     -7.73       0.0      ~~~~
+ASG  GLY A  104  104    C          Coil     63.49     39.96       9.3      ~~~~
+ASG  LEU A  105  105    C          Coil   -105.61    139.92      21.1      ~~~~
+ASG  ASP A  106  106    C          Coil    -73.19    113.93      31.6      ~~~~
+ASG  PRO A  107  107    G      310Helix    -58.29    -29.14       0.2      ~~~~
+ASG  THR A  108  108    G      310Helix    -69.30    -22.80      60.2      ~~~~
+ASG  SER A  109  109    G      310Helix    -73.55    -15.67      76.1      ~~~~
+ASG  LEU A  110  110    T          Turn    -84.85     -3.96      18.0      ~~~~
+ASG  ARG A  111  111    T          Turn    -55.49    128.71     176.1      ~~~~
+ASG  GLY A  112  112    T          Turn     76.84      2.75      40.8      ~~~~
+ASG  SER A  113  113    T          Turn    -78.00    153.27      27.8      ~~~~
+ASG  ARG A  114  114    C          Coil    -80.17     57.52     131.5      ~~~~
+ASG  THR A  115  115    E        Strand    -93.43    125.81       1.5      ~~~~
+ASG  GLY A  116  116    E        Strand    -89.08    156.91       0.0      ~~~~
+ASG  VAL A  117  117    E        Strand   -127.44    119.84       1.4      ~~~~
+ASG  PHE A  118  118    E        Strand   -124.00    101.06      11.0      ~~~~
+ASG  ALA A  119  119    E        Strand   -112.72    121.78       0.6      ~~~~
+ASG  GLY A  120  120    E        Strand    -81.09    126.23       0.0      ~~~~
+ASG  MET A  121  121    E        Strand   -149.30    138.39       3.9      ~~~~
+ASG  MET A  122  122    C          Coil   -133.96     -7.74      39.7      ~~~~
+ASG  HIS A  123  123    C          Coil   -110.54    139.09      15.9      ~~~~
+ASG  HIS A  124  124    C          Coil   -136.86     39.10      74.5      ~~~~
+ASG  ASP A  125  125    C          Coil    -97.37     -4.92      24.2      ~~~~
+ASG  TYR A  126  126    T          Turn    -70.62    146.08       8.6      ~~~~
+ASG  ALA A  127  127    T          Turn    -49.98    131.74      19.1      ~~~~
+ASG  TYR A  128  128    T          Turn     57.13     24.49     177.8      ~~~~
+ASG  SER A  129  129    T          Turn   -109.26     13.29       2.9      ~~~~
+ASG  SER A  130  130    T          Turn    -58.68    -19.63     101.8      ~~~~
+ASG  ASN A  131  131    T          Turn   -127.21     15.65     139.4      ~~~~
+ASG  SER A  132  132    H    AlphaHelix    -92.64      0.14       8.8      ~~~~
+ASG  GLY A  133  133    H    AlphaHelix    -53.85    -41.41      10.7      ~~~~
+ASG  ALA A  134  134    H    AlphaHelix    -62.51    -26.80      73.4      ~~~~
+ASG  LEU A  135  135    H    AlphaHelix    -71.61    -21.65      84.8      ~~~~
+ASG  ALA A  136  136    H    AlphaHelix    -58.54    -47.00       1.0      ~~~~
+ASG  SER A  137  137    H    AlphaHelix    -83.91    -42.34       1.6      ~~~~
+ASG  GLY A  138  138    H    AlphaHelix    -63.67    -39.47      27.7      ~~~~
+ASG  ARG A  139  139    H    AlphaHelix    -66.58    -35.33      36.0      ~~~~
+ASG  VAL A  140  140    H    AlphaHelix    -61.38    -47.34       1.4      ~~~~
+ASG  ALA A  141  141    H    AlphaHelix    -64.76    -39.92      10.9      ~~~~
+ASG  TYR A  142  142    H    AlphaHelix    -61.89    -53.02     191.3      ~~~~
+ASG  VAL A  143  143    H    AlphaHelix    -65.87    -39.28      25.1      ~~~~
+ASG  LEU A  144  144    H    AlphaHelix    -87.42     -8.60       6.5      ~~~~
+ASG  GLY A  145  145    C          Coil     68.09     35.41      22.1      ~~~~
+ASG  LEU A  146  146    C          Coil    -84.99    136.17      12.0      ~~~~
+ASG  GLU A  147  147    C          Coil   -113.15      0.39     139.8      ~~~~
+ASG  GLY A  148  148    C          Coil    -72.82    176.67      13.6      ~~~~
+ASG  PRO A  149  149    C          Coil    -56.53    130.93      32.5      ~~~~
+ASG  ALA A  150  150    E        Strand   -121.77    114.50      37.7      ~~~~
+ASG  VAL A  151  151    E        Strand   -139.29    136.13      53.1      ~~~~
+ASG  SER A  152  152    E        Strand    -97.32    134.38      42.8      ~~~~
+ASG  VAL A  153  153    E        Strand   -124.78    131.56       7.7      ~~~~
+ASG  ASP A  154  154    C          Coil   -121.42    112.30      92.9      ~~~~
+ASG  THR A  155  155    C          Coil   -132.65     31.72      16.7      ~~~~
+ASG  ALA A  156  156    G      310Helix     53.84   -125.83       7.4      ~~~~
+ASG  CYS A  157  157    G      310Helix    -62.71    -17.57      11.2      ~~~~
+ASG  SER A  158  158    G      310Helix    -96.85     -1.36       0.0      ~~~~
+ASG  SER A  159  159    H    AlphaHelix    -50.36    -43.48       0.0      ~~~~
+ASG  SER A  160  160    H    AlphaHelix    -68.83    -34.64       1.7      ~~~~
+ASG  LEU A  161  161    H    AlphaHelix    -75.47    -34.46       0.8      ~~~~
+ASG  VAL A  162  162    H    AlphaHelix    -67.38    -42.40       1.6      ~~~~
+ASG  ALA A  163  163    H    AlphaHelix    -58.32    -44.41       0.0      ~~~~
+ASG  LEU A  164  164    H    AlphaHelix    -62.62    -42.64       2.2      ~~~~
+ASG  HIS A  165  165    H    AlphaHelix    -58.75    -43.83      24.3      ~~~~
+ASG  TRP A  166  166    H    AlphaHelix    -72.09    -36.43     110.1      ~~~~
+ASG  ALA A  167  167    H    AlphaHelix    -58.56    -41.13       0.0      ~~~~
+ASG  ILE A  168  168    H    AlphaHelix    -62.17    -43.76       0.6      ~~~~
+ASG  GLN A  169  169    H    AlphaHelix    -63.23    -45.16     100.2      ~~~~
+ASG  ALA A  170  170    H    AlphaHelix    -62.18    -40.83       3.9      ~~~~
+ASG  LEU A  171  171    H    AlphaHelix    -64.87    -42.69       0.0      ~~~~
+ASG  ARG A  172  172    H    AlphaHelix    -68.04    -35.79     131.6      ~~~~
+ASG  SER A  173  173    H    AlphaHelix    -75.62    -14.21      85.7      ~~~~
+ASG  GLY A  174  174    T          Turn     78.66     14.98      21.7      ~~~~
+ASG  GLU A  175  175    T          Turn    -66.93    -34.39     112.1      ~~~~
+ASG  CYS A  176  176    T          Turn   -130.18    161.70       0.0      ~~~~
+ASG  THR A  177  177    T          Turn   -101.56    -27.21      44.1      ~~~~
+ASG  LEU A  178  178    E        Strand   -137.80    154.24       7.6      ~~~~
+ASG  ALA A  179  179    E        Strand   -144.06    142.35       0.0      ~~~~
+ASG  LEU A  180  180    E        Strand    -91.62    124.59       0.2      ~~~~
+ASG  ALA A  181  181    E        Strand   -136.24    133.93       0.0      ~~~~
+ASG  GLY A  182  182    E        Strand    175.62   -152.28       0.8      ~~~~
+ASG  GLY A  183  183    E        Strand   -163.38    162.86       0.0      ~~~~
+ASG  VAL A  184  184    E        Strand   -139.29    147.18       0.0      ~~~~
+ASG  THR A  185  185    E        Strand   -144.31    125.67       0.0      ~~~~
+ASG  VAL A  186  186    C          Coil   -126.73    131.90       0.0      ~~~~
+ASG  MET A  187  187    T          Turn    -93.92     91.70       0.2      ~~~~
+ASG  SER A  188  188    T          Turn    -71.32    -30.46       6.3      ~~~~
+ASG  THR A  189  189    T          Turn   -117.01    162.76      43.1      ~~~~
+ASG  PRO A  190  190    H    AlphaHelix    -78.20      2.98      21.6      ~~~~
+ASG  GLU A  191  191    H    AlphaHelix    -51.97    -42.88     126.9      ~~~~
+ASG  THR A  192  192    H    AlphaHelix    -64.23    -38.21      18.6      ~~~~
+ASG  PHE A  193  193    H    AlphaHelix    -66.01    -40.88       1.6      ~~~~
+ASG  LEU A  194  194    H    AlphaHelix    -61.92    -46.73      38.9      ~~~~
+ASG  TYR A  195  195    H    AlphaHelix    -60.24    -52.10     108.7      ~~~~
+ASG  PHE A  196  196    H    AlphaHelix    -69.72    -29.18      37.3      ~~~~
+ASG  GLY A  197  197    H    AlphaHelix    -66.12    -44.93       1.1      ~~~~
+ASG  GLU A  198  198    H    AlphaHelix    -60.33    -39.56     156.4      ~~~~
+ASG  GLN A  199  199    H    AlphaHelix    -78.84     -1.65      72.2      ~~~~
+ASG  ARG A  200  200    C          Coil     52.25     31.47      81.1      ~~~~
+ASG  GLY A  201  201    C          Coil    -81.68     -5.90      15.3      ~~~~
+ASG  LEU A  202  202    B        Bridge    -92.40    137.22       4.8      ~~~~
+ASG  ALA A  203  203    T          Turn    -63.90    132.77       0.5      ~~~~
+ASG  ARG A  204  204    T          Turn    -62.59    -30.13      92.0      ~~~~
+ASG  ASP A  205  205    T          Turn    -93.82      8.36      59.6      ~~~~
+ASG  SER A  206  206    T          Turn     54.37     38.19       5.8      ~~~~
+ASG  ARG A  207  207    C          Coil   -132.40    132.16     112.4      ~~~~
+ASG  CYS A  208  208    C          Coil    -75.95    100.38       1.8      ~~~~
+ASG  LYS A  209  209    T          Turn    -85.58     57.67      25.9      ~~~~
+ASG  SER A  210  210    T          Turn    -55.67    125.04       0.0      ~~~~
+ASG  PHE A  211  211    T          Turn     63.86      5.19       0.4      ~~~~
+ASG  ALA A  212  212    B        Bridge    -79.03    154.48       1.7      ~~~~
+ASG  ASP A  213  213    T          Turn    -66.42    -27.72      46.0      ~~~~
+ASG  GLY A  214  214    T          Turn    -83.63     13.28      34.4      ~~~~
+ASG  ALA A  215  215    T          Turn    -64.71    118.69      13.4      ~~~~
+ASG  ASP A  216  216    C          Coil   -126.96      4.21      65.1      ~~~~
+ASG  GLY A  217  217    C          Coil    151.99    179.39       3.1      ~~~~
+ASG  THR A  218  218    B        Bridge    -94.39    163.84       6.3      ~~~~
+ASG  ALA A  219  219    C          Coil   -116.83    121.72       4.5      ~~~~
+ASG  LEU A  220  220    B        Bridge    -75.73    136.45       2.5      ~~~~
+ASG  SER A  221  221    B        Bridge   -142.06    167.80       1.4      ~~~~
+ASG  GLU A  222  222    C          Coil   -122.40    167.93       0.0      ~~~~
+ASG  GLY A  223  223    E        Strand    165.85    171.11       0.0      ~~~~
+ASG  VAL A  224  224    E        Strand   -138.46    140.24       0.0      ~~~~
+ASG  GLY A  225  225    E        Strand   -143.93    129.71       0.0      ~~~~
+ASG  MET A  226  226    E        Strand   -126.56    136.68       0.4      ~~~~
+ASG  LEU A  227  227    E        Strand   -112.19    138.38       2.2      ~~~~
+ASG  VAL A  228  228    E        Strand    -90.53    120.48       0.2      ~~~~
+ASG  VAL A  229  229    E        Strand   -122.45    142.99       0.0      ~~~~
+ASG  GLU A  230  230    E        Strand   -149.48    157.90       7.0      ~~~~
+ASG  ARG A  231  231    C          Coil    -61.61    134.35      63.0      ~~~~
+ASG  LEU A  232  232    H    AlphaHelix    -54.59    -37.03      42.6      ~~~~
+ASG  SER A  233  233    H    AlphaHelix    -64.45    -37.83      80.1      ~~~~
+ASG  ASP A  234  234    H    AlphaHelix    -74.65    -44.87      16.0      ~~~~
+ASG  ALA A  235  235    H    AlphaHelix    -55.67    -45.68       0.0      ~~~~
+ASG  ARG A  236  236    H    AlphaHelix    -64.10    -41.71     148.2      ~~~~
+ASG  ARG A  237  237    H    AlphaHelix    -66.20    -37.94     180.1      ~~~~
+ASG  LEU A  238  238    H    AlphaHelix    -89.37     -5.56      92.8      ~~~~
+ASG  GLY A  239  239    C          Coil     72.13     22.69      55.7      ~~~~
+ASG  HIS A  240  240    C          Coil    -71.40    145.56      29.6      ~~~~
+ASG  PRO A  241  241    C          Coil    -62.45    150.10      46.8      ~~~~
+ASG  VAL A  242  242    C          Coil   -122.22    108.38      36.0      ~~~~
+ASG  MET A  243  243    C          Coil    -78.38    -42.76      24.5      ~~~~
+ASG  ALA A  244  244    E        Strand   -160.06    172.77       0.0      ~~~~
+ASG  VAL A  245  245    E        Strand   -122.90    131.67       7.6      ~~~~
+ASG  VAL A  246  246    E        Strand    -81.80    117.87       2.5      ~~~~
+ASG  ARG A  247  247    E        Strand    -86.35    -38.42      76.8      ~~~~
+ASG  GLY A  248  248    E        Strand   -165.98    156.44       0.0      ~~~~
+ASG  SER A  249  249    E        Strand   -146.47    156.17       8.8      ~~~~
+ASG  ALA A  250  250    E        Strand   -147.64    151.65       9.3      ~~~~
+ASG  VAL A  251  251    E        Strand   -129.72    134.88      45.0      ~~~~
+ASG  ASN A  252  252    E        Strand   -143.88   -175.21      22.2      ~~~~
+ASG  GLN A  253  253    E        Strand   -124.79    149.22      83.7      ~~~~
+ASG  ASP A  254  254    T          Turn    -63.30    -29.99      10.5      ~~~~
+ASG  GLY A  255  255    T          Turn     67.81   -139.35      51.3      ~~~~
+ASG  ALA A  256  256    T          Turn    -77.92     76.99     115.2      ~~~~
+ASG  SER A  257  257    T          Turn    -84.27   -169.96      35.8      ~~~~
+ASG  ASN A  258  258    C          Coil    -70.24    -14.27     154.0      ~~~~
+ASG  GLY A  259  259    T          Turn   -175.04    156.36      29.8      ~~~~
+ASG  LEU A  260  260    T          Turn    -53.01    -42.60     145.3      ~~~~
+ASG  THR A  261  261    T          Turn    -96.36     -4.43      72.5      ~~~~
+ASG  ALA A  262  262    T          Turn    -80.10    129.07      20.6      ~~~~
+ASG  PRO A  263  263    C          Coil    -69.86    153.00      37.3      ~~~~
+ASG  SER A  264  264    C          Coil   -118.43    108.39      18.0      ~~~~
+ASG  GLY A  265  265    H    AlphaHelix    -53.78    -46.27      14.3      ~~~~
+ASG  PRO A  266  266    H    AlphaHelix    -58.89    -38.70      78.1      ~~~~
+ASG  ALA A  267  267    H    AlphaHelix    -69.44    -40.58       0.0      ~~~~
+ASG  GLN A  268  268    H    AlphaHelix    -60.43    -43.85       2.4      ~~~~
+ASG  GLN A  269  269    H    AlphaHelix    -60.78    -39.65      44.5      ~~~~
+ASG  ARG A  270  270    H    AlphaHelix    -65.26    -46.75     116.3      ~~~~
+ASG  VAL A  271  271    H    AlphaHelix    -64.34    -39.47       0.0      ~~~~
+ASG  ILE A  272  272    H    AlphaHelix    -59.85    -50.39       1.6      ~~~~
+ASG  ARG A  273  273    H    AlphaHelix    -63.51    -37.79     112.3      ~~~~
+ASG  GLN A  274  274    H    AlphaHelix    -63.34    -45.20      87.8      ~~~~
+ASG  ALA A  275  275    H    AlphaHelix    -64.91    -41.73       0.0      ~~~~
+ASG  LEU A  276  276    H    AlphaHelix    -62.46    -43.10       3.8      ~~~~
+ASG  ASN A  277  277    H    AlphaHelix    -63.23    -42.04     130.6      ~~~~
+ASG  ALA A  278  278    H    AlphaHelix    -64.53    -32.52      55.1      ~~~~
+ASG  ALA A  279  279    H    AlphaHelix    -77.66    -16.62       7.6      ~~~~
+ASG  GLY A  280  280    C          Coil     66.41     36.14      62.3      ~~~~
+ASG  LEU A  281  281    C          Coil   -121.86    158.89      15.5      ~~~~
+ASG  THR A  282  282    C          Coil    -99.88    161.51      73.6      ~~~~
+ASG  PRO A  283  283    G      310Helix    -54.94    -34.24      42.3      ~~~~
+ASG  ALA A  284  284    G      310Helix    -71.46    -14.33      31.2      ~~~~
+ASG  ASP A  285  285    G      310Helix    -81.22     -5.31      46.9      ~~~~
+ASG  VAL A  286  286    C          Coil   -109.79    133.24       0.0      ~~~~
+ASG  ASP A  287  287    C          Coil    -96.23    -35.56      14.6      ~~~~
+ASG  VAL A  288  288    E        Strand   -137.55    146.05       5.6      ~~~~
+ASG  VAL A  289  289    E        Strand   -121.25    123.92       0.2      ~~~~
+ASG  GLU A  290  290    E        Strand    -82.75    102.16       3.8      ~~~~
+ASG  ALA A  291  291    C          Coil    -67.62    163.29       1.4      ~~~~
+ASG  HIS A  292  292    C          Coil    -62.25    -46.61      16.2      ~~~~
+ASG  GLY A  293  293    C          Coil     41.09     63.78       0.0      ~~~~
+ASG  THR A  294  294    C          Coil    -79.48    -13.52      12.8      ~~~~
+ASG  GLY A  295  295    C          Coil     80.47     15.14       0.0      ~~~~
+ASG  THR A  296  296    C          Coil    -80.51    140.13      37.9      ~~~~
+ASG  ALA A  297  297    C          Coil    -58.92    -32.34      53.6      ~~~~
+ASG  LEU A  298  298    H    AlphaHelix    -91.42    -41.05      78.4      ~~~~
+ASG  GLY A  299  299    H    AlphaHelix    -70.27    -45.02       9.7      ~~~~
+ASG  ASP A  300  300    H    AlphaHelix    -60.67    -45.44       2.0      ~~~~
+ASG  PRO A  301  301    H    AlphaHelix    -62.02    -39.82      12.8      ~~~~
+ASG  ILE A  302  302    H    AlphaHelix    -62.95    -46.10      38.7      ~~~~
+ASG  GLU A  303  303    H    AlphaHelix    -64.08    -48.18       3.8      ~~~~
+ASG  ALA A  304  304    H    AlphaHelix    -59.59    -42.48       0.4      ~~~~
+ASG  GLN A  305  305    H    AlphaHelix    -65.80    -38.19      93.8      ~~~~
+ASG  ALA A  306  306    H    AlphaHelix    -64.52    -39.03       1.1      ~~~~
+ASG  VAL A  307  307    H    AlphaHelix    -68.55    -43.48       1.2      ~~~~
+ASG  LEU A  308  308    H    AlphaHelix    -57.78    -43.21       2.4      ~~~~
+ASG  ALA A  309  309    H    AlphaHelix    -73.85     -9.79      35.0      ~~~~
+ASG  THR A  310  310    T          Turn   -118.77    -81.67       5.2      ~~~~
+ASG  TYR A  311  311    T          Turn    -66.53    -29.03       0.2      ~~~~
+ASG  GLY A  312  312    T          Turn    -73.38    -10.59       4.8      ~~~~
+ASG  GLN A  313  313    T          Turn    -91.81    139.40      92.9      ~~~~
+ASG  GLY A  314  314    T          Turn     67.73     21.79      74.8      ~~~~
+ASG  ARG A  315  315    T          Turn    -83.32    149.11      28.6      ~~~~
+ASG  PRO A  316  316    T          Turn    -59.96    144.61      46.8      ~~~~
+ASG  GLU A  317  317    T          Turn    -56.82    -32.69     205.4      ~~~~
+ASG  ASP A  318  318    T          Turn    -88.74     -0.32     126.3      ~~~~
+ASG  ARG A  319  319    T          Turn   -134.96     68.87      73.1      ~~~~
+ASG  PRO A  320  320    T          Turn    -60.59    159.92      17.9      ~~~~
+ASG  LEU A  321  321    E        Strand    -76.13    132.93       0.0      ~~~~
+ASG  TRP A  322  322    E        Strand    -90.15    124.94      34.1      ~~~~
+ASG  LEU A  323  323    E        Strand   -116.08    117.58       0.0      ~~~~
+ASG  GLY A  324  324    E        Strand   -139.81    172.71       4.1      ~~~~
+ASG  SER A  325  325    C          Coil   -142.54    127.25       0.0      ~~~~
+ASG  VAL A  326  326    H    AlphaHelix    -66.23    -21.16       2.2      ~~~~
+ASG  LYS A  327  327    H    AlphaHelix    -61.62    -23.06       6.9      ~~~~
+ASG  SER A  328  328    H    AlphaHelix    -66.62    -19.56       3.7      ~~~~
+ASG  ASN A  329  329    H    AlphaHelix    -96.40    -52.06       2.7      ~~~~
+ASG  ILE A  330  330    H    AlphaHelix   -114.11      5.47       2.0      ~~~~
+ASG  GLY A  331  331    C          Coil     71.83   -170.64       7.6      ~~~~
+ASG  HIS A  332  332    B        Bridge    -89.09     98.37      10.0      ~~~~
+ASG  THR A  333  333    C          Coil    -77.85     18.48       1.6      ~~~~
+ASG  GLN A  334  334    G      310Helix     52.70   -116.96       5.0      ~~~~
+ASG  ALA A  335  335    G      310Helix    -61.82    -20.11       0.0      ~~~~
+ASG  ALA A  336  336    G      310Helix    -94.82      0.37       0.0      ~~~~
+ASG  ALA A  337  337    H    AlphaHelix    -66.14    -43.76       3.7      ~~~~
+ASG  GLY A  338  338    H    AlphaHelix    -62.78    -41.74       1.5      ~~~~
+ASG  VAL A  339  339    H    AlphaHelix    -70.04    -31.95       2.2      ~~~~
+ASG  ALA A  340  340    H    AlphaHelix    -60.42    -42.54       0.0      ~~~~
+ASG  GLY A  341  341    H    AlphaHelix    -60.91    -42.97       2.1      ~~~~
+ASG  ILE A  342  342    H    AlphaHelix    -60.16    -49.82       0.2      ~~~~
+ASG  ILE A  343  343    H    AlphaHelix    -59.54    -48.76       0.6      ~~~~
+ASG  LYS A  344  344    H    AlphaHelix    -53.95    -47.93       5.1      ~~~~
+ASG  MET A  345  345    H    AlphaHelix    -73.69    -32.95       1.6      ~~~~
+ASG  VAL A  346  346    H    AlphaHelix    -63.36    -47.90       0.3      ~~~~
+ASG  GLU A  347  347    H    AlphaHelix    -65.81    -41.31       1.0      ~~~~
+ASG  ALA A  348  348    H    AlphaHelix    -57.38    -43.58       0.0      ~~~~
+ASG  MET A  349  349    H    AlphaHelix    -64.95    -40.14       1.4      ~~~~
+ASG  ARG A  350  350    H    AlphaHelix    -67.38    -40.37     120.9      ~~~~
+ASG  HIS A  351  351    H    AlphaHelix    -82.73    -13.92     103.7      ~~~~
+ASG  GLY A  352  352    C          Coil     67.18     36.11      13.7      ~~~~
+ASG  GLU A  353  353    E        Strand   -136.08    135.97      62.1      ~~~~
+ASG  VAL A  354  354    E        Strand    -93.39    108.93       5.0      ~~~~
+ASG  PRO A  355  355    C          Coil    -69.74    153.93       5.2      ~~~~
+ASG  LYS A  356  356    C          Coil    -66.85    146.98      71.1      ~~~~
+ASG  THR A  357  357    C          Coil    -89.26    146.05       3.9      ~~~~
+ASG  LEU A  358  358    C          Coil    -95.20    165.29      20.2      ~~~~
+ASG  HIS A  359  359    C          Coil     65.10     14.75      60.7      ~~~~
+ASG  VAL A  360  360    T          Turn    -85.50     89.22      25.0      ~~~~
+ASG  ASP A  361  361    T          Turn    -67.99    -48.22     113.2      ~~~~
+ASG  GLN A  362  362    T          Turn   -147.30    150.37      79.1      ~~~~
+ASG  PRO A  363  363    B        Bridge    -58.83    144.27      63.3      ~~~~
+ASG  SER A  364  364    T          Turn    -50.97    130.97       8.9      ~~~~
+ASG  LYS A  365  365    T          Turn    -75.14    -17.33     130.1      ~~~~
+ASG  GLU A  366  366    T          Turn    -72.42    -11.73      70.7      ~~~~
+ASG  VAL A  367  367    T          Turn   -103.77    126.42       8.5      ~~~~
+ASG  ASP A  368  368    T          Turn    -77.81     83.05      87.5      ~~~~
+ASG  TRP A  369  369    T          Turn    -61.46    -15.25      55.6      ~~~~
+ASG  SER A  370  370    T          Turn    -77.94    -13.76     104.1      ~~~~
+ASG  ALA A  371  371    T          Turn    -71.05    -11.99      50.3      ~~~~
+ASG  GLY A  372  372    T          Turn   -167.98    169.97      18.9      ~~~~
+ASG  ALA A  373  373    C          Coil    -88.44     74.94      36.5      ~~~~
+ASG  VAL A  374  374    E        Strand   -126.08    132.16       9.4      ~~~~
+ASG  GLU A  375  375    E        Strand   -127.55    150.38      87.5      ~~~~
+ASG  LEU A  376  376    C          Coil    -93.88    124.52      16.8      ~~~~
+ASG  PRO A  377  377    T          Turn    -75.16     88.57       2.0      ~~~~
+ASG  THR A  378  378    T          Turn    -73.16    -18.32      76.9      ~~~~
+ASG  GLU A  379  379    T          Turn   -128.92    154.04     144.5      ~~~~
+ASG  ALA A  380  380    T          Turn    -61.95    140.07      43.5      ~~~~
+ASG  ARG A  381  381    E        Strand   -129.90    143.03     100.8      ~~~~
+ASG  PRO A  382  382    E        Strand    -64.78    141.16     112.7      ~~~~
+ASG  TRP A  383  383    C          Coil   -110.47     84.44      12.4      ~~~~
+ASG  PRO A  384  384    C          Coil    -68.02    152.25      85.2      ~~~~
+ASG  GLU A  385  385    T          Turn    -72.48    136.83      99.7      ~~~~
+ASG  VAL A  386  386    B        Bridge   -110.33    124.51      29.4      ~~~~
+ASG  ASP A  387  387    T          Turn     49.49     31.87     155.4      ~~~~
+ASG  GLY A  388  388    T          Turn     71.77      5.38      70.9      ~~~~
+ASG  ARG A  389  389    B        Bridge    -78.11    150.75      40.8      ~~~~
+ASG  PRO A  390  390    C          Coil    -65.34    150.72      36.1      ~~~~
+ASG  ARG A  391  391    C          Coil    -61.45    141.79      32.7      ~~~~
+ASG  ARG A  392  392    E        Strand   -135.30    142.38      23.9      ~~~~
+ASG  ALA A  393  393    E        Strand   -133.76    146.51       0.0      ~~~~
+ASG  GLY A  394  394    E        Strand    -97.17    144.43       0.0      ~~~~
+ASG  VAL A  395  395    E        Strand   -125.42    123.67       1.2      ~~~~
+ASG  SER A  396  396    E        Strand   -109.54    144.74       3.1      ~~~~
+ASG  SER A  397  397    E        Strand   -148.91    126.28       0.0      ~~~~
+ASG  PHE A  398  398    E        Strand   -119.82    113.54      11.7      ~~~~
+ASG  GLY A  399  399    T          Turn    -71.47    145.23       6.3      ~~~~
+ASG  ILE A  400  400    T          Turn    -63.75    -16.96      54.9      ~~~~
+ASG  SER A  401  401    T          Turn    -80.64      2.20      47.6      ~~~~
+ASG  GLY A  402  402    T          Turn     84.42      1.87       2.7      ~~~~
+ASG  THR A  403  403    E        Strand    -83.41    113.48      24.7      ~~~~
+ASG  ASN A  404  404    E        Strand   -100.51    142.72       0.4      ~~~~
+ASG  ALA A  405  405    E        Strand   -132.20    141.19       0.8      ~~~~
+ASG  HIS A  406  406    E        Strand   -136.54    132.96       0.0      ~~~~
+ASG  VAL A  407  407    E        Strand   -126.08    131.67       1.0      ~~~~
+ASG  VAL A  408  408    E        Strand   -106.13    120.92       0.0      ~~~~
+ASG  ILE A  409  409    E        Strand   -115.82    152.38       0.0      ~~~~
+ASG  GLU A  410  410    E        Strand   -129.97    157.87      22.4      ~~~~
+ASG  GLN A  411  411    E        Strand    -53.87    143.99      33.0      ~~~~
+ASG  ALA A  412  412    C          Coil    -55.83    134.57      23.4      ~~~~
+ASG  PRO A  413  413    C          Coil    -62.56    135.36      47.5      ~~~~
+ASG  THR A  414  414    C          Coil    -56.26    109.11     136.6      ~~~~
+ASG  GLY A  415  415    C          Coil    -63.35    157.43      61.3      ~~~~
+ASG  GLU A  416  416    C          Coil    -55.50    125.71     192.7      ~~~~
+ASG  ALA A  417  417    C          Coil    -54.11    116.40      92.1      ~~~~
+ASG  ILE A  418  418    C          Coil    -56.60    117.66     145.2      ~~~~
+ASG  PRO A  419  419    C          Coil    -56.51    128.12     102.6      ~~~~
+ASG  GLU A  420  420    C          Coil    -57.03    110.72     170.4      ~~~~
+ASG  ARG A  421  421    C          Coil    -75.80    135.02     187.6      ~~~~
+ASG  ALA A  422  422    C          Coil    -61.79    115.18      89.4      ~~~~
+ASG  ALA A  423  423    C          Coil    -65.97    129.46      75.5      ~~~~
+ASG  VAL A  424  424    C          Coil    -85.46    115.59      80.8      ~~~~
+ASG  ALA A  425  425    C          Coil    -64.47    143.81      87.8      ~~~~
+ASG  GLY A  426  426    C          Coil    131.19    177.69      20.1      ~~~~
+ASG  PRO A  427  427    C          Coil    -66.91    143.86      25.2      ~~~~
+ASG  VAL A  428  428    E        Strand   -133.08    166.57       5.0      ~~~~
+ASG  VAL A  429  429    E        Strand    -92.57    128.89       0.2      ~~~~
+ASG  VAL A  430  430    E        Strand   -113.65     94.33       0.0      ~~~~
+ASG  PRO A  431  431    E        Strand    -81.99    138.95       7.9      ~~~~
+ASG  VAL A  432  432    E        Strand   -129.35    140.68       4.1      ~~~~
+ASG  SER A  433  433    E        Strand   -143.77    156.14      12.6      ~~~~
+ASG  ALA A  434  434    E        Strand   -154.45    166.23       0.0      ~~~~
+ASG  LYS A  435  435    C          Coil    -80.85    -14.88      82.0      ~~~~
+ASG  SER A  436  436    C          Coil   -139.81    160.51      36.5      ~~~~
+ASG  PRO A  437  437    H    AlphaHelix    -63.51    -33.71      70.4      ~~~~
+ASG  GLY A  438  438    H    AlphaHelix    -64.23    -51.89      16.9      ~~~~
+ASG  ALA A  439  439    H    AlphaHelix    -59.19    -36.49       0.0      ~~~~
+ASG  LEU A  440  440    H    AlphaHelix    -61.86    -41.89      14.6      ~~~~
+ASG  ARG A  441  441    H    AlphaHelix    -67.01    -41.33      91.6      ~~~~
+ASG  ASP A  442  442    H    AlphaHelix    -71.22    -35.74      44.7      ~~~~
+ASG  GLN A  443  443    H    AlphaHelix    -57.58    -48.32      14.0      ~~~~
+ASG  ALA A  444  444    H    AlphaHelix    -61.13    -38.43       0.0      ~~~~
+ASG  ARG A  445  445    H    AlphaHelix    -65.48    -42.94     128.8      ~~~~
+ASG  ARG A  446  446    H    AlphaHelix    -63.70    -43.94     102.4      ~~~~
+ASG  LEU A  447  447    H    AlphaHelix    -67.20    -36.12       3.7      ~~~~
+ASG  HIS A  448  448    H    AlphaHelix    -61.57    -44.29      60.3      ~~~~
+ASG  ALA A  449  449    H    AlphaHelix    -58.22    -39.04      64.2      ~~~~
+ASG  LEU A  450  450    H    AlphaHelix    -67.97    -48.80      41.3      ~~~~
+ASG  ALA A  451  451    H    AlphaHelix    -67.15    -26.79       9.4      ~~~~
+ASG  ALA A  452  452    H    AlphaHelix    -89.55     -7.73      62.4      ~~~~
+ASG  SER A  453  453    T          Turn    -79.58    165.48      45.4      ~~~~
+ASG  ASP A  454  454    T          Turn    -63.49    -22.59     177.3      ~~~~
+ASG  ALA A  455  455    T          Turn    -91.63     14.31      79.6      ~~~~
+ASG  ALA A  456  456    T          Turn    -54.03    125.58       8.4      ~~~~
+ASG  PRO A  457  457    C          Coil    -70.33    163.98      20.0      ~~~~
+ASG  ALA A  458  458    C          Coil    -64.81    150.89      26.2      ~~~~
+ASG  ALA A  459  459    H    AlphaHelix    -55.73    -39.85       6.8      ~~~~
+ASG  ALA A  460  460    H    AlphaHelix    -67.38    -40.78      13.0      ~~~~
+ASG  ASP A  461  461    H    AlphaHelix    -67.34    -42.60      12.8      ~~~~
+ASG  LEU A  462  462    H    AlphaHelix    -63.40    -49.45       2.6      ~~~~
+ASG  GLY A  463  463    H    AlphaHelix    -60.97    -46.24       0.0      ~~~~
+ASG  TYR A  464  464    H    AlphaHelix    -61.24    -45.19      40.9      ~~~~
+ASG  SER A  465  465    H    AlphaHelix    -66.22    -43.45       0.0      ~~~~
+ASG  LEU A  466  466    H    AlphaHelix    -63.43    -40.56      15.3      ~~~~
+ASG  ALA A  467  467    H    AlphaHelix    -71.37    -30.96      15.6      ~~~~
+ASG  THR A  468  468    H    AlphaHelix   -110.62    -19.94      46.7      ~~~~
+ASG  THR A  469  469    H    AlphaHelix   -116.70      7.06       5.8      ~~~~
+ASG  ARG A  470  470    C          Coil   -129.83    145.00      20.4      ~~~~
+ASG  ALA A  471  471    C          Coil    -63.85    144.77       4.0      ~~~~
+ASG  ALA A  472  472    C          Coil    -99.34    101.05      52.8      ~~~~
+ASG  PHE A  473  473    T          Turn    -86.63   -175.53      22.9      ~~~~
+ASG  GLU A  474  474    T          Turn    -72.18    -41.19      77.8      ~~~~
+ASG  HIS A  475  475    E        Strand    -88.30    117.64      32.3      ~~~~
+ASG  ARG A  476  476    E        Strand   -126.39    149.46      30.0      ~~~~
+ASG  ALA A  477  477    E        Strand   -138.45    154.27       0.2      ~~~~
+ASG  VAL A  478  478    E        Strand   -130.71    129.08       0.0      ~~~~
+ASG  VAL A  479  479    E        Strand   -100.44    125.47       0.0      ~~~~
+ASG  VAL A  480  480    E        Strand    -98.36    115.69       5.4      ~~~~
+ASG  ALA A  481  481    E        Strand   -150.66    149.65       1.9      ~~~~
+ASG  ALA A  482  482    C          Coil   -106.42    -35.17      35.8      ~~~~
+ASG  GLU A  483  483    C          Coil   -115.60    159.87     135.3      ~~~~
+ASG  ARG A  484  484    H    AlphaHelix    -56.94    -40.10     137.5      ~~~~
+ASG  ALA A  485  485    H    AlphaHelix    -65.53    -36.60      72.7      ~~~~
+ASG  GLU A  486  486    H    AlphaHelix    -68.34    -38.61      72.3      ~~~~
+ASG  VAL A  487  487    H    AlphaHelix    -60.92    -49.88       2.8      ~~~~
+ASG  ALA A  488  488    H    AlphaHelix    -60.64    -43.68      13.0      ~~~~
+ASG  ALA A  489  489    H    AlphaHelix    -63.55    -42.74      54.2      ~~~~
+ASG  GLY A  490  490    H    AlphaHelix    -65.14    -42.43       0.0      ~~~~
+ASG  LEU A  491  491    H    AlphaHelix    -66.92    -37.78       0.0      ~~~~
+ASG  ALA A  492  492    H    AlphaHelix    -62.64    -46.19      23.5      ~~~~
+ASG  ALA A  493  493    H    AlphaHelix    -60.24    -38.79      13.0      ~~~~
+ASG  LEU A  494  494    H    AlphaHelix    -67.28    -42.08       8.7      ~~~~
+ASG  ALA A  495  495    H    AlphaHelix    -64.73    -37.61       4.6      ~~~~
+ASG  ASP A  496  496    H    AlphaHelix    -89.01      3.68     111.1      ~~~~
+ASG  ASP A  497  497    C          Coil     55.90     31.82     114.5      ~~~~
+ASG  THR A  498  498    C          Coil    -94.97    138.13      81.4      ~~~~
+ASG  ALA A  499  499    C          Coil    -65.50    125.36     112.9      ~~~~
+ASG  SER A  500  500    T          Turn   -132.33    138.92      36.2      ~~~~
+ASG  GLY A  501  501    T          Turn    -67.66    -14.37      66.0      ~~~~
+ASG  GLN A  502  502    T          Turn    -88.13    -15.32      56.2      ~~~~
+ASG  VAL A  503  503    E        Strand   -110.93    128.64      23.1      ~~~~
+ASG  VAL A  504  504    E        Strand   -113.87    129.11      16.4      ~~~~
+ASG  THR A  505  505    E        Strand   -120.35    152.89      86.3      ~~~~
+ASG  GLY A  506  506    E        Strand   -174.19    173.62      25.9      ~~~~
+ASG  ARG A  507  507    E        Strand   -117.75    143.30     126.5      ~~~~
+ASG  VAL A  508  508    C          Coil    -63.97    111.41      44.6      ~~~~
+ASG  THR A  509  509    C          Coil   -140.24    156.91      45.8      ~~~~
+ASG  GLY A  510  510    C          Coil     61.82    172.95      35.4      ~~~~
+ASG  ARG A  511  511    C          Coil   -128.78    -22.07     221.0      ~~~~
+ASG  ARG A  512  512    E        Strand   -122.85    145.94      91.6      ~~~~
+ASG  THR A  513  513    E        Strand   -121.99    133.57       2.0      ~~~~
+ASG  ALA A  514  514    E        Strand   -114.61    136.84       0.0      ~~~~
+ASG  PHE A  515  515    E        Strand    -95.36    129.54       0.4      ~~~~
+ASG  LEU A  516  516    E        Strand   -110.00    112.28       1.2      ~~~~
+ASG  PHE A  517  517    E        Strand    -85.86    126.38       0.0      ~~~~
+ASG  SER A  518  518    C          Coil    -63.79    145.64       0.6      ~~~~
+ASG  GLY A  519  519    T          Turn    -84.90    176.61      11.2      ~~~~
+ASG  GLN A  520  520    T          Turn    -62.94    141.08      53.9      ~~~~
+ASG  GLY A  521  521    T          Turn    113.30    -13.54      56.0      ~~~~
+ASG  SER A  522  522    T          Turn    -89.21    -11.85      13.5      ~~~~
+ASG  GLN A  523  523    T          Turn    -59.29    146.02      24.3      ~~~~
+ASG  ARG A  524  524    T          Turn   -145.65    154.45      48.6      ~~~~
+ASG  LEU A  525  525    T          Turn    -63.10    137.25      60.1      ~~~~
+ASG  GLY A  526  526    T          Turn     80.83     -0.81      19.6      ~~~~
+ASG  MET A  527  527    T          Turn    -54.82    133.26       0.0      ~~~~
+ASG  GLY A  528  528    T          Turn     77.38     -6.34       0.0      ~~~~
+ASG  ARG A  529  529    H    AlphaHelix    -66.97    -49.88     125.6      ~~~~
+ASG  GLU A  530  530    H    AlphaHelix    -66.88    -39.63      94.0      ~~~~
+ASG  LEU A  531  531    H    AlphaHelix    -63.53    -41.03       0.0      ~~~~
+ASG  SER A  532  532    H    AlphaHelix    -64.19    -36.54      18.4      ~~~~
+ASG  ALA A  533  533    H    AlphaHelix    -71.27    -31.27      92.9      ~~~~
+ASG  ARG A  534  534    H    AlphaHelix    -90.94    -44.50      65.9      ~~~~
+ASG  HIS A  535  535    C          Coil   -115.91    105.77      24.3      ~~~~
+ASG  PRO A  536  536    H    AlphaHelix    -59.12    -27.30      88.9      ~~~~
+ASG  ALA A  537  537    H    AlphaHelix    -69.10    -43.52      25.6      ~~~~
+ASG  PHE A  538  538    H    AlphaHelix    -63.88    -48.66       0.0      ~~~~
+ASG  ALA A  539  539    H    AlphaHelix    -57.60    -46.31      18.2      ~~~~
+ASG  ARG A  540  540    H    AlphaHelix    -61.90    -43.16     180.5      ~~~~
+ASG  ALA A  541  541    H    AlphaHelix    -67.52    -45.61      13.6      ~~~~
+ASG  PHE A  542  542    H    AlphaHelix    -61.44    -45.83       0.6      ~~~~
+ASG  ASP A  543  543    H    AlphaHelix    -63.67    -38.54      68.0      ~~~~
+ASG  ALA A  544  544    H    AlphaHelix    -64.28    -43.87      48.7      ~~~~
+ASG  VAL A  545  545    H    AlphaHelix    -66.09    -43.28       1.4      ~~~~
+ASG  LEU A  546  546    H    AlphaHelix    -61.96    -39.43      15.2      ~~~~
+ASG  GLY A  547  547    H    AlphaHelix    -60.82    -40.80      37.4      ~~~~
+ASG  GLU A  548  548    H    AlphaHelix    -73.63    -26.57      77.8      ~~~~
+ASG  LEU A  549  549    H    AlphaHelix    -80.84    -27.66       0.4      ~~~~
+ASG  GLU A  550  550    H    AlphaHelix    -51.88    -43.18     137.2      ~~~~
+ASG  PRO A  551  551    T          Turn    -71.65    -11.39      98.4      ~~~~
+ASG  HIS A  552  552    T          Turn   -109.41    -12.58      61.9      ~~~~
+ASG  VAL A  553  553    T          Turn   -120.46    130.09      17.1      ~~~~
+ASG  GLU A  554  554    C          Coil    -65.36    -29.60     181.5      ~~~~
+ASG  HIS A  555  555    C          Coil   -115.74    152.41     113.6      ~~~~
+ASG  SER A  556  556    C          Coil    -57.64    111.44      45.4      ~~~~
+ASG  LEU A  557  557    H    AlphaHelix    -57.92    -33.90       9.3      ~~~~
+ASG  ARG A  558  558    H    AlphaHelix    -61.54    -41.88      84.2      ~~~~
+ASG  GLU A  559  559    H    AlphaHelix    -68.87    -35.05     149.5      ~~~~
+ASG  VAL A  560  560    H    AlphaHelix    -69.63    -47.47      15.1      ~~~~
+ASG  VAL A  561  561    H    AlphaHelix    -72.13    -39.74       0.6      ~~~~
+ASG  TRP A  562  562    H    AlphaHelix   -100.40      3.94      40.9      ~~~~
+ASG  GLY A  563  563    C          Coil    -76.57   -156.04      37.6      ~~~~
+ASG  GLY A  564  564    C          Coil   -117.77     -3.76      70.0      ~~~~
+ASG  GLU A  565  565    C          Coil   -104.64     88.65     115.6      ~~~~
+ASG  ALA A  566  566    H    AlphaHelix    -56.47    -37.75      46.8      ~~~~
+ASG  HIS A  567  567    H    AlphaHelix    -66.18    -21.67     125.7      ~~~~
+ASG  VAL A  568  568    H    AlphaHelix    -77.58    -46.33      27.5      ~~~~
+ASG  LEU A  569  569    H    AlphaHelix    -61.49    -34.07       1.0      ~~~~
+ASG  ASP A  570  570    H    AlphaHelix    -70.58    -11.04      78.7      ~~~~
+ASG  ARG A  571  571    C          Coil    -64.48    130.10     123.6      ~~~~
+ASG  THR A  572  572    H    AlphaHelix    -58.04    -27.34       0.0      ~~~~
+ASG  GLU A  573  573    H    AlphaHelix    -63.91    -26.96      40.2      ~~~~
+ASG  PHE A  574  574    H    AlphaHelix   -105.88    -38.20       8.6      ~~~~
+ASG  ALA A  575  575    H    AlphaHelix    -60.44    -45.78       0.0      ~~~~
+ASG  GLN A  576  576    H    AlphaHelix    -62.10    -54.68       0.2      ~~~~
+ASG  PRO A  577  577    H    AlphaHelix    -69.04    -28.74       0.0      ~~~~
+ASG  ALA A  578  578    H    AlphaHelix    -67.30    -43.94       1.2      ~~~~
+ASG  LEU A  579  579    H    AlphaHelix    -60.91    -47.65       0.0      ~~~~
+ASG  PHE A  580  580    H    AlphaHelix    -53.69    -44.70       2.6      ~~~~
+ASG  ALA A  581  581    H    AlphaHelix    -64.72    -44.40       0.0      ~~~~
+ASG  VAL A  582  582    H    AlphaHelix    -65.94    -45.25       0.2      ~~~~
+ASG  GLU A  583  583    H    AlphaHelix    -65.10    -43.80       0.6      ~~~~
+ASG  VAL A  584  584    H    AlphaHelix    -63.91    -41.53       2.8      ~~~~
+ASG  ALA A  585  585    H    AlphaHelix    -65.94    -37.18       0.0      ~~~~
+ASG  LEU A  586  586    H    AlphaHelix    -62.79    -43.07       0.0      ~~~~
+ASG  PHE A  587  587    H    AlphaHelix    -60.02    -45.94      13.3      ~~~~
+ASG  ARG A  588  588    H    AlphaHelix    -67.18    -31.15     102.6      ~~~~
+ASG  LEU A  589  589    H    AlphaHelix    -64.61    -51.15       0.6      ~~~~
+ASG  LEU A  590  590    H    AlphaHelix    -58.62    -42.92       0.0      ~~~~
+ASG  ALA A  591  591    H    AlphaHelix    -61.88    -34.48      38.1      ~~~~
+ASG  SER A  592  592    H    AlphaHelix    -67.83    -19.83      42.8      ~~~~
+ASG  TRP A  593  593    H    AlphaHelix    -97.66     12.54       7.0      ~~~~
+ASG  GLY A  594  594    C          Coil     75.76      3.77      32.6      ~~~~
+ASG  VAL A  595  595    C          Coil    -80.64    121.30       1.9      ~~~~
+ASG  ARG A  596  596    C          Coil   -128.33    140.81     198.9      ~~~~
+ASG  PRO A  597  597    T          Turn    -86.76    153.22      12.5      ~~~~
+ASG  GLU A  598  598    T          Turn    -80.54    -27.64      74.6      ~~~~
+ASG  PHE A  599  599    E        Strand   -140.08    152.73      12.4      ~~~~
+ASG  VAL A  600  600    E        Strand   -125.23    144.41       0.0      ~~~~
+ASG  ALA A  601  601    E        Strand   -145.46    158.38       8.0      ~~~~
+ASG  GLY A  602  602    E        Strand   -132.97    176.85       1.3      ~~~~
+ASG  HIS A  603  603    C          Coil   -119.60    107.73      28.1      ~~~~
+ASG  SER A  604  604    C          Coil     56.68   -110.88      14.4      ~~~~
+ASG  VAL A  605  605    H    AlphaHelix    -57.98    -27.56       3.1      ~~~~
+ASG  GLY A  606  606    H    AlphaHelix    -61.39    -26.98       0.0      ~~~~
+ASG  GLU A  607  607    H    AlphaHelix    -66.33    -25.48       0.0      ~~~~
+ASG  LEU A  608  608    H    AlphaHelix    -66.93    -39.43       0.4      ~~~~
+ASG  ALA A  609  609    H    AlphaHelix    -65.95    -44.52       0.2      ~~~~
+ASG  ALA A  610  610    H    AlphaHelix    -57.72    -48.24       0.0      ~~~~
+ASG  ALA A  611  611    H    AlphaHelix    -62.51    -40.62       0.0      ~~~~
+ASG  HIS A  612  612    H    AlphaHelix    -64.55    -49.39      13.8      ~~~~
+ASG  VAL A  613  613    H    AlphaHelix    -68.72    -26.14       9.1      ~~~~
+ASG  ALA A  614  614    H    AlphaHelix    -76.17     -5.30       0.0      ~~~~
+ASG  GLY A  615  615    T          Turn     87.87      3.34      28.0      ~~~~
+ASG  VAL A  616  616    T          Turn    -63.23    -41.69       0.0      ~~~~
+ASG  LEU A  617  617    B        Bridge   -120.96    138.32       2.8      ~~~~
+ASG  SER A  618  618    T          Turn    -60.91    160.90      48.4      ~~~~
+ASG  LEU A  619  619    H    AlphaHelix    -60.60    -39.65      41.3      ~~~~
+ASG  ALA A  620  620    H    AlphaHelix    -62.81    -45.69      39.4      ~~~~
+ASG  ASP A  621  621    H    AlphaHelix    -68.87    -43.14      31.7      ~~~~
+ASG  ALA A  622  622    H    AlphaHelix    -63.03    -42.91       0.0      ~~~~
+ASG  ALA A  623  623    H    AlphaHelix    -61.30    -43.71       0.0      ~~~~
+ASG  ARG A  624  624    H    AlphaHelix    -63.06    -42.88      83.6      ~~~~
+ASG  LEU A  625  625    H    AlphaHelix    -67.94    -47.11       0.0      ~~~~
+ASG  VAL A  626  626    H    AlphaHelix    -67.24    -38.45       0.0      ~~~~
+ASG  ALA A  627  627    H    AlphaHelix    -65.95    -43.85       3.8      ~~~~
+ASG  ALA A  628  628    H    AlphaHelix    -62.12    -44.97       4.9      ~~~~
+ASG  ARG A  629  629    H    AlphaHelix    -57.09    -50.79       4.4      ~~~~
+ASG  GLY A  630  630    H    AlphaHelix    -62.49    -49.17       0.0      ~~~~
+ASG  ARG A  631  631    H    AlphaHelix    -61.67    -45.86     134.8      ~~~~
+ASG  LEU A  632  632    H    AlphaHelix    -68.40    -37.67      15.8      ~~~~
+ASG  MET A  633  633    H    AlphaHelix    -66.15    -41.12       0.4      ~~~~
+ASG  GLN A  634  634    H    AlphaHelix    -62.71    -32.08      44.4      ~~~~
+ASG  ALA A  635  635    H    AlphaHelix    -74.71    -12.66      86.1      ~~~~
+ASG  LEU A  636  636    C          Coil    -71.27    156.52      19.7      ~~~~
+ASG  PRO A  637  637    C          Coil    -61.08    134.34     105.8      ~~~~
+ASG  SER A  638  638    C          Coil    -84.81     32.32      93.3      ~~~~
+ASG  ALA A  639  639    C          Coil    -91.77      8.52      66.7      ~~~~
+ASG  GLY A  640  640    E        Strand    -91.90    161.31       7.1      ~~~~
+ASG  ALA A  641  641    E        Strand   -130.74    148.89       2.1      ~~~~
+ASG  MET A  642  642    E        Strand   -123.83    130.03      14.6      ~~~~
+ASG  VAL A  643  643    E        Strand   -133.45    124.86      10.6      ~~~~
+ASG  ALA A  644  644    E        Strand    -75.82    132.77      24.2      ~~~~
+ASG  VAL A  645  645    E        Strand   -128.25    136.02       2.7      ~~~~
+ASG  GLU A  646  646    T          Turn    -76.96     77.24      87.2      ~~~~
+ASG  ALA A  647  647    T          Turn   -150.02    157.62       0.4      ~~~~
+ASG  GLY A  648  648    C          Coil    -78.78    151.12      12.4      ~~~~
+ASG  GLU A  649  649    H    AlphaHelix    -52.87    -44.44      45.6      ~~~~
+ASG  ALA A  650  650    H    AlphaHelix    -62.59    -26.56      82.8      ~~~~
+ASG  GLU A  651  651    H    AlphaHelix    -80.26    -29.95      84.8      ~~~~
+ASG  VAL A  652  652    H    AlphaHelix    -85.50    -42.35       0.0      ~~~~
+ASG  LEU A  653  653    G      310Helix    -48.43    -44.72      88.2      ~~~~
+ASG  PRO A  654  654    G      310Helix    -66.90    -15.00     105.0      ~~~~
+ASG  LEU A  655  655    G      310Helix    -95.98     -9.48      48.9      ~~~~
+ASG  LEU A  656  656    C          Coil    -77.75    132.55      42.3      ~~~~
+ASG  GLY A  657  657    T          Turn    -97.66   -172.85      45.6      ~~~~
+ASG  ALA A  658  658    T          Turn    -69.00    -18.21      99.5      ~~~~
+ASG  SER A  659  659    T          Turn   -103.37      4.04      35.8      ~~~~
+ASG  VAL A  660  660    E        Strand   -140.25    143.83       6.1      ~~~~
+ASG  SER A  661  661    E        Strand   -142.49    168.10      15.8      ~~~~
+ASG  VAL A  662  662    E        Strand    -73.32    125.21       8.8      ~~~~
+ASG  ALA A  663  663    E        Strand    -91.18    -35.29       0.4      ~~~~
+ASG  ALA A  664  664    E        Strand   -151.16    145.64       4.6      ~~~~
+ASG  VAL A  665  665    E        Strand   -110.78     94.99       7.2      ~~~~
+ASG  ASN A  666  666    E        Strand    -89.87    -13.18      17.8      ~~~~
+ASG  GLY A  667  667    E        Strand   -175.70    171.03       4.2      ~~~~
+ASG  PRO A  668  668    T          Turn    -63.27    -19.92     103.9      ~~~~
+ASG  SER A  669  669    T          Turn   -128.25     26.02      74.5      ~~~~
+ASG  SER A  670  670    E        Strand   -145.74    107.71      42.3      ~~~~
+ASG  VAL A  671  671    E        Strand   -125.70    152.72       0.0      ~~~~
+ASG  VAL A  672  672    E        Strand   -106.27    123.03       6.6      ~~~~
+ASG  VAL A  673  673    E        Strand    -96.39    134.18       0.0      ~~~~
+ASG  SER A  674  674    E        Strand   -139.97    138.25       0.0      ~~~~
+ASG  GLY A  675  675    E        Strand    159.82   -154.78       0.0      ~~~~
+ASG  GLU A  676  676    E        Strand    -60.10    134.69     101.0      ~~~~
+ASG  GLU A  677  677    H    AlphaHelix    -52.35    -47.67      76.0      ~~~~
+ASG  ALA A  678  678    H    AlphaHelix    -65.41    -36.22      77.7      ~~~~
+ASG  ALA A  679  679    H    AlphaHelix    -73.07    -39.17      21.4      ~~~~
+ASG  VAL A  680  680    H    AlphaHelix    -63.29    -48.72       0.0      ~~~~
+ASG  GLU A  681  681    H    AlphaHelix    -61.09    -35.99     114.8      ~~~~
+ASG  ALA A  682  682    H    AlphaHelix    -64.12    -40.15      67.6      ~~~~
+ASG  VAL A  683  683    H    AlphaHelix    -69.95    -50.96       7.3      ~~~~
+ASG  VAL A  684  684    H    AlphaHelix    -63.64    -38.41      11.2      ~~~~
+ASG  GLY A  685  685    H    AlphaHelix    -58.13    -32.17      40.2      ~~~~
+ASG  ARG A  686  686    H    AlphaHelix    -63.67    -42.62     164.1      ~~~~
+ASG  PHE A  687  687    H    AlphaHelix    -74.49    -38.34       8.0      ~~~~
+ASG  ALA A  688  688    H    AlphaHelix    -60.15    -39.61      45.9      ~~~~
+ASG  GLY A  689  689    H    AlphaHelix    -64.73    -23.03      70.3      ~~~~
+ASG  LEU A  690  690    H    AlphaHelix    -86.41      4.10     125.5      ~~~~
+ASG  GLY A  691  691    C          Coil     78.94      9.43      67.2      ~~~~
+ASG  ARG A  692  692    C          Coil    -76.82    148.44      73.6      ~~~~
+ASG  ARG A  693  693    C          Coil    -70.96    137.36     204.4      ~~~~
+ASG  THR A  694  694    E        Strand   -132.98    143.43      59.6      ~~~~
+ASG  SER A  695  695    E        Strand   -142.48    116.84      72.3      ~~~~
+ASG  ARG A  696  696    E        Strand    -71.24    125.41     121.4      ~~~~
+ASG  LEU A  697  697    C          Coil    -75.23    143.16      62.1      ~~~~
+ASG  ARG A  698  698    C          Coil    -80.31     86.35     257.5      ~~~~
+ASG  THR A  699  699    C          Coil   -126.82    150.31      48.6      ~~~~
+ASG  SER A  700  700    C          Coil    -79.60    -28.90      36.9      ~~~~
+ASG  HIS A  701  701    C          Coil   -138.13    160.70       3.4      ~~~~
+ASG  ALA A  702  702    T          Turn    -86.93     80.53       1.8      ~~~~
+ASG  PHE A  703  703    T          Turn    -63.19    151.99      14.6      ~~~~
+ASG  HIS A  704  704    T          Turn     54.48     38.87       6.8      ~~~~
+ASG  SER A  705  705    T          Turn   -129.71    171.25       0.0      ~~~~
+ASG  PRO A  706  706    G      310Helix    -57.02    -22.45      16.9      ~~~~
+ASG  LEU A  707  707    G      310Helix    -70.34    -12.38      51.4      ~~~~
+ASG  MET A  708  708    G      310Helix    -81.60    -15.18       1.8      ~~~~
+ASG  GLU A  709  709    G      310Helix    -56.55    -37.74     107.6      ~~~~
+ASG  PRO A  710  710    G      310Helix    -61.27    -27.57      96.9      ~~~~
+ASG  MET A  711  711    G      310Helix    -86.74    -16.30       4.3      ~~~~
+ASG  LEU A  712  712    H    AlphaHelix    -61.23    -34.98      25.5      ~~~~
+ASG  ALA A  713  713    H    AlphaHelix    -67.86    -45.89      74.6      ~~~~
+ASG  GLU A  714  714    H    AlphaHelix    -68.94    -37.28     126.7      ~~~~
+ASG  PHE A  715  715    H    AlphaHelix    -65.95    -41.87       0.8      ~~~~
+ASG  ARG A  716  716    H    AlphaHelix    -58.78    -42.53      88.2      ~~~~
+ASG  ALA A  717  717    H    AlphaHelix    -59.10    -38.28      49.1      ~~~~
+ASG  VAL A  718  718    H    AlphaHelix    -70.11    -45.21      22.5      ~~~~
+ASG  ALA A  719  719    H    AlphaHelix    -64.08    -32.90       0.0      ~~~~
+ASG  GLU A  720  720    H    AlphaHelix    -72.20    -17.51     127.2      ~~~~
+ASG  GLU A  721  721    H    AlphaHelix    -86.13     -3.98     121.0      ~~~~
+ASG  LEU A  722  722    C          Coil    -93.82    157.53      13.4      ~~~~
+ASG  THR A  723  723    C          Coil   -102.65    118.82      82.5      ~~~~
+ASG  TYR A  724  724    B        Bridge    -95.58    135.62      47.1      ~~~~
+ASG  HIS A  725  725    C          Coil   -112.59    162.65      97.7      ~~~~
+ASG  GLU A  726  726    C          Coil    -65.30    139.25     171.2      ~~~~
+ASG  PRO A  727  727    T          Turn    -69.00    128.67      36.6      ~~~~
+ASG  GLU A  728  728    T          Turn    -75.37    -26.52     174.3      ~~~~
+ASG  ILE A  729  729    T          Turn   -113.92    127.69      29.7      ~~~~
+ASG  PRO A  730  730    T          Turn    -55.61    128.74      48.3      ~~~~
+ASG  VAL A  731  731    E        Strand   -105.85    128.56       0.2      ~~~~
+ASG  VAL A  732  732    E        Strand    -85.01    123.44       2.8      ~~~~
+ASG  SER A  733  733    T          Turn    -75.06    132.61       2.2      ~~~~
+ASG  ASN A  734  734    T          Turn    -62.85    -27.39       6.0      ~~~~
+ASG  LEU A  735  735    T          Turn    -77.63    -34.89      15.2      ~~~~
+ASG  THR A  736  736    T          Turn   -113.45    -22.16      82.1      ~~~~
+ASG  GLY A  737  737    T          Turn     70.08     16.78       3.9      ~~~~
+ASG  ALA A  738  738    C          Coil   -135.96   -179.79      31.7      ~~~~
+ASG  LEU A  739  739    B        Bridge    -56.68    139.45      67.0      ~~~~
+ASG  VAL A  740  740    T          Turn    -76.50    125.21      15.9      ~~~~
+ASG  GLU A  741  741    T          Turn    -84.13    -41.34     185.0      ~~~~
+ASG  GLU A  742  742    T          Turn   -144.88    128.84     148.5      ~~~~
+ASG  PHE A  743  743    T          Turn    -92.14    129.63      11.2      ~~~~
+ASG  THR A  744  744    C          Coil   -135.79    168.47      50.6      ~~~~
+ASG  ALA A  745  745    H    AlphaHelix    -58.92    -37.04      13.5      ~~~~
+ASG  ASP A  746  746    H    AlphaHelix    -65.33    -35.12      68.7      ~~~~
+ASG  TYR A  747  747    H    AlphaHelix    -56.34    -51.00      19.9      ~~~~
+ASG  TRP A  748  748    H    AlphaHelix    -67.76    -30.13       1.8      ~~~~
+ASG  VAL A  749  749    H    AlphaHelix    -69.21    -45.48       7.0      ~~~~
+ASG  ARG A  750  750    H    AlphaHelix    -62.02    -39.53     105.1      ~~~~
+ASG  HIS A  751  751    H    AlphaHelix    -58.01    -33.63       1.6      ~~~~
+ASG  VAL A  752  752    H    AlphaHelix    -70.72    -35.72       0.2      ~~~~
+ASG  ARG A  753  753    H    AlphaHelix    -93.36    -39.94      54.8      ~~~~
+ASG  GLU A  754  754    C          Coil    -83.29    166.53      68.0      ~~~~
+ASG  ALA A  755  755    C          Coil    -71.78    141.68      19.9      ~~~~
+ASG  VAL A  756  756    B        Bridge    -78.27    108.01       1.0      ~~~~
+ASG  ARG A  757  757    C          Coil    -85.24     59.76      59.0      ~~~~
+ASG  PHE A  758  758    H    AlphaHelix    -63.05    -43.79       8.5      ~~~~
+ASG  ALA A  759  759    H    AlphaHelix    -61.69    -41.19      10.8      ~~~~
+ASG  ASP A  760  760    H    AlphaHelix    -66.74    -39.42      58.7      ~~~~
+ASG  GLY A  761  761    H    AlphaHelix    -62.27    -42.96       6.6      ~~~~
+ASG  VAL A  762  762    H    AlphaHelix    -66.13    -41.01       3.4      ~~~~
+ASG  ALA A  763  763    H    AlphaHelix    -62.87    -41.32      62.4      ~~~~
+ASG  TRP A  764  764    H    AlphaHelix    -62.78    -47.82      61.9      ~~~~
+ASG  LEU A  765  765    H    AlphaHelix    -58.82    -41.05       0.8      ~~~~
+ASG  ARG A  766  766    H    AlphaHelix    -64.77    -38.45     104.7      ~~~~
+ASG  GLY A  767  767    H    AlphaHelix    -62.66    -33.17      67.8      ~~~~
+ASG  GLU A  768  768    H    AlphaHelix    -79.38      7.61      80.2      ~~~~
+ASG  GLY A  769  769    C          Coil     79.66     21.46      38.5      ~~~~
+ASG  VAL A  770  770    E        Strand    -72.62    122.40       1.4      ~~~~
+ASG  THR A  771  771    E        Strand   -114.89    -13.47      14.6      ~~~~
+ASG  ARG A  772  772    E        Strand   -118.66    116.41      13.4      ~~~~
+ASG  PHE A  773  773    E        Strand   -109.88    112.55       0.2      ~~~~
+ASG  VAL A  774  774    E        Strand   -110.36    116.60       0.0      ~~~~
+ASG  GLU A  775  775    E        Strand    -84.43    118.32       1.0      ~~~~
+ASG  LEU A  776  776    E        Strand    -96.67     96.92       0.0      ~~~~
+ASG  GLY A  777  777    C          Coil   -177.75   -177.94       0.6      ~~~~
+ASG  PRO A  778  778    C          Coil    -77.15    -14.29       0.0      ~~~~
+ASG  ASP A  779  779    C          Coil   -151.40    169.50      22.5      ~~~~
+ASG  GLY A  780  780    C          Coil    -93.59     49.43      14.5      ~~~~
+ASG  VAL A  781  781    H    AlphaHelix    -75.52    -53.31      71.2      ~~~~
+ASG  LEU A  782  782    H    AlphaHelix    -67.66    -37.04       3.2      ~~~~
+ASG  ALA A  783  783    H    AlphaHelix    -60.14    -38.37       0.2      ~~~~
+ASG  GLY A  784  784    H    AlphaHelix    -64.64    -46.90      28.7      ~~~~
+ASG  MET A  785  785    H    AlphaHelix    -63.87    -45.12      35.6      ~~~~
+ASG  ALA A  786  786    H    AlphaHelix    -59.41    -41.12       0.0      ~~~~
+ASG  ARG A  787  787    H    AlphaHelix    -62.46    -31.73     125.2      ~~~~
+ASG  GLN A  788  788    H    AlphaHelix    -75.22    -27.92     170.2      ~~~~
+ASG  LEU A  789  789    H    AlphaHelix    -81.96    -24.67      44.1      ~~~~
+ASG  ILE A  790  790    C          Coil   -113.07    107.22       9.9      ~~~~
+ASG  ASP A  791  791    C          Coil   -100.87     40.82     160.0      ~~~~
+ASG  ALA A  792  792    T          Turn   -113.50    124.51      10.9      ~~~~
+ASG  PRO A  793  793    T          Turn    -64.93    -23.31     135.6      ~~~~
+ASG  GLU A  794  794    T          Turn    -79.34    -11.01     115.5      ~~~~
+ASG  THR A  795  795    T          Turn    -90.37    138.69      24.8      ~~~~
+ASG  VAL A  796  796    E        Strand   -121.56    129.77      35.6      ~~~~
+ASG  THR A  797  797    E        Strand   -110.55    120.16      13.1      ~~~~
+ASG  VAL A  798  798    E        Strand   -119.56    134.19       0.4      ~~~~
+ASG  ALA A  799  799    E        Strand   -109.10    123.25       8.7      ~~~~
+ASG  MET A  800  800    T          Turn    -63.02    -38.27       0.2      ~~~~
+ASG  LEU A  801  801    T          Turn   -128.18    155.34       0.2      ~~~~
+ASG  ARG A  802  802    T          Turn   -140.94    143.36      80.7      ~~~~
+ASG  LYS A  803  803    T          Turn    -62.71    -23.20     151.7      ~~~~
+ASG  ASP A  804  804    T          Turn    -99.96      5.77     113.4      ~~~~
+ASG  ARG A  805  805    T          Turn   -130.31    147.30     103.5      ~~~~
+ASG  PRO A  806  806    C          Coil    -56.80    135.38      73.1      ~~~~
+ASG  GLU A  807  807    H    AlphaHelix    -55.76    -44.91       6.4      ~~~~
+ASG  PRO A  808  808    H    AlphaHelix    -60.67    -42.90      16.4      ~~~~
+ASG  THR A  809  809    H    AlphaHelix    -70.33    -38.62      51.3      ~~~~
+ASG  ALA A  810  810    H    AlphaHelix    -62.78    -47.96       5.2      ~~~~
+ASG  VAL A  811  811    H    AlphaHelix    -63.16    -42.82       0.0      ~~~~
+ASG  LEU A  812  812    H    AlphaHelix    -68.18    -34.98       1.8      ~~~~
+ASG  THR A  813  813    H    AlphaHelix    -65.06    -41.57      10.2      ~~~~
+ASG  ALA A  814  814    H    AlphaHelix    -64.44    -44.56       1.3      ~~~~
+ASG  LEU A  815  815    H    AlphaHelix    -60.01    -41.07       0.0      ~~~~
+ASG  GLY A  816  816    H    AlphaHelix    -57.93    -47.69       0.2      ~~~~
+ASG  GLN A  817  817    H    AlphaHelix    -60.42    -37.22      60.5      ~~~~
+ASG  LEU A  818  818    H    AlphaHelix    -68.98    -45.55       0.2      ~~~~
+ASG  HIS A  819  819    H    AlphaHelix    -61.56    -46.93       8.0      ~~~~
+ASG  VAL A  820  820    H    AlphaHelix    -67.13    -20.03       2.6      ~~~~
+ASG  THR A  821  821    H    AlphaHelix    -94.41      2.57       7.6      ~~~~
+ASG  GLY A  822  822    C          Coil    103.26     13.32      21.7      ~~~~
+ASG  VAL A  823  823    C          Coil    -70.00    132.89      10.1      ~~~~
+ASG  GLN A  824  824    C          Coil    -72.09    129.13     174.5      ~~~~
+ASG  VAL A  825  825    C          Coil   -116.30    133.90      16.9      ~~~~
+ASG  ASP A  826  826    C          Coil    -77.48     92.83      77.1      ~~~~
+ASG  TRP A  827  827    H    AlphaHelix    -66.25    -32.97      28.6      ~~~~
+ASG  GLU A  828  828    H    AlphaHelix    -63.83    -43.53     102.0      ~~~~
+ASG  GLY A  829  829    H    AlphaHelix    -61.84    -40.00      25.5      ~~~~
+ASG  PHE A  830  830    H    AlphaHelix    -66.51    -46.72      17.5      ~~~~
+ASG  PHE A  831  831    H    AlphaHelix    -84.61     -5.01       7.4      ~~~~
+ASG  ALA A  832  832    T          Turn    -54.37    126.94      70.1      ~~~~
+ASG  GLY A  833  833    T          Turn     80.78     -3.18      70.0      ~~~~
+ASG  THR A  834  834    T          Turn    -76.81    -15.75      22.3      ~~~~
+ASG  GLY A  835  835    C          Coil     75.70      7.19      14.8      ~~~~
+ASG  ALA A  836  836    C          Coil    -58.20    145.59      14.2      ~~~~
+ASG  ARG A  837  837    C          Coil   -132.42    156.83     134.1      ~~~~
+ASG  ARG A  838  838    C          Coil    -69.12    132.64      86.8      ~~~~
+ASG  VAL A  839  839    C          Coil   -123.49    160.25      33.2      ~~~~
+ASG  ASP A  840  840    C          Coil    -74.76    142.39      91.2      ~~~~
+ASG  LEU A  841  841    C          Coil   -129.94    154.19       8.1      ~~~~
+ASG  PRO A  842  842    C          Coil    -60.28    149.67      34.4      ~~~~
+ASG  THR A  843  843    C          Coil    -77.49    170.53      20.5      ~~~~
+ASG  TYR A  844  844    C          Coil    -56.24    138.63       0.4      ~~~~
+ASG  ALA A  845  845    C          Coil    -87.13     80.64       1.6      ~~~~
+ASG  PHE A  846  846    C          Coil    -55.29    139.19      18.4      ~~~~
+ASG  GLN A  847  847    C          Coil    -99.38     87.77      54.8      ~~~~
+ASG  HIS A  848  848    C          Coil    -69.59    137.68      72.8      ~~~~
+ASG  ARG A  849  849    E        Strand   -121.34    150.05     122.2      ~~~~
+ASG  ARG A  850  850    E        Strand    -74.17    123.15     117.7      ~~~~
+ASG  PHE A  851  851    C          Coil   -127.03    112.14      20.7      ~~~~
+ASG  TRP A  852  852    C          Coil   -152.71    131.74      30.9      ~~~~
+ASG  LEU A  853  853    C          Coil    -76.80    125.30      35.4      ~~~~
+ASG  ASP A  854  854    C          Coil    -69.08    125.86      39.6      ~~~~
+ASG  GLY A  855  855    G      310Helix    -57.71    -27.90      27.2      ~~~~
+ASG  ALA A  856  856    G      310Helix    -61.02    -29.23      59.0      ~~~~
+ASG  THR A  857  857    G      310Helix    -88.24    -16.25      53.9      ~~~~
+ASG  THR A  858  858    C          Coil    -99.81     -2.08      55.2      ~~~~
+ASG  GLY A  859  859    C          Coil    -54.13    143.26      50.3      ~~~~
+ASG  GLY A  860  860    C          Coil    -59.78    167.98      66.1      ~~~~
+ASG  ASP A  861  861    C          Coil    -54.64    116.15     106.4      ~~~~
+ASG  PRO A  862  862    G      310Helix    -54.38    -36.50      30.0      ~~~~
+ASG  ALA A  863  863    G      310Helix    -80.14    -12.94      63.8      ~~~~
+ASG  ALA A  864  864    G      310Helix    -61.70    -29.06      83.7      ~~~~
+ASG  LEU A  865  865    G      310Helix    -85.45     -3.97     145.4      ~~~~
+ASG  GLY A  866  866    C          Coil     79.29     18.21      68.8      ~~~~
+ASG  VAL A  867  867    C          Coil   -110.82    153.97      32.5      ~~~~
+ASG  GLY A  868  868    E        Strand    -79.43    146.42      22.1      ~~~~
+ASG  SER A  869  869    E        Strand    -75.55    133.29      55.4      ~~~~
+ASG  VAL A  870  870    E        Strand    -89.46    -25.35       0.5      ~~~~
+ASG  GLU A  871  871    E        Strand     54.47     45.11     167.5      ~~~~
+ASG  HIS A  872  872    E        Strand   -137.95    140.00      15.9      ~~~~
+ASG  PRO A  873  873    T          Turn    -65.22    -27.25      13.0      ~~~~
+ASG  LEU A  874  874    T          Turn    -94.23    -11.47       4.4      ~~~~
+ASG  LEU A  875  875    E        Strand   -133.03    122.45       4.0      ~~~~
+ASG  GLY A  876  876    E        Strand    -89.01    -52.18      44.1      ~~~~
+ASG  ALA A  877  877    E        Strand   -123.46    152.96      14.6      ~~~~
+ASG  MET A  878  878    E        Strand   -126.77    127.94      27.7      ~~~~
+ASG  VAL A  879  879    E        Strand   -125.16    109.44      53.9      ~~~~
+ASG  PRO A  880  880    E        Strand    -63.13    144.62      82.5      ~~~~
+ASG  LEU A  881  881    E        Strand   -107.80     93.10      60.7      ~~~~
+ASG  PRO A  882  882    T          Turn    -61.06    -28.95     125.0      ~~~~
+ASG  ASP A  883  883    T          Turn    -74.77    -28.12     175.2      ~~~~
+ASG  SER A  884  884    T          Turn   -114.67     -3.24      62.6      ~~~~
+ASG  ASP A  885  885    T          Turn     54.22     27.49     106.9      ~~~~
+ASG  GLY A  886  886    E        Strand    -95.55    177.03       2.3      ~~~~
+ASG  VAL A  887  887    E        Strand   -140.34    139.63      17.8      ~~~~
+ASG  VAL A  888  888    E        Strand   -110.62    130.08      22.6      ~~~~
+ASG  PHE A  889  889    E        Strand   -105.55    139.70       0.0      ~~~~
+ASG  THR A  890  890    E        Strand   -125.69    148.41      36.9      ~~~~
+ASG  GLY A  891  891    E        Strand   -157.68    168.66      14.2      ~~~~
+ASG  ARG A  892  892    E        Strand   -130.72    126.83      77.7      ~~~~
+ASG  LEU A  893  893    E        Strand   -113.17    130.05       1.4      ~~~~
+ASG  SER A  894  894    E        Strand   -146.29    163.35      10.0      ~~~~
+ASG  LEU A  895  895    T          Turn    -72.33    -19.86      23.6      ~~~~
+ASG  ALA A  896  896    T          Turn    -72.62    -43.65      19.7      ~~~~
+ASG  THR A  897  897    T          Turn    -85.68    -26.89      19.4      ~~~~
+ASG  HIS A  898  898    T          Turn   -129.50     64.82       1.6      ~~~~
+ASG  PRO A  899  899    G      310Helix    -60.41    -25.86      62.5      ~~~~
+ASG  TRP A  900  900    G      310Helix    -64.08    -21.54      26.5      ~~~~
+ASG  LEU A  901  901    G      310Helix    -67.47    -26.67       0.0      ~~~~
+ASG  ALA A  902  902    G      310Helix    -61.75    -18.60      38.7      ~~~~
+ASG  ASP A  903  903    G      310Helix    -79.87     -2.64      35.9      ~~~~
+ASG  HIS A  904  904    E        Strand   -111.63     87.94       4.6      ~~~~
+ASG  VAL A  905  905    E        Strand   -111.83    130.95      31.7      ~~~~
+ASG  VAL A  906  906    E        Strand   -118.32    117.85       0.6      ~~~~
+ASG  GLY A  907  907    T          Turn     63.98   -113.64      29.6      ~~~~
+ASG  GLU A  908  908    T          Turn   -113.67      2.77     191.2      ~~~~
+ASG  THR A  909  909    E        Strand   -107.36    131.19      32.2      ~~~~
+ASG  VAL A  910  910    E        Strand    -72.42    122.70       9.6      ~~~~
+ASG  LEU A  911  911    B        Bridge   -114.55    143.05       4.8      ~~~~
+ASG  LEU A  912  912    C          Coil    -65.00    122.09       8.5      ~~~~
+ASG  PRO A  913  913    C          Coil    -65.14    147.92       0.2      ~~~~
+ASG  GLY A  914  914    H    AlphaHelix    -55.80    -30.25       6.5      ~~~~
+ASG  ALA A  915  915    H    AlphaHelix    -60.74    -30.81       0.2      ~~~~
+ASG  ALA A  916  916    H    AlphaHelix    -69.15    -36.07       0.2      ~~~~
+ASG  PHE A  917  917    H    AlphaHelix    -65.09    -34.77       4.4      ~~~~
+ASG  VAL A  918  918    H    AlphaHelix    -65.63    -46.88       0.8      ~~~~
+ASG  GLU A  919  919    H    AlphaHelix    -60.79    -43.08       3.0      ~~~~
+ASG  LEU A  920  920    H    AlphaHelix    -59.07    -44.80       1.2      ~~~~
+ASG  ALA A  921  921    H    AlphaHelix    -68.68    -36.96       0.0      ~~~~
+ASG  ILE A  922  922    H    AlphaHelix    -61.87    -52.35      13.2      ~~~~
+ASG  ARG A  923  923    H    AlphaHelix    -61.63    -40.48      43.1      ~~~~
+ASG  ALA A  924  924    H    AlphaHelix    -66.95    -42.03       0.0      ~~~~
+ASG  GLY A  925  925    H    AlphaHelix    -62.41    -43.84       0.2      ~~~~
+ASG  ASP A  926  926    H    AlphaHelix    -56.44    -40.24      81.7      ~~~~
+ASG  GLN A  927  927    H    AlphaHelix    -61.95    -29.01      80.4      ~~~~
+ASG  VAL A  928  928    H    AlphaHelix   -106.59     12.12      28.9      ~~~~
+ASG  GLY A  929  929    C          Coil     74.89     18.14      54.2      ~~~~
+ASG  CYS A  930  930    C          Coil   -103.39     90.38       4.4      ~~~~
+ASG  GLY A  931  931    C          Coil    -83.20      1.89      18.3      ~~~~
+ASG  ARG A  932  932    E        Strand   -130.39    134.58      40.3      ~~~~
+ASG  ILE A  933  933    E        Strand    -90.12    111.64       2.8      ~~~~
+ASG  GLU A  934  934    E        Strand    -70.03    -45.67      47.9      ~~~~
+ASG  GLU A  935  935    E        Strand   -151.17    141.36      97.8      ~~~~
+ASG  LEU A  936  936    E        Strand   -141.13    114.19       0.2      ~~~~
+ASG  THR A  937  937    E        Strand   -107.19    127.98      30.7      ~~~~
+ASG  LEU A  938  938    E        Strand    -84.64    120.14      14.6      ~~~~
+ASG  GLN A  939  939    C          Coil    -98.38    -42.72      93.8      ~~~~
+ASG  ALA A  940  940    C          Coil   -138.89    139.60      28.2      ~~~~
+ASG  PRO A  941  941    C          Coil    -67.94    140.65      37.2      ~~~~
+ASG  LEU A  942  942    C          Coil    -95.39    108.48       6.8      ~~~~
+ASG  MET A  943  943    B        Bridge    -84.20    133.98      44.6      ~~~~
+ASG  LEU A  944  944    C          Coil    -98.65    127.21       6.7      ~~~~
+ASG  PRO A  945  945    T          Turn    -67.58    151.20      50.6      ~~~~
+ASG  MET A  946  946    T          Turn    -64.94    -30.11     147.5      ~~~~
+ASG  THR A  947  947    T          Turn   -129.56    152.41      72.3      ~~~~
+ASG  GLY A  948  948    T          Turn     85.26   -168.64      18.7      ~~~~
+ASG  ALA A  949  949    E        Strand   -143.91    160.39      20.9      ~~~~
+ASG  VAL A  950  950    E        Strand   -118.27    128.75      18.9      ~~~~
+ASG  GLY A  951  951    E        Strand    -74.64    136.98       5.0      ~~~~
+ASG  VAL A  952  952    E        Strand   -122.96    132.32       1.0      ~~~~
+ASG  HIS A  953  953    E        Strand   -119.90    131.72      60.3      ~~~~
+ASG  VAL A  954  954    E        Strand   -113.43    112.16       0.0      ~~~~
+ASG  THR A  955  955    E        Strand   -101.26    128.51      40.0      ~~~~
+ASG  VAL A  956  956    E        Strand   -114.07    127.13       0.5      ~~~~
+ASG  SER A  957  957    C          Coil    -73.61    168.86      38.2      ~~~~
+ASG  GLY A  958  958    C          Coil    -58.83    158.89      15.8      ~~~~
+ASG  ALA A  959  959    C          Coil    -72.21    140.15      47.0      ~~~~
+ASG  ASP A  960  960    T          Turn    -78.15    179.91      81.8      ~~~~
+ASG  ASP A  961  961    T          Turn    -58.75    -17.58     185.1      ~~~~
+ASG  SER A  962  962    T          Turn   -100.43      1.50      76.0      ~~~~
+ASG  GLY A  963  963    T          Turn     81.18      8.23      22.2      ~~~~
+ASG  ARG A  964  964    C          Coil    -77.26    142.47     105.2      ~~~~
+ASG  ARG A  965  965    E        Strand   -128.26    134.03      29.9      ~~~~
+ASG  SER A  966  966    E        Strand    -74.01    141.00      53.2      ~~~~
+ASG  VAL A  967  967    E        Strand   -119.59    134.68       0.7      ~~~~
+ASG  THR A  968  968    E        Strand   -136.10    135.39      16.9      ~~~~
+ASG  VAL A  969  969    E        Strand   -109.71    123.71       0.4      ~~~~
+ASG  PHE A  970  970    E        Strand   -114.90    151.30      45.3      ~~~~
+ASG  ALA A  971  971    E        Strand   -136.03    150.04       3.4      ~~~~
+ASG  GLY A  972  972    E        Strand   -169.55    179.90      12.3      ~~~~
+ASG  ASP A  973  973    E        Strand    -85.16    120.30      51.0      ~~~~
+ASG  ALA A  974  974    T          Turn    -73.05    -26.11      59.9      ~~~~
+ASG  ASP A  975  975    T          Turn    -97.70    -18.10      70.5      ~~~~
+ASG  ALA A  976  976    T          Turn   -108.41    157.84      33.6      ~~~~
+ASG  ASP A  977  977    C          Coil    -75.90     39.91     106.8      ~~~~
+ASG  VAL A  978  978    E        Strand    -77.07    128.48      34.1      ~~~~
+ASG  PRO A  979  979    E        Strand    -62.21    138.24      83.2      ~~~~
+ASG  TRP A  980  980    E        Strand    -68.35    130.93      97.7      ~~~~
+ASG  THR A  981  981    E        Strand    -97.34    134.23      71.3      ~~~~
+ASG  ARG A  982  982    E        Strand    -80.13    118.22     117.9      ~~~~
+ASG  HIS A  983  983    E        Strand   -100.51    -34.75      15.4      ~~~~
+ASG  ALA A  984  984    E        Strand   -144.40    149.17       0.2      ~~~~
+ASG  ALA A  985  985    E        Strand   -144.84    146.62      18.3      ~~~~
+ASG  GLY A  986  986    E        Strand   -170.52   -164.27      13.5      ~~~~
+ASG  VAL A  987  987    E        Strand   -133.60    134.44      39.1      ~~~~
+ASG  VAL A  988  988    E        Strand   -111.82    143.78       0.6      ~~~~
+ASG  VAL A  989  989    E        Strand   -135.85    158.45      11.0      ~~~~
+ASG  PRO A  990  990    C          Coil    -55.37    144.72      62.0      ~~~~
+ASG  SER A  991  991    C          Coil    -57.23    141.76      69.4      ~~~~
+ASG  THR A  992  992    T          Turn   -102.79    164.61      75.8      ~~~~
+ASG  GLU A  993  993    T          Turn    -68.60     52.29     209.6      ~~~~
+ASG  GLY A  994  994    T          Turn    -72.72    129.13      33.3      ~~~~
+ASG  SER A  995  995    C          Coil    -91.10    115.23     115.0      ~~~~
+ASG  GLY A  996  996    C          Coil    -63.50    160.49      17.6      ~~~~
+ASG  SER A  997  997    C          Coil    -71.09    133.20      32.9      ~~~~
+ASG  ASP A  998  998    C          Coil    -80.97    122.97     105.4      ~~~~
+ASG  LEU A  999  999    T          Turn   -112.71     35.94      12.9      ~~~~
+ASG  SER A 1000 1000    T          Turn    -66.56    -31.15      65.8      ~~~~
+ASG  SER A 1001 1001    T          Turn    -77.85     90.52      81.2      ~~~~
+ASG  TRP A 1002 1002    T          Turn   -132.70    135.57      39.6      ~~~~
+ASG  PRO A 1003 1003    T          Turn    -61.38    157.61      81.2      ~~~~
+ASG  PRO A 1004 1004    T          Turn    -62.21    128.01      11.4      ~~~~
+ASG  ALA A 1005 1005    T          Turn    -67.09    131.66      66.1      ~~~~
+ASG  GLY A 1006 1006    T          Turn     73.39     15.51      77.2      ~~~~
+ASG  ALA A 1007 1007    T          Turn    -92.86    143.89      21.1      ~~~~
+ASG  GLU A 1008 1008    E        Strand    -85.37    139.30     153.1      ~~~~
+ASG  VAL A 1009 1009    E        Strand    -67.18    133.55     115.5      ~~~~
+ASG  VAL A 1010 1010    E        Strand    -98.86    130.39      20.2      ~~~~
+ASG  ASP A 1011 1011    C          Coil    -72.65    131.30     116.9      ~~~~
+ASG  LEU A 1012 1012    T          Turn    -99.87     -6.99      35.5      ~~~~
+ASG  ASP A 1013 1013    T          Turn    -60.49    125.90     139.2      ~~~~
+ASG  GLY A 1014 1014    T          Turn     82.96    -11.57      48.7      ~~~~
+ASG  LEU A 1015 1015    H    AlphaHelix    -45.57    -53.80       7.0      ~~~~
+ASG  TYR A 1016 1016    H    AlphaHelix    -68.99    -23.19      37.6      ~~~~
+ASG  GLY A 1017 1017    H    AlphaHelix    -71.89    -40.12      50.0      ~~~~
+ASG  GLU A 1018 1018    H    AlphaHelix    -66.93    -42.82     135.4      ~~~~
+ASG  LEU A 1019 1019    H    AlphaHelix    -62.10    -40.55      21.4      ~~~~
+ASG  ALA A 1020 1020    H    AlphaHelix    -64.12    -36.40      47.0      ~~~~
+ASG  ALA A 1021 1021    H    AlphaHelix    -65.61    -27.19      87.7      ~~~~
+ASG  VAL A 1022 1022    H    AlphaHelix    -90.48      1.27      55.3      ~~~~
+ASG  GLY A 1023 1023    C          Coil    102.16      7.12      14.5      ~~~~
+ASG  LEU A 1024 1024    E        Strand   -101.81     85.93       8.2      ~~~~
+ASG  ALA A 1025 1025    E        Strand    -88.43    103.21      37.8      ~~~~
+ASG  TYR A 1026 1026    E        Strand    -94.84    128.21      15.9      ~~~~
+ASG  GLY A 1027 1027    C          Coil    -79.53    179.89      10.5      ~~~~
+ASG  PRO A 1028 1028    G      310Helix    -54.30    -40.24      89.3      ~~~~
+ASG  VAL A 1029 1029    G      310Helix    -64.38    -38.33      13.3      ~~~~
+ASG  PHE A 1030 1030    G      310Helix    -84.72    -10.62       0.0      ~~~~
+ASG  ARG A 1031 1031    C          Coil    -79.45     55.73     123.1      ~~~~
+ASG  GLY A 1032 1032    C          Coil    -78.10    -22.11       1.0      ~~~~
+ASG  LEU A 1033 1033    E        Strand    -61.46    119.65      12.8      ~~~~
+ASG  ARG A 1034 1034    E        Strand   -106.98    -41.06     140.4      ~~~~
+ASG  ALA A 1035 1035    E        Strand   -148.67    151.74      24.4      ~~~~
+ASG  ALA A 1036 1036    E        Strand   -144.33    150.89       1.2      ~~~~
+ASG  TRP A 1037 1037    E        Strand   -138.08    150.23      28.1      ~~~~
+ASG  ARG A 1038 1038    E        Strand   -119.06    137.13     108.2      ~~~~
+ASG  ARG A 1039 1039    E        Strand   -139.02     95.38      99.7      ~~~~
+ASG  GLY A 1040 1040    T          Turn     63.65   -125.36      64.1      ~~~~
+ASG  ASP A 1041 1041    T          Turn    -85.07    -10.58     123.5      ~~~~
+ASG  GLU A 1042 1042    E        Strand    -84.78    138.64      32.7      ~~~~
+ASG  VAL A 1043 1043    E        Strand   -118.42    137.64       1.0      ~~~~
+ASG  PHE A 1044 1044    E        Strand   -118.42    148.07       5.8      ~~~~
+ASG  ALA A 1045 1045    E        Strand   -148.52    155.62       0.0      ~~~~
+ASG  GLU A 1046 1046    E        Strand   -103.47    127.93      70.6      ~~~~
+ASG  VAL A 1047 1047    E        Strand   -128.74    134.27       2.3      ~~~~
+ASG  ALA A 1048 1048    E        Strand   -143.19    146.88      21.6      ~~~~
+ASG  LEU A 1049 1049    C          Coil    -71.95    149.68       7.6      ~~~~
+ASG  PRO A 1050 1050    C          Coil    -65.36    153.19      26.8      ~~~~
+ASG  ASP A 1051 1051    H    AlphaHelix    -55.44    -32.26     144.8      ~~~~
+ASG  GLU A 1052 1052    H    AlphaHelix    -64.24    -29.49     162.5      ~~~~
+ASG  VAL A 1053 1053    H    AlphaHelix   -107.76    -19.06      18.3      ~~~~
+ASG  ALA A 1054 1054    H    AlphaHelix    -59.13    -31.31      26.2      ~~~~
+ASG  GLY A 1055 1055    H    AlphaHelix    -64.23    -30.66      70.8      ~~~~
+ASG  GLU A 1056 1056    C          Coil    -77.96    -19.71      72.9      ~~~~
+ASG  ALA A 1057 1057    G      310Helix    -56.42    -31.54       1.0      ~~~~
+ASG  GLY A 1058 1058    G      310Helix    -64.79    -16.16      62.4      ~~~~
+ASG  ARG A 1059 1059    G      310Helix    -87.17    -12.72      88.6      ~~~~
+ASG  TYR A 1060 1060    T          Turn   -105.12    154.76       7.5      ~~~~
+ASG  GLY A 1061 1061    T          Turn    -63.96    -55.18      10.3      ~~~~
+ASG  LEU A 1062 1062    B        Bridge   -143.83    112.35       4.4      ~~~~
+ASG  HIS A 1063 1063    T          Turn    -55.41    126.50       1.0      ~~~~
+ASG  PRO A 1064 1064    H    AlphaHelix    -56.21    -38.75       0.0      ~~~~
+ASG  ALA A 1065 1065    H    AlphaHelix    -64.80    -31.60       0.2      ~~~~
+ASG  LEU A 1066 1066    H    AlphaHelix    -72.13    -43.91       1.2      ~~~~
+ASG  LEU A 1067 1067    H    AlphaHelix    -65.56    -45.20       6.8      ~~~~
+ASG  ASP A 1068 1068    H    AlphaHelix    -61.60    -45.31       3.6      ~~~~
+ASG  ALA A 1069 1069    H    AlphaHelix    -61.09    -32.18       0.6      ~~~~
+ASG  ALA A 1070 1070    H    AlphaHelix    -65.30    -33.11       0.0      ~~~~
+ASG  LEU A 1071 1071    H    AlphaHelix    -70.67    -24.45      22.4      ~~~~
+ASG  HIS A 1072 1072    H    AlphaHelix    -58.87    -22.70       9.9      ~~~~
+ASG  THR A 1073 1073    G      310Helix    -55.28    -26.14       0.0      ~~~~
+ASG  GLY A 1074 1074    G      310Helix    -58.27    -26.79      15.7      ~~~~
+ASG  ALA A 1075 1075    G      310Helix    -58.21    -24.00      39.5      ~~~~
+ASG  PHE A 1076 1076    G      310Helix    -96.69     -2.41      30.9      ~~~~
+ASG  THR A 1077 1077    T          Turn    -88.67    167.47      12.6      ~~~~
+ASG  ALA A 1078 1078    T          Turn    -67.55    -10.19      90.6      ~~~~
+ASG  VAL A 1079 1079    T          Turn    -84.23    -15.09      22.6      ~~~~
+ASG  ALA A 1080 1080    T          Turn    -62.71    123.77      50.8      ~~~~
+ASG  GLY A 1081 1081    C          Coil    -99.48   -179.81      44.2      ~~~~
+ASG  GLU A 1082 1082    C          Coil    -78.69    -12.14     185.3      ~~~~
+ASG  ARG A 1083 1083    C          Coil   -112.36    161.08     161.7      ~~~~
+ASG  ALA A 1084 1084    C          Coil    -55.99    123.66       1.9      ~~~~
+ASG  ALA A 1085 1085    E        Strand   -114.27    130.13      36.5      ~~~~
+ASG  LEU A 1086 1086    E        Strand   -114.03    154.13      21.6      ~~~~
+ASG  PRO A 1087 1087    E        Strand    -54.10    137.60      17.1      ~~~~
+ASG  PHE A 1088 1088    E        Strand   -123.32    -46.83      68.7      ~~~~
+ASG  SER A 1089 1089    E        Strand   -142.66    139.53      16.8      ~~~~
+ASG  TRP A 1090 1090    E        Strand   -118.85    133.61       0.0      ~~~~
+ASG  SER A 1091 1091    E        Strand   -128.62    139.70      35.3      ~~~~
+ASG  ASP A 1092 1092    E        Strand     47.02     66.51      61.7      ~~~~
+ASG  VAL A 1093 1093    E        Strand    -95.09    125.68       5.7      ~~~~
+ASG  GLU A 1094 1094    E        Strand   -134.88    134.17      13.3      ~~~~
+ASG  LEU A 1095 1095    E        Strand   -107.56    118.35      29.0      ~~~~
+ASG  TYR A 1096 1096    C          Coil    -96.12    -28.32      76.4      ~~~~
+ASG  ALA A 1097 1097    C          Coil   -140.30    141.17      34.0      ~~~~
+ASG  SER A 1098 1098    C          Coil   -103.24    160.17      89.1      ~~~~
+ASG  GLY A 1099 1099    C          Coil     73.87     21.10      24.7      ~~~~
+ASG  ALA A 1100 1100    B        Bridge    -63.82    131.49      16.2      ~~~~
+ASG  SER A 1101 1101    T          Turn   -100.42    -17.40      54.2      ~~~~
+ASG  ALA A 1102 1102    E        Strand   -143.92    147.00      46.3      ~~~~
+ASG  VAL A 1103 1103    E        Strand   -139.52    151.28       4.0      ~~~~
+ASG  ARG A 1104 1104    E        Strand    -91.39    131.50      37.9      ~~~~
+ASG  VAL A 1105 1105    E        Strand   -112.76    137.62       0.0      ~~~~
+ASG  ARG A 1106 1106    E        Strand   -123.54    123.28      50.8      ~~~~
+ASG  MET A 1107 1107    E        Strand   -123.43    134.71       1.2      ~~~~
+ASG  ARG A 1108 1108    E        Strand   -138.10    139.46     110.0      ~~~~
+ASG  PRO A 1109 1109    E        Strand    -68.44    137.32      39.9      ~~~~
+ASG  VAL A 1110 1110    E        Strand   -123.71     -1.34      72.3      ~~~~
+ASG  GLY A 1111 1111    E        Strand   -169.99    179.17      37.0      ~~~~
+ASG  GLU A 1112 1112    T          Turn    -58.47    -35.34     192.4      ~~~~
+ASG  ARG A 1113 1113    T          Turn   -132.60     25.10     117.1      ~~~~
+ASG  ALA A 1114 1114    E        Strand   -129.58    140.64      12.6      ~~~~
+ASG  VAL A 1115 1115    E        Strand   -128.05    144.82       8.2      ~~~~
+ASG  ALA A 1116 1116    E        Strand    -91.69    141.63       2.4      ~~~~
+ASG  VAL A 1117 1117    E        Strand   -129.26    124.98       0.9      ~~~~
+ASG  ASP A 1118 1118    E        Strand   -111.06    131.98      14.4      ~~~~
+ASG  LEU A 1119 1119    E        Strand   -116.06    133.80       4.0      ~~~~
+ASG  ALA A 1120 1120    E        Strand   -130.35    158.22       0.0      ~~~~
+ASG  ASP A 1121 1121    T          Turn    -78.87   -177.34      41.1      ~~~~
+ASG  GLY A 1122 1122    T          Turn    -63.38    -17.34      57.1      ~~~~
+ASG  SER A 1123 1123    T          Turn    -90.42    -10.12      71.6      ~~~~
+ASG  GLY A 1124 1124    T          Turn     90.30      1.39       0.2      ~~~~
+ASG  GLN A 1125 1125    C          Coil    -73.83    147.84     129.7      ~~~~
+ASG  PRO A 1126 1126    E        Strand    -59.38    133.85      38.4      ~~~~
+ASG  VAL A 1127 1127    E        Strand   -104.84    -54.15       1.4      ~~~~
+ASG  ALA A 1128 1128    E        Strand   -151.95    160.68       7.6      ~~~~
+ASG  SER A 1129 1129    E        Strand   -135.63    145.73      17.8      ~~~~
+ASG  VAL A 1130 1130    E        Strand   -126.01    115.69       5.8      ~~~~
+ASG  ALA A 1131 1131    E        Strand    -67.87    -40.90      49.3      ~~~~
+ASG  ALA A 1132 1132    E        Strand   -150.43    124.58      20.3      ~~~~
+ASG  LEU A 1133 1133    E        Strand   -105.30    117.34       3.2      ~~~~
+ASG  THR A 1134 1134    E        Strand    -95.34    128.97      49.3      ~~~~
+ASG  VAL A 1135 1135    E        Strand   -106.55    152.04      30.3      ~~~~
+ASG  ARG A 1136 1136    E        Strand   -125.30    145.66      87.4      ~~~~
+ASG  GLU A 1137 1137    E        Strand    -71.74    133.50      73.1      ~~~~
+ASG  THR A 1138 1138    C          Coil   -120.73    136.37      24.0      ~~~~
+ASG  ALA A 1139 1139    C          Coil    -82.45    119.51      37.3      ~~~~
+ASG  PRO A 1140 1140    H    AlphaHelix    -55.40    -36.26      36.0      ~~~~
+ASG  GLU A 1141 1141    H    AlphaHelix    -59.63    -25.92     162.8      ~~~~
+ASG  ALA A 1142 1142    H    AlphaHelix    -77.20    -19.47      51.5      ~~~~
+ASG  LEU A 1143 1143    H    AlphaHelix    -75.63    -37.35       9.4      ~~~~
+ASG  SER A 1144 1144    H    AlphaHelix    -64.77    -26.27      72.6      ~~~~
+ASG  SER A 1145 1145    H    AlphaHelix    -78.42    -13.66      91.3      ~~~~
+ASG  ILE A 1146 1146    T          Turn    -77.35     85.44      82.5      ~~~~
+ASG  GLY A 1147 1147    T          Turn    -51.79    138.86      58.1      ~~~~
+ASG  THR A 1148 1148    T          Turn    -52.67    160.24      82.7      ~~~~
+ASG  GLY A 1149 1149    T          Turn    -65.18     24.49      51.1      ~~~~
+ASG  VAL A 1150 1150    T          Turn    -64.59     -9.41       5.8      ~~~~
+ASG  ARG A 1151 1151    G      310Helix    -56.54    -35.40      87.0      ~~~~
+ASG  ASP A 1152 1152    G      310Helix    -76.58     -9.47      30.7      ~~~~
+ASG  LEU A 1153 1153    G      310Helix    -88.05     -7.48      29.3      ~~~~
+ASG  LEU A 1154 1154    E        Strand    -91.49    122.19       0.6      ~~~~
+ASG  HIS A 1155 1155    E        Strand   -123.91    163.06       4.4      ~~~~
+ASG  ARG A 1156 1156    E        Strand   -140.90    146.82      91.4      ~~~~
+ASG  VAL A 1157 1157    E        Strand    -76.63    119.23      31.5      ~~~~
+ASG  ALA A 1158 1158    E        Strand   -106.57    148.06      25.3      ~~~~
+ASG  TRP A 1159 1159    E        Strand   -106.94    100.16      28.2      ~~~~
+ASG  THR A 1160 1160    E        Strand    -98.14    133.13      64.6      ~~~~
+ASG  PRO A 1161 1161    E        Strand    -58.56    132.93      76.0      ~~~~
+ASG  VAL A 1162 1162    C          Coil   -115.46    131.81      34.0      ~~~~
+ASG  PRO A 1163 1163    C          Coil    -65.84    133.01      99.5      ~~~~
+ASG  VAL A 1164 1164    T          Turn    -79.43     98.67      52.5      ~~~~
+ASG  VAL A 1165 1165    T          Turn    -68.49    -51.74     128.2      ~~~~
+ASG  ALA A 1166 1166    T          Turn   -136.06     90.69      63.1      ~~~~
+ASG  PRO A 1167 1167    T          Turn    -60.06    125.32      73.4      ~~~~
+ASG  VAL A 1168 1168    T          Turn    -69.63    116.99      70.6      ~~~~
+ASG  VAL A 1169 1169    T          Turn    -93.56    140.58     135.3      ~~~~
+ASG  GLY A 1170 1170    T          Turn     78.31     24.32      73.3      ~~~~
+ASG  VAL A 1171 1171    T          Turn    -71.86    118.75      38.4      ~~~~
+ASG  GLU A 1172 1172    C          Coil    -79.13    118.04     144.0      ~~~~
+ASG  ALA A 1173 1173    E        Strand   -115.95    133.47      47.2      ~~~~
+ASG  VAL A 1174 1174    E        Strand   -127.10    144.31      49.5      ~~~~
+ASG  ALA A 1175 1175    E        Strand    -68.72    142.37      44.0      ~~~~
+ASG  TRP A 1176 1176    G      310Helix    -51.65    -41.13      50.8      ~~~~
+ASG  GLU A 1177 1177    G      310Helix    -68.30    -20.00     120.1      ~~~~
+ASG  ALA A 1178 1178    G      310Helix    -90.69     -5.45      66.4      ~~~~
+ASG  LEU A 1179 1179    C          Coil    -70.31    128.83      29.5      ~~~~
+ASG  GLU A 1180 1180    T          Turn    -71.37    141.97     146.8      ~~~~
+ASG  PRO A 1181 1181    T          Turn    -57.41    -29.98     116.5      ~~~~
+ASG  ALA A 1182 1182    T          Turn   -124.95     13.32     101.4      ~~~~
+ASG  GLY A 1183 1183    T          Turn    -77.61    170.22      21.9      ~~~~
+ASG  GLY A 1184 1184    C          Coil    -66.85    144.87      75.6      ~~~~
+ASG  VAL A 1185 1185    C          Coil   -104.82    124.68      27.5      ~~~~
+ASG  PRO A 1186 1186    T          Turn    -68.60    169.33      22.4      ~~~~
+ASG  ASP A 1187 1187    T          Turn    -57.72    -27.22     107.7      ~~~~
+ASG  VAL A 1188 1188    E        Strand   -132.89    129.65       3.2      ~~~~
+ASG  VAL A 1189 1189    E        Strand   -115.31    129.84       0.0      ~~~~
+ASG  VAL A 1190 1190    E        Strand   -103.54    125.94      22.4      ~~~~
+ASG  LEU A 1191 1191    E        Strand   -114.99    110.26       0.0      ~~~~
+ASG  ARG A 1192 1192    E        Strand    -83.56    133.75      98.8      ~~~~
+ASG  CYS A 1193 1193    C          Coil   -136.66    165.81      12.1      ~~~~
+ASG  GLY A 1194 1194    C          Coil     99.17   -167.95      23.8      ~~~~
+ASG  GLY A 1195 1195    C          Coil    119.40     19.64      76.0      ~~~~
+ASG  GLY A 1196 1196    C          Coil   -170.48    169.86      15.8      ~~~~
+ASG  GLY A 1197 1197    C          Coil   -123.07    -15.21      12.2      ~~~~
+ASG  ASP A 1198 1198    C          Coil    -75.04    158.37      70.0      ~~~~
+ASG  PRO A 1199 1199    H    AlphaHelix    -55.24    -31.85      15.1      ~~~~
+ASG  GLU A 1200 1200    H    AlphaHelix    -72.22    -43.64     152.4      ~~~~
+ASG  ALA A 1201 1201    H    AlphaHelix    -63.34    -43.95      25.6      ~~~~
+ASG  VAL A 1202 1202    H    AlphaHelix    -59.11    -48.59       1.2      ~~~~
+ASG  ARG A 1203 1203    H    AlphaHelix    -62.08    -46.56      90.5      ~~~~
+ASG  ALA A 1204 1204    H    AlphaHelix    -62.31    -45.79      66.3      ~~~~
+ASG  GLU A 1205 1205    H    AlphaHelix    -77.12    -42.38      30.1      ~~~~
+ASG  THR A 1206 1206    H    AlphaHelix    -63.27    -38.81       0.0      ~~~~
+ASG  GLY A 1207 1207    H    AlphaHelix    -63.92    -41.27      19.3      ~~~~
+ASG  ARG A 1208 1208    H    AlphaHelix    -62.29    -48.76      85.8      ~~~~
+ASG  VAL A 1209 1209    H    AlphaHelix    -66.22    -39.70       0.0      ~~~~
+ASG  LEU A 1210 1210    H    AlphaHelix    -55.99    -42.75       2.2      ~~~~
+ASG  GLY A 1211 1211    H    AlphaHelix    -59.81    -42.28      36.3      ~~~~
+ASG  VAL A 1212 1212    H    AlphaHelix    -65.00    -47.74       7.2      ~~~~
+ASG  LEU A 1213 1213    H    AlphaHelix    -60.03    -42.82       0.8      ~~~~
+ASG  ARG A 1214 1214    H    AlphaHelix    -62.61    -39.07     105.7      ~~~~
+ASG  SER A 1215 1215    H    AlphaHelix    -69.10    -40.10      39.2      ~~~~
+ASG  TRP A 1216 1216    H    AlphaHelix    -62.64    -41.77       0.0      ~~~~
+ASG  SER A 1217 1217    H    AlphaHelix    -79.86    -29.54      41.3      ~~~~
+ASG  GLY A 1218 1218    H    AlphaHelix    -88.09    -25.02      64.7      ~~~~
+ASG  GLU A 1219 1219    C          Coil   -100.39    118.35      73.3      ~~~~
+ASG  GLU A 1220 1220    G      310Helix    -55.41    -29.61     186.8      ~~~~
+ASG  ARG A 1221 1221    G      310Helix    -59.11    -22.99      81.3      ~~~~
+ASG  PHE A 1222 1222    G      310Helix    -89.14     -8.54       0.0      ~~~~
+ASG  ALA A 1223 1223    T          Turn    -58.74    -29.59      67.9      ~~~~
+ASG  GLY A 1224 1224    T          Turn    -92.39     -3.74      71.2      ~~~~
+ASG  SER A 1225 1225    T          Turn   -107.70    160.30       8.2      ~~~~
+ASG  ARG A 1226 1226    E        Strand   -110.19    137.33     111.0      ~~~~
+ASG  LEU A 1227 1227    E        Strand    -94.51    122.12       0.0      ~~~~
+ASG  VAL A 1228 1228    E        Strand   -103.64    111.42       0.6      ~~~~
+ASG  VAL A 1229 1229    E        Strand    -92.86    120.70       0.0      ~~~~
+ASG  VAL A 1230 1230    E        Strand   -114.48    129.46       1.1      ~~~~
+ASG  THR A 1231 1231    E        Strand   -121.10    160.12       0.0      ~~~~
+ASG  GLU A 1232 1232    E        Strand   -122.25     93.96      62.3      ~~~~
+ASG  GLY A 1233 1233    T          Turn     78.59     28.98       9.4      ~~~~
+ASG  ALA A 1234 1234    T          Turn    -82.35    -18.69       4.5      ~~~~
+ASG  VAL A 1235 1235    T          Turn   -123.15    128.61      16.7      ~~~~
+ASG  GLY A 1236 1236    T          Turn    -99.73    128.44      21.1      ~~~~
+ASG  LEU A 1237 1237    T          Turn    -72.54    166.09      18.3      ~~~~
+ASG  PRO A 1238 1238    T          Turn    -53.40    123.30      97.6      ~~~~
+ASG  GLY A 1239 1239    T          Turn     84.82     -6.71      90.7      ~~~~
+ASG  GLU A 1240 1240    T          Turn    -82.71    146.73      61.3      ~~~~
+ASG  ALA A 1241 1241    C          Coil    -84.40    150.75      56.3      ~~~~
+ASG  VAL A 1242 1242    T          Turn   -107.08     91.89       2.2      ~~~~
+ASG  PRO A 1243 1243    T          Turn    -76.05    -31.22      81.9      ~~~~
+ASG  ASP A 1244 1244    T          Turn    -93.98     78.05       7.5      ~~~~
+ASG  LEU A 1245 1245    H    AlphaHelix    -69.02    -29.52       0.6      ~~~~
+ASG  ALA A 1246 1246    H    AlphaHelix    -67.53    -40.54       0.8      ~~~~
+ASG  GLY A 1247 1247    H    AlphaHelix    -59.74    -40.07       0.0      ~~~~
+ASG  ALA A 1248 1248    H    AlphaHelix    -62.72    -40.35       4.6      ~~~~
+ASG  ALA A 1249 1249    H    AlphaHelix    -64.32    -38.98       0.0      ~~~~
+ASG  VAL A 1250 1250    H    AlphaHelix    -60.79    -41.37       0.0      ~~~~
+ASG  TRP A 1251 1251    H    AlphaHelix    -56.82    -45.03       2.8      ~~~~
+ASG  GLY A 1252 1252    H    AlphaHelix    -59.18    -47.79       0.0      ~~~~
+ASG  LEU A 1253 1253    H    AlphaHelix    -60.21    -46.00       0.0      ~~~~
+ASG  VAL A 1254 1254    H    AlphaHelix    -69.56    -34.84       0.0      ~~~~
+ASG  ARG A 1255 1255    H    AlphaHelix    -58.13    -41.88      24.1      ~~~~
+ASG  SER A 1256 1256    H    AlphaHelix    -65.16    -41.23       0.2      ~~~~
+ASG  ALA A 1257 1257    H    AlphaHelix    -64.11    -36.66       2.3      ~~~~
+ASG  GLN A 1258 1258    H    AlphaHelix    -62.49    -34.02      18.8      ~~~~
+ASG  SER A 1259 1259    H    AlphaHelix    -71.36    -31.91      45.7      ~~~~
+ASG  GLU A 1260 1260    H    AlphaHelix    -71.94    -40.31      33.4      ~~~~
+ASG  GLU A 1261 1261    T          Turn   -130.72     76.80      42.5      ~~~~
+ASG  PRO A 1262 1262    T          Turn    -56.74    136.72     104.3      ~~~~
+ASG  GLY A 1263 1263    T          Turn     78.90     -3.90      52.0      ~~~~
+ASG  ARG A 1264 1264    T          Turn    -88.40    -17.83      44.9      ~~~~
+ASG  MET A 1265 1265    E        Strand   -132.91    143.11       3.0      ~~~~
+ASG  VAL A 1266 1266    E        Strand   -129.08    132.23       7.8      ~~~~
+ASG  LEU A 1267 1267    E        Strand    -95.41    131.47       0.0      ~~~~
+ASG  VAL A 1268 1268    E        Strand   -132.89    127.36       0.0      ~~~~
+ASG  ASP A 1269 1269    E        Strand   -109.04    132.61       0.0      ~~~~
+ASG  VAL A 1270 1270    E        Strand   -126.40    163.57       1.8      ~~~~
+ASG  ASP A 1271 1271    T          Turn    -65.44    155.14      63.5      ~~~~
+ASG  ALA A 1272 1272    T          Turn    -55.16    118.29      88.7      ~~~~
+ASG  GLY A 1273 1273    T          Turn     72.86      5.32      63.0      ~~~~
+ASG  ALA A 1274 1274    T          Turn    -76.02    149.36      34.2      ~~~~
+ASG  ASP A 1275 1275    C          Coil   -102.48    162.13     139.1      ~~~~
+ASG  PHE A 1276 1276    C          Coil   -139.78    154.80      26.8      ~~~~
+ASG  ALA A 1277 1277    C          Coil    -81.90     99.92      65.8      ~~~~
+ASG  VAL A 1278 1278    H    AlphaHelix    -51.74    -42.28      26.3      ~~~~
+ASG  GLY A 1279 1279    H    AlphaHelix    -63.65    -31.27      15.7      ~~~~
+ASG  ALA A 1280 1280    H    AlphaHelix    -74.24    -39.76      25.1      ~~~~
+ASG  VAL A 1281 1281    H    AlphaHelix    -63.59    -49.02       2.2      ~~~~
+ASG  LEU A 1282 1282    H    AlphaHelix    -64.81    -35.05      15.4      ~~~~
+ASG  GLY A 1283 1283    H    AlphaHelix    -70.23    -14.25      14.2      ~~~~
+ASG  SER A 1284 1284    H    AlphaHelix    -74.20    -21.05      17.5      ~~~~
+ASG  GLY A 1285 1285    C          Coil     71.86     -0.77      60.8      ~~~~
+ASG  GLU A 1286 1286    T          Turn    -84.39    137.80      17.3      ~~~~
+ASG  PRO A 1287 1287    T          Turn    -79.41    -18.04      37.4      ~~~~
+ASG  GLN A 1288 1288    E        Strand   -138.38    117.82      16.8      ~~~~
+ASG  VAL A 1289 1289    E        Strand   -136.74    146.89       0.0      ~~~~
+ASG  VAL A 1290 1290    E        Strand   -110.26    129.03       0.0      ~~~~
+ASG  VAL A 1291 1291    E        Strand   -109.46    119.71      13.4      ~~~~
+ASG  ARG A 1292 1292    E        Strand   -132.70    128.84      16.5      ~~~~
+ASG  ASP A 1293 1293    T          Turn     48.56     35.37     161.0      ~~~~
+ASG  GLY A 1294 1294    T          Turn     77.27     -3.65      65.7      ~~~~
+ASG  VAL A 1295 1295    E        Strand    -84.07    121.01      66.3      ~~~~
+ASG  VAL A 1296 1296    E        Strand    -83.02    126.17       8.9      ~~~~
+ASG  ARG A 1297 1297    E        Strand   -120.72    132.14      79.2      ~~~~
+ASG  ALA A 1298 1298    E        Strand   -100.41    152.03       0.2      ~~~~
+ASG  ALA A 1299 1299    E        Strand    -70.91    129.15       2.6      ~~~~
+ASG  ARG A 1300 1300    E        Strand   -134.86    130.42      43.1      ~~~~
+ASG  LEU A 1301 1301    E        Strand    -75.76    128.59       0.3      ~~~~
+ASG  THR A 1302 1302    E        Strand   -130.66    148.93      51.8      ~~~~
+ASG  ARG A 1303 1303    E        Strand    -67.17    146.09      77.2      ~~~~
+ASG  VAL A 1304 1304    C          Coil    -84.67    118.81      22.3      ~~~~
+ASG  SER A 1305 1305    C          Coil   -100.24    -16.71     113.4      ~~~~
+ASG  ALA A 1306 1306    C          Coil    -63.71    137.74      53.2      ~~~~
+ASG  GLU A 1307 1307    C          Coil    -69.72    159.82     146.9      ~~~~
+ASG  ALA A 1308 1308    C          Coil    -65.44    119.77      51.3      ~~~~
+ASG  ASP A 1309 1309    C          Coil    -87.84    -10.15     138.3      ~~~~
+ASG  GLY A 1310 1310    C          Coil   -149.69    160.04      38.8      ~~~~
+ASG  ALA A 1311 1311    C          Coil    -76.32    141.79      97.0      ~~~~
+ASG  VAL A 1312 1312    C          Coil    -65.62    125.69      43.1      ~~~~
+ASG  SER A 1313 1313    C          Coil   -146.16    126.42      54.6      ~~~~
+ASG  PHE A 1314 1314    C          Coil    -97.46      2.96       3.7      ~~~~
+ASG  GLY A 1315 1315    C          Coil     73.58    174.09       8.9      ~~~~
+ASG  ASP A 1316 1316    C          Coil    -91.61      0.38     167.5      ~~~~
+ASG  GLY A 1317 1317    C          Coil    -88.71   -160.45      23.9      ~~~~
+ASG  MET A 1318 1318    E        Strand    -81.60    127.22      12.0      ~~~~
+ASG  VAL A 1319 1319    E        Strand   -100.39    123.98       0.0      ~~~~
+ASG  LEU A 1320 1320    E        Strand    -88.20    128.31       0.0      ~~~~
+ASG  VAL A 1321 1321    E        Strand   -119.57    110.29       0.0      ~~~~
+ASG  THR A 1322 1322    E        Strand    -81.38    143.21       0.2      ~~~~
+ASG  GLY A 1323 1323    T          Turn     67.92     15.96      20.1      ~~~~
+ASG  GLY A 1324 1324    T          Turn    -64.96     -9.17       0.0      ~~~~
+ASG  THR A 1325 1325    T          Turn    -94.88     -7.54      15.6      ~~~~
+ASG  GLY A 1326 1326    T          Turn    -73.23    173.10      33.5      ~~~~
+ASG  GLY A 1327 1327    H    AlphaHelix    -55.44    -53.04      11.5      ~~~~
+ASG  LEU A 1328 1328    H    AlphaHelix    -60.99    -44.40      25.9      ~~~~
+ASG  GLY A 1329 1329    H    AlphaHelix    -63.42    -38.33       1.1      ~~~~
+ASG  ARG A 1330 1330    H    AlphaHelix    -65.39    -43.68      53.9      ~~~~
+ASG  LEU A 1331 1331    H    AlphaHelix    -59.43    -47.79      52.4      ~~~~
+ASG  LEU A 1332 1332    H    AlphaHelix    -61.77    -43.16       1.0      ~~~~
+ASG  ALA A 1333 1333    H    AlphaHelix    -60.46    -43.59       0.0      ~~~~
+ASG  ARG A 1334 1334    H    AlphaHelix    -61.39    -48.63     100.1      ~~~~
+ASG  HIS A 1335 1335    H    AlphaHelix    -62.61    -44.20      23.2      ~~~~
+ASG  LEU A 1336 1336    H    AlphaHelix    -59.76    -35.17       0.4      ~~~~
+ASG  VAL A 1337 1337    H    AlphaHelix    -77.08    -42.48       4.2      ~~~~
+ASG  ALA A 1338 1338    H    AlphaHelix    -74.35    -55.31      82.3      ~~~~
+ASG  GLU A 1339 1339    H    AlphaHelix    -90.80    -39.25     110.3      ~~~~
+ASG  HIS A 1340 1340    C          Coil    -95.26      1.00      41.4      ~~~~
+ASG  GLY A 1341 1341    C          Coil     63.87     18.59      39.1      ~~~~
+ASG  VAL A 1342 1342    C          Coil    -63.11    127.96       2.7      ~~~~
+ASG  ARG A 1343 1343    C          Coil   -113.13     -6.27     125.4      ~~~~
+ASG  ARG A 1344 1344    E        Strand   -136.91    110.06     111.0      ~~~~
+ASG  LEU A 1345 1345    E        Strand   -114.26    137.33       1.3      ~~~~
+ASG  LEU A 1346 1346    E        Strand   -116.45    103.68       0.0      ~~~~
+ASG  LEU A 1347 1347    E        Strand    -94.97    131.35       0.4      ~~~~
+ASG  THR A 1348 1348    E        Strand   -125.12    143.29       0.4      ~~~~
+ASG  SER A 1349 1349    E        Strand   -156.45    167.57      15.9      ~~~~
+ASG  ARG A 1350 1350    T          Turn    -59.58    -33.26     166.9      ~~~~
+ASG  ARG A 1351 1351    T          Turn    -86.71    -21.24     171.9      ~~~~
+ASG  GLY A 1352 1352    G      310Helix     55.66   -136.20       0.0      ~~~~
+ASG  PRO A 1353 1353    G      310Helix    -67.12     -9.80      80.7      ~~~~
+ASG  VAL A 1354 1354    G      310Helix    -87.96     -4.22     127.5      ~~~~
+ASG  ALA A 1355 1355    T          Turn    -65.38    142.36       8.3      ~~~~
+ASG  PRO A 1356 1356    T          Turn    -56.28    134.18      90.7      ~~~~
+ASG  GLY A 1357 1357    T          Turn     75.15     -5.81      22.2      ~~~~
+ASG  ALA A 1358 1358    H    AlphaHelix    -63.68    -39.65       2.4      ~~~~
+ASG  GLY A 1359 1359    H    AlphaHelix    -65.98    -40.16      54.4      ~~~~
+ASG  GLU A 1360 1360    H    AlphaHelix    -65.19    -44.19     149.3      ~~~~
+ASG  LEU A 1361 1361    H    AlphaHelix    -60.18    -42.87       2.7      ~~~~
+ASG  VAL A 1362 1362    H    AlphaHelix    -62.53    -42.06      45.5      ~~~~
+ASG  ALA A 1363 1363    H    AlphaHelix    -65.20    -46.59      58.7      ~~~~
+ASG  GLU A 1364 1364    H    AlphaHelix    -59.83    -47.69      80.2      ~~~~
+ASG  LEU A 1365 1365    H    AlphaHelix    -72.25    -26.85       5.2      ~~~~
+ASG  ALA A 1366 1366    H    AlphaHelix    -67.80    -38.57      57.3      ~~~~
+ASG  GLU A 1367 1367    H    AlphaHelix    -62.15    -36.11     181.6      ~~~~
+ASG  ALA A 1368 1368    H    AlphaHelix    -73.58      0.44      52.0      ~~~~
+ASG  GLY A 1369 1369    C          Coil     85.06     20.14      49.1      ~~~~
+ASG  ALA A 1370 1370    C          Coil   -104.08    137.84       4.3      ~~~~
+ASG  GLU A 1371 1371    E        Strand    -83.46    118.66     139.8      ~~~~
+ASG  VAL A 1372 1372    E        Strand   -116.71    122.17      20.4      ~~~~
+ASG  GLU A 1373 1373    E        Strand   -109.59    126.32      81.9      ~~~~
+ASG  VAL A 1374 1374    E        Strand   -109.21    122.05      22.5      ~~~~
+ASG  VAL A 1375 1375    E        Strand   -125.61    136.41      36.2      ~~~~
+ASG  ALA A 1376 1376    E        Strand    -77.47    118.57      60.1      ~~~~
+ASG  CYS A 1377 1377    C          Coil   -147.65    132.66      11.4      ~~~~
+ASG  ASP A 1378 1378    T          Turn    -85.90     98.45      44.2      ~~~~
+ASG  VAL A 1379 1379    T          Turn    -63.80    -13.83       9.8      ~~~~
+ASG  ALA A 1380 1380    T          Turn    -75.92    -18.36       6.3      ~~~~
+ASG  ASP A 1381 1381    T          Turn    -91.01    113.53      73.1      ~~~~
+ASG  ARG A 1382 1382    H    AlphaHelix    -56.25    -40.86      94.0      ~~~~
+ASG  ASP A 1383 1383    H    AlphaHelix    -69.46    -38.84     122.6      ~~~~
+ASG  ALA A 1384 1384    H    AlphaHelix    -63.83    -39.57      22.9      ~~~~
+ASG  VAL A 1385 1385    H    AlphaHelix    -67.05    -41.45       0.2      ~~~~
+ASG  ALA A 1386 1386    H    AlphaHelix    -62.20    -39.68      39.3      ~~~~
+ASG  GLU A 1387 1387    H    AlphaHelix    -66.92    -41.94     156.1      ~~~~
+ASG  LEU A 1388 1388    H    AlphaHelix    -58.56    -41.99      13.3      ~~~~
+ASG  LEU A 1389 1389    H    AlphaHelix    -83.09    -12.00      10.6      ~~~~
+ASG  SER A 1390 1390    T          Turn    -58.65    120.55      89.8      ~~~~
+ASG  GLY A 1391 1391    T          Turn     73.03      2.30      88.7      ~~~~
+ASG  ARG A 1392 1392    T          Turn   -107.16    137.08      61.5      ~~~~
+ASG  ARG A 1393 1393    C          Coil   -110.65    122.85     174.1      ~~~~
+ASG  LEU A 1394 1394    E        Strand    -94.39    148.34       5.1      ~~~~
+ASG  SER A 1395 1395    E        Strand    -97.85    -28.02       8.1      ~~~~
+ASG  ALA A 1396 1396    E        Strand   -151.13    159.18       0.0      ~~~~
+ASG  VAL A 1397 1397    E        Strand   -127.96    131.29       0.2      ~~~~
+ASG  VAL A 1398 1398    E        Strand   -121.74    116.88       1.0      ~~~~
+ASG  HIS A 1399 1399    E        Strand   -102.24    101.26       1.1      ~~~~
+ASG  CYS A 1400 1400    C          Coil   -110.84     -1.93       8.8      ~~~~
+ASG  ALA A 1401 1401    C          Coil    -65.87    140.96      13.6      ~~~~
+ASG  GLY A 1402 1402    C          Coil   -178.64    163.23      23.1      ~~~~
+ASG  VAL A 1403 1403    C          Coil   -141.63    147.05      71.0      ~~~~
+ASG  LEU A 1404 1404    C          Coil   -101.03    143.06      37.5      ~~~~
+ASG  ASP A 1405 1405    C          Coil   -150.38     72.03      51.9      ~~~~
+ASG  ASP A 1406 1406    C          Coil    -72.52    150.31      36.0      ~~~~
+ASG  GLY A 1407 1407    B        Bridge    170.45    158.30       2.6      ~~~~
+ASG  THR A 1408 1408    C          Coil    -62.42    157.06      10.8      ~~~~
+ASG  ILE A 1409 1409    G      310Helix    -51.85    -39.44       1.0      ~~~~
+ASG  ALA A 1410 1410    G      310Helix    -64.30    -28.76      59.5      ~~~~
+ASG  SER A 1411 1411    G      310Helix    -91.04    -16.73      33.7      ~~~~
+ASG  LEU A 1412 1412    C          Coil    -69.13    142.55       0.0      ~~~~
+ASG  THR A 1413 1413    C          Coil   -123.41    162.57      40.5      ~~~~
+ASG  PRO A 1414 1414    H    AlphaHelix    -55.06    -35.58      72.6      ~~~~
+ASG  GLU A 1415 1415    H    AlphaHelix    -67.45    -41.28     136.9      ~~~~
+ASG  ARG A 1416 1416    H    AlphaHelix    -68.36    -33.46      59.6      ~~~~
+ASG  LEU A 1417 1417    H    AlphaHelix    -66.10    -48.35       2.8      ~~~~
+ASG  ASP A 1418 1418    H    AlphaHelix    -64.21    -38.29      34.6      ~~~~
+ASG  ALA A 1419 1419    H    AlphaHelix    -58.73    -32.46      51.7      ~~~~
+ASG  VAL A 1420 1420    H    AlphaHelix    -89.77    -36.88       1.2      ~~~~
+ASG  LEU A 1421 1421    H    AlphaHelix    -63.78    -44.09       0.6      ~~~~
+ASG  ARG A 1422 1422    H    AlphaHelix    -51.77    -60.53      87.6      ~~~~
+ASG  PRO A 1423 1423    H    AlphaHelix    -72.04    -16.20      11.4      ~~~~
+ASG  LYS A 1424 1424    H    AlphaHelix   -100.20    -67.93       2.2      ~~~~
+ASG  ALA A 1425 1425    H    AlphaHelix    -73.58    -53.92       0.6      ~~~~
+ASG  ASP A 1426 1426    H    AlphaHelix    -59.93    -44.92       4.4      ~~~~
+ASG  ALA A 1427 1427    H    AlphaHelix    -60.58    -44.78       0.0      ~~~~
+ASG  ALA A 1428 1428    H    AlphaHelix    -62.83    -39.46       0.0      ~~~~
+ASG  TRP A 1429 1429    H    AlphaHelix    -63.97    -45.19      32.1      ~~~~
+ASG  HIS A 1430 1430    H    AlphaHelix    -62.71    -43.00      17.2      ~~~~
+ASG  LEU A 1431 1431    H    AlphaHelix    -62.01    -43.70       0.2      ~~~~
+ASG  HIS A 1432 1432    H    AlphaHelix    -57.76    -52.01       3.0      ~~~~
+ASG  GLU A 1433 1433    H    AlphaHelix    -67.18    -43.12      62.8      ~~~~
+ASG  LEU A 1434 1434    H    AlphaHelix    -80.28    -17.08      49.5      ~~~~
+ASG  THR A 1435 1435    H    AlphaHelix   -109.20     -3.86       0.9      ~~~~
+ASG  ARG A 1436 1436    H    AlphaHelix    -53.94    -31.36     103.8      ~~~~
+ASG  ASP A 1437 1437    C          Coil    -98.01     10.46     136.5      ~~~~
+ASG  MET A 1438 1438    C          Coil    -91.34     -0.43      32.2      ~~~~
+ASG  ASP A 1439 1439    C          Coil     50.06     56.08     129.0      ~~~~
+ASG  LEU A 1440 1440    T          Turn    -63.70    139.23      15.0      ~~~~
+ASG  HIS A 1441 1441    T          Turn    -75.15    -38.20     111.1      ~~~~
+ASG  ALA A 1442 1442    E        Strand   -142.58    146.15       2.0      ~~~~
+ASG  PHE A 1443 1443    E        Strand   -136.27     97.01       0.2      ~~~~
+ASG  VAL A 1444 1444    E        Strand   -105.61    124.59       0.2      ~~~~
+ASG  LEU A 1445 1445    E        Strand   -106.24    121.65       0.0      ~~~~
+ASG  PHE A 1446 1446    E        Strand    -83.56     95.70       5.3      ~~~~
+ASG  SER A 1447 1447    E        Strand    -89.31   -168.05       5.1      ~~~~
+ASG  SER A 1448 1448    E        Strand   -140.74    145.77       9.0      ~~~~
+ASG  ALA A 1449 1449    H    AlphaHelix    -56.83    -20.91       4.4      ~~~~
+ASG  ALA A 1450 1450    H    AlphaHelix    -55.07    -33.50       2.3      ~~~~
+ASG  GLY A 1451 1451    H    AlphaHelix    -70.55    -25.16       0.0      ~~~~
+ASG  VAL A 1452 1452    H    AlphaHelix    -94.10    -46.01       6.6      ~~~~
+ASG  LEU A 1453 1453    H    AlphaHelix    -83.90    -19.03      37.4      ~~~~
+ASG  GLY A 1454 1454    C          Coil     69.05     54.70       0.0      ~~~~
+ASG  ALA A 1455 1455    T          Turn    -53.73    137.22      16.5      ~~~~
+ASG  LEU A 1456 1456    T          Turn    -60.20    129.01      49.3      ~~~~
+ASG  GLY A 1457 1457    T          Turn     71.64      8.02       0.0      ~~~~
+ASG  GLN A 1458 1458    B        Bridge   -111.81     35.26       8.4      ~~~~
+ASG  GLY A 1459 1459    H    AlphaHelix    -56.89    -42.92       0.0      ~~~~
+ASG  ASN A 1460 1460    H    AlphaHelix    -66.27    -44.62       0.0      ~~~~
+ASG  TYR A 1461 1461    H    AlphaHelix    -68.88    -39.98      15.6      ~~~~
+ASG  ALA A 1462 1462    H    AlphaHelix    -61.65    -42.60       0.0      ~~~~
+ASG  ALA A 1463 1463    H    AlphaHelix    -60.68    -47.16       0.0      ~~~~
+ASG  ALA A 1464 1464    H    AlphaHelix    -63.21    -40.20       0.0      ~~~~
+ASG  ASN A 1465 1465    H    AlphaHelix    -74.89    -41.50       0.0      ~~~~
+ASG  ALA A 1466 1466    H    AlphaHelix    -59.75    -33.50       6.3      ~~~~
+ASG  TYR A 1467 1467    H    AlphaHelix    -62.71    -42.81       0.8      ~~~~
+ASG  LEU A 1468 1468    H    AlphaHelix    -62.73    -43.30       0.0      ~~~~
+ASG  ASP A 1469 1469    H    AlphaHelix    -61.92    -43.72      18.4      ~~~~
+ASG  ALA A 1470 1470    H    AlphaHelix    -66.60    -38.15       7.5      ~~~~
+ASG  LEU A 1471 1471    H    AlphaHelix    -62.31    -38.01       0.0      ~~~~
+ASG  ALA A 1472 1472    H    AlphaHelix    -62.84    -44.29       0.0      ~~~~
+ASG  VAL A 1473 1473    H    AlphaHelix    -62.58    -43.47      26.5      ~~~~
+ASG  HIS A 1474 1474    H    AlphaHelix    -60.50    -42.93      29.8      ~~~~
+ASG  ARG A 1475 1475    H    AlphaHelix    -63.60    -46.50       1.4      ~~~~
+ASG  ARG A 1476 1476    H    AlphaHelix    -58.19    -42.13      65.1      ~~~~
+ASG  ALA A 1477 1477    H    AlphaHelix    -62.72    -22.99      55.7      ~~~~
+ASG  GLN A 1478 1478    H    AlphaHelix    -90.92      4.18      81.4      ~~~~
+ASG  GLY A 1479 1479    C          Coil     74.70     16.31      70.1      ~~~~
+ASG  LEU A 1480 1480    C          Coil    -93.19    145.09      29.3      ~~~~
+ASG  PRO A 1481 1481    C          Coil    -65.20    136.96      38.7      ~~~~
+ASG  ALA A 1482 1482    C          Coil   -162.61    137.86       0.0      ~~~~
+ASG  HIS A 1483 1483    E        Strand   -135.18    128.52      15.4      ~~~~
+ASG  SER A 1484 1484    E        Strand   -108.20    124.84       0.2      ~~~~
+ASG  LEU A 1485 1485    E        Strand   -109.44    101.79       0.2      ~~~~
+ASG  ALA A 1486 1486    E        Strand    -79.03     76.87       0.4      ~~~~
+ASG  TRP A 1487 1487    E        Strand    -60.21    138.34      11.3      ~~~~
+ASG  GLY A 1488 1488    C          Coil    -69.22   -161.43       9.2      ~~~~
+ASG  LEU A 1489 1489    C          Coil    -70.64    135.80       5.8      ~~~~
+ASG  TRP A 1490 1490    B        Bridge   -100.06    135.68      10.6      ~~~~
+ASG  ASP A 1491 1491    C          Coil    -80.75     71.99      27.8      ~~~~
+ASG  ALA A 1492 1492    T          Turn   -128.01    113.69      25.0      ~~~~
+ASG  ALA A 1493 1493    T          Turn    -62.10    -27.34      79.0      ~~~~
+ASG  ASP A 1494 1494    T          Turn   -107.48      1.76     111.1      ~~~~
+ASG  GLY A 1495 1495    T          Turn    -92.02   -167.21      13.1      ~~~~
+ASG  MET A 1496 1496    G      310Helix    -54.56    -31.46      51.4      ~~~~
+ASG  ASN A 1497 1497    G      310Helix    -70.10    -19.01      32.3      ~~~~
+ASG  ALA A 1498 1498    G      310Helix    -63.62    -19.01      59.5      ~~~~
+ASG  THR A 1499 1499    G      310Helix    -92.57     -8.26     104.5      ~~~~
+ASG  LEU A 1500 1500    C          Coil    -69.56    125.53      17.0      ~~~~
+ASG  SER A 1501 1501    C          Coil    -65.23    161.15      53.2      ~~~~
+ASG  ALA A 1502 1502    H    AlphaHelix    -52.93    -34.39      40.8      ~~~~
+ASG  GLY A 1503 1503    H    AlphaHelix    -70.23    -35.13      23.5      ~~~~
+ASG  ASP A 1504 1504    H    AlphaHelix    -69.99    -41.37      23.7      ~~~~
+ASG  GLN A 1505 1505    H    AlphaHelix    -60.77    -47.35      46.3      ~~~~
+ASG  ALA A 1506 1506    H    AlphaHelix    -59.86    -37.64      28.3      ~~~~
+ASG  ARG A 1507 1507    H    AlphaHelix    -65.69    -42.85      17.9      ~~~~
+ASG  MET A 1508 1508    H    AlphaHelix    -62.58    -28.84      29.5      ~~~~
+ASG  THR A 1509 1509    H    AlphaHelix    -64.80    -50.39       6.6      ~~~~
+ASG  GLN A 1510 1510    H    AlphaHelix    -58.98    -24.44     132.9      ~~~~
+ASG  SER A 1511 1511    H    AlphaHelix    -79.13      0.23      54.1      ~~~~
+ASG  GLY A 1512 1512    C          Coil     74.59     14.32       1.3      ~~~~
+ASG  VAL A 1513 1513    E        Strand    -95.94    101.51       6.4      ~~~~
+ASG  LEU A 1514 1514    E        Strand    -74.03    151.36      12.4      ~~~~
+ASG  PRO A 1515 1515    C          Coil    -68.68    143.40      15.5      ~~~~
+ASG  LEU A 1516 1516    B        Bridge    -87.15    138.78       0.0      ~~~~
+ASG  SER A 1517 1517    C          Coil    -64.42    155.71      37.4      ~~~~
+ASG  PRO A 1518 1518    H    AlphaHelix    -55.72    -39.46      36.9      ~~~~
+ASG  ASP A 1519 1519    H    AlphaHelix    -68.68    -44.08     117.6      ~~~~
+ASG  ASP A 1520 1520    H    AlphaHelix    -62.25    -40.22      39.9      ~~~~
+ASG  GLY A 1521 1521    H    AlphaHelix    -61.66    -43.66       0.0      ~~~~
+ASG  LEU A 1522 1522    H    AlphaHelix    -68.91    -42.42      15.8      ~~~~
+ASG  ALA A 1523 1523    H    AlphaHelix    -62.48    -37.62      24.2      ~~~~
+ASG  LEU A 1524 1524    H    AlphaHelix    -66.39    -37.35       0.0      ~~~~
+ASG  LEU A 1525 1525    H    AlphaHelix    -60.10    -51.21       2.0      ~~~~
+ASG  ASP A 1526 1526    H    AlphaHelix    -58.98    -46.61      29.8      ~~~~
+ASG  LEU A 1527 1527    H    AlphaHelix    -62.74    -47.20      34.9      ~~~~
+ASG  ALA A 1528 1528    H    AlphaHelix    -60.60    -38.72       0.0      ~~~~
+ASG  VAL A 1529 1529    H    AlphaHelix    -69.33    -22.99      17.9      ~~~~
+ASG  THR A 1530 1530    H    AlphaHelix    -77.90    -18.82      19.4      ~~~~
+ASG  LEU A 1531 1531    C          Coil    -88.37    141.67       7.0      ~~~~
+ASG  ASP A 1532 1532    C          Coil    -82.97     51.16     115.7      ~~~~
+ASG  ALA A 1533 1533    T          Turn   -128.51    125.63       8.8      ~~~~
+ASG  PRO A 1534 1534    T          Turn    -74.09    -34.30      31.5      ~~~~
+ASG  ALA A 1535 1535    E        Strand   -125.43    119.23      28.7      ~~~~
+ASG  LEU A 1536 1536    E        Strand   -127.14    152.45       1.4      ~~~~
+ASG  VAL A 1537 1537    E        Strand   -119.93     85.29       5.0      ~~~~
+ASG  PRO A 1538 1538    E        Strand    -76.77    111.75       0.0      ~~~~
+ASG  MET A 1539 1539    C          Coil   -155.84    147.89       0.0      ~~~~
+ASG  ARG A 1540 1540    E        Strand    -91.93    119.59      90.0      ~~~~
+ASG  LEU A 1541 1541    E        Strand   -100.86    132.23      21.7      ~~~~
+ASG  ASP A 1542 1542    C          Coil    -81.50     89.31      15.7      ~~~~
+ASG  ARG A 1543 1543    H    AlphaHelix    -62.66    -32.66      60.4      ~~~~
+ASG  LYS A 1544 1544    H    AlphaHelix    -64.32    -44.25     167.8      ~~~~
+ASG  ALA A 1545 1545    H    AlphaHelix    -66.77    -29.96      40.5      ~~~~
+ASG  LEU A 1546 1546    H    AlphaHelix    -79.11    -25.74       5.6      ~~~~
+ASG  VAL A 1547 1547    T          Turn    -71.31    126.38      73.7      ~~~~
+ASG  GLY A 1548 1548    T          Turn     93.81     -6.68      40.5      ~~~~
+ASG  THR A 1549 1549    T          Turn   -103.04    165.72      70.8      ~~~~
+ASG  GLU A 1550 1550    C          Coil    -67.89     97.35     199.8      ~~~~
+ASG  VAL A 1551 1551    C          Coil    -83.00    134.16      36.1      ~~~~
+ASG  PRO A 1552 1552    C          Coil    -52.65    138.69      75.6      ~~~~
+ASG  THR A 1553 1553    G      310Helix    -56.51    -27.83      49.9      ~~~~
+ASG  LEU A 1554 1554    G      310Helix    -57.05    -38.98       7.6      ~~~~
+ASG  LEU A 1555 1555    G      310Helix    -91.02     -8.72       2.2      ~~~~
+ASG  SER A 1556 1556    T          Turn    -57.18    -24.65      52.1      ~~~~
+ASG  GLY A 1557 1557    T          Turn    -78.24    -12.95      59.4      ~~~~
+ASG  LEU A 1558 1558    T          Turn   -104.03    -14.16      26.7      ~~~~
+ASG  VAL A 1559 1559    T          Turn   -121.57    148.71      21.0      ~~~~
+ASG  GLY A 1560 1560    C          Coil    -72.86    175.56      42.4      ~~~~
+ASG  PRO A 1561 1561    C          Coil    -63.45    133.68     127.7      ~~~~
+ASG  ALA A 1562 1562    C          Coil    -79.41    134.53      57.9      ~~~~
+ASG  ARG A 1563 1563    C          Coil   -107.64    128.36     224.1      ~~~~
+ASG  ARG A 1564 1564    C          Coil    -73.39    160.65     200.6      ~~~~
+ASG  THR A 1565 1565    C          Coil    -79.31    142.07     131.0      ~~~~
+ASG  ALA A 1566 1566    C          Coil    -65.21    134.67      81.7      ~~~~
+ASG  ASP A 1567 1567    C          Coil    -87.14    119.10      95.4      ~~~~
+ASG  PRO A 1568 1568    C          Coil    -67.30      1.62     111.8      ~~~~
+ASG  GLY A 1569 1569    C          Coil     87.04    -11.74      48.1      ~~~~
+ASG  HIS A 1570 1570    C          Coil    -88.57    100.92     140.8      ~~~~
+ASG  ARG A 1571 1571    C          Coil    -60.25    146.32     154.9      ~~~~
+ASG  ALA A 1572 1572    H    AlphaHelix    -55.32    -36.81      59.2      ~~~~
+ASG  ASP A 1573 1573    H    AlphaHelix    -68.29    -40.69      35.2      ~~~~
+ASG  GLU A 1574 1574    H    AlphaHelix    -67.89    -41.95     106.6      ~~~~
+ASG  ALA A 1575 1575    H    AlphaHelix    -63.34    -43.84      54.2      ~~~~
+ASG  LEU A 1576 1576    H    AlphaHelix    -65.19    -48.11      38.5      ~~~~
+ASG  ARG A 1577 1577    H    AlphaHelix    -60.14    -41.67     134.0      ~~~~
+ASG  GLY A 1578 1578    H    AlphaHelix    -59.82    -45.70      44.2      ~~~~
+ASG  ARG A 1579 1579    H    AlphaHelix    -61.71    -48.90     199.9      ~~~~
+ASG  LEU A 1580 1580    H    AlphaHelix    -63.43    -37.16      26.7      ~~~~
+ASG  ALA A 1581 1581    H    AlphaHelix    -62.98    -32.09      66.6      ~~~~
+ASG  ALA A 1582 1582    H    AlphaHelix    -75.84    -13.37      87.6      ~~~~
+ASG  LEU A 1583 1583    C          Coil    -95.92    150.84      57.7      ~~~~
+ASG  GLY A 1584 1584    C          Coil    -69.52    164.40      27.7      ~~~~
+ASG  PRO A 1585 1585    H    AlphaHelix    -54.74    -41.18     114.7      ~~~~
+ASG  SER A 1586 1586    H    AlphaHelix    -68.00    -44.45      86.1      ~~~~
+ASG  GLU A 1587 1587    H    AlphaHelix    -67.13    -33.94     109.8      ~~~~
+ASG  ARG A 1588 1588    H    AlphaHelix    -61.69    -43.84     106.4      ~~~~
+ASG  HIS A 1589 1589    H    AlphaHelix    -63.22    -44.26      55.3      ~~~~
+ASG  ASP A 1590 1590    H    AlphaHelix    -62.87    -43.18      89.2      ~~~~
+ASG  ALA A 1591 1591    H    AlphaHelix    -64.95    -40.62      39.2      ~~~~
+ASG  LEU A 1592 1592    H    AlphaHelix    -69.05    -37.53       8.4      ~~~~
+ASG  LEU A 1593 1593    H    AlphaHelix    -62.50    -42.70      17.6      ~~~~
+ASG  ASP A 1594 1594    H    AlphaHelix    -66.18    -39.17      80.3      ~~~~
+ASG  LEU A 1595 1595    H    AlphaHelix    -59.36    -49.42      32.9      ~~~~
+ASG  VAL A 1596 1596    H    AlphaHelix    -61.49    -47.42       0.0      ~~~~
+ASG  ARG A 1597 1597    H    AlphaHelix    -62.25    -41.83      40.3      ~~~~
+ASG  THR A 1598 1598    H    AlphaHelix    -62.77    -47.97      57.0      ~~~~
+ASG  HIS A 1599 1599    H    AlphaHelix    -69.70    -35.93      32.5      ~~~~
+ASG  ALA A 1600 1600    H    AlphaHelix    -63.31    -47.04       0.0      ~~~~
+ASG  ALA A 1601 1601    H    AlphaHelix    -58.35    -44.71       1.6      ~~~~
+ASG  ARG A 1602 1602    H    AlphaHelix    -63.74    -41.71     197.1      ~~~~
+ASG  THR A 1603 1603    H    AlphaHelix    -67.13    -39.96      25.4      ~~~~
+ASG  LEU A 1604 1604    H    AlphaHelix    -80.56     -9.30      39.7      ~~~~
+ASG  GLY A 1605 1605    C          Coil     78.75     21.79      27.0      ~~~~
+ASG  HIS A 1606 1606    C          Coil    -76.07    157.35      72.8      ~~~~
+ASG  VAL A 1607 1607    C          Coil    -63.77    -42.00      95.4      ~~~~
+ASG  GLY A 1608 1608    C          Coil   -157.84    173.51      20.1      ~~~~
+ASG  PRO A 1609 1609    G      310Helix    -62.98    -20.58      26.1      ~~~~
+ASG  GLU A 1610 1610    G      310Helix    -53.63    -34.64     102.4      ~~~~
+ASG  ALA A 1611 1611    G      310Helix    -69.99    -15.67      39.6      ~~~~
+ASG  ILE A 1612 1612    C          Coil    -97.53    100.73       0.0      ~~~~
+ASG  GLU A 1613 1613    T          Turn    -63.12    130.18      96.8      ~~~~
+ASG  PRO A 1614 1614    T          Turn    -61.00    -33.31      38.9      ~~~~
+ASG  ALA A 1615 1615    T          Turn    -99.31     -1.25      73.7      ~~~~
+ASG  ARG A 1616 1616    T          Turn    -83.25    132.38      66.0      ~~~~
+ASG  ALA A 1617 1617    C          Coil    -62.09    142.26      33.5      ~~~~
+ASG  PHE A 1618 1618    G      310Helix    -55.77    -34.50       1.0      ~~~~
+ASG  GLY A 1619 1619    G      310Helix    -63.08    -39.82      52.3      ~~~~
+ASG  ASP A 1620 1620    G      310Helix    -76.53    -19.36     114.1      ~~~~
+ASG  LEU A 1621 1621    G      310Helix    -77.47    -10.35      17.7      ~~~~
+ASG  GLY A 1622 1622    C          Coil     99.98     11.51      50.3      ~~~~
+ASG  PHE A 1623 1623    C          Coil    -67.96    125.41      15.1      ~~~~
+ASG  ASP A 1624 1624    C          Coil   -101.25   -178.74      64.5      ~~~~
+ASG  SER A 1625 1625    H    AlphaHelix    -64.82    -23.48      35.9      ~~~~
+ASG  LEU A 1626 1626    H    AlphaHelix    -83.08    -50.60       3.4      ~~~~
+ASG  SER A 1627 1627    H    AlphaHelix    -61.37    -28.85       8.6      ~~~~
+ASG  ALA A 1628 1628    H    AlphaHelix    -63.16    -39.58       3.0      ~~~~
+ASG  VAL A 1629 1629    H    AlphaHelix    -68.45    -45.17      20.6      ~~~~
+ASG  GLU A 1630 1630    H    AlphaHelix    -60.51    -45.46      36.2      ~~~~
+ASG  PHE A 1631 1631    H    AlphaHelix    -62.04    -44.12       0.0      ~~~~
+ASG  ARG A 1632 1632    H    AlphaHelix    -58.11    -45.54      47.1      ~~~~
+ASG  ASN A 1633 1633    H    AlphaHelix    -65.18    -41.42      76.0      ~~~~
+ASG  ALA A 1634 1634    H    AlphaHelix    -63.39    -44.26      29.7      ~~~~
+ASG  LEU A 1635 1635    H    AlphaHelix    -64.86    -39.94       0.0      ~~~~
+ASG  ASN A 1636 1636    H    AlphaHelix    -59.24    -44.26      35.3      ~~~~
+ASG  ALA A 1637 1637    H    AlphaHelix    -65.21    -40.26      75.6      ~~~~
+ASG  ALA A 1638 1638    H    AlphaHelix    -75.14    -30.36      21.3      ~~~~
+ASG  THR A 1639 1639    H    AlphaHelix   -107.24    -17.07       8.8      ~~~~
+ASG  GLY A 1640 1640    C          Coil     72.20      3.61      49.9      ~~~~
+ASG  LEU A 1641 1641    C          Coil    -80.89    160.23      23.1      ~~~~
+ASG  ARG A 1642 1642    C          Coil   -106.11     87.52     240.6      ~~~~
+ASG  LEU A 1643 1643    C          Coil    -82.01    144.74      13.7      ~~~~
+ASG  PRO A 1644 1644    C          Coil    -71.04    156.73      61.8      ~~~~
+ASG  ALA A 1645 1645    C          Coil    -64.14    -22.21      50.5      ~~~~
+ASG  THR A 1646 1646    H    AlphaHelix    -81.96      4.31      67.1      ~~~~
+ASG  LEU A 1647 1647    H    AlphaHelix    -39.92    -53.86       1.4      ~~~~
+ASG  ILE A 1648 1648    H    AlphaHelix    -73.32    -13.54       8.9      ~~~~
+ASG  PHE A 1649 1649    H    AlphaHelix    -91.49    -35.54     136.9      ~~~~
+ASG  ASP A 1650 1650    H    AlphaHelix    -74.80    -32.87      86.4      ~~~~
+ASG  TYR A 1651 1651    C          Coil   -126.02     84.23      53.5      ~~~~
+ASG  PRO A 1652 1652    C          Coil    -73.15    -10.97      49.2      ~~~~
+ASG  ASP A 1653 1653    C          Coil   -132.75    159.15      20.6      ~~~~
+ASG  PRO A 1654 1654    H    AlphaHelix    -56.45    -32.68       0.0      ~~~~
+ASG  GLN A 1655 1655    H    AlphaHelix    -72.25    -43.60      89.5      ~~~~
+ASG  GLN A 1656 1656    H    AlphaHelix    -65.93    -39.38      91.3      ~~~~
+ASG  LEU A 1657 1657    H    AlphaHelix    -65.92    -44.93       0.0      ~~~~
+ASG  ALA A 1658 1658    H    AlphaHelix    -59.54    -42.03       0.2      ~~~~
+ASG  ALA A 1659 1659    H    AlphaHelix    -61.70    -40.20      48.0      ~~~~
+ASG  ARG A 1660 1660    H    AlphaHelix    -64.47    -48.33      94.7      ~~~~
+ASG  LEU A 1661 1661    H    AlphaHelix    -58.85    -36.01       4.4      ~~~~
+ASG  GLY A 1662 1662    H    AlphaHelix    -66.42    -12.98      49.8      ~~~~
+ASG  THR A 1663 1663    C          Coil    -90.44    -12.84     102.7      ~~~~
+ASG  GLU A 1664 1664    C          Coil   -113.19    360.00     108.8      ~~~~
