@@ -14,7 +14,9 @@ import ast
 import csv
 import json
 import math
+import os
 import shutil
+import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Set, Tuple
@@ -810,6 +812,44 @@ def _map_dssp_code(code: str) -> str:
     return "U"
 
 
+def _resolve_dssp_executable() -> Optional[str]:
+    """Return the DSSP executable to use, honoring an explicit env override."""
+
+    explicit = os.environ.get("SCORD_DSSP_EXECUTABLE", "").strip()
+    if explicit:
+        explicit_path = Path(explicit)
+        if explicit_path.exists():
+            return str(explicit_path)
+        resolved = shutil.which(explicit)
+        return resolved or explicit
+    return shutil.which("mkdssp") or shutil.which("dssp")
+
+
+def _pdb_starts_with_cryst1(pdb_path: Path) -> bool:
+    with pdb_path.open("r", encoding="utf-8", errors="ignore") as handle:
+        for line in handle:
+            if line.strip():
+                return line.startswith("CRYST1")
+    return False
+
+
+def _write_dssp_compatible_pdb(source_path: Path, output_path: Path) -> bool:
+    """Write a DSSP-compatible PDB copy.
+
+    Returns True when a dummy CRYST1 record was added. DSSP/mkdssp can reject
+    AlphaFold/OpenFold-style PDBs that begin directly with ATOM records.
+    """
+
+    added_cryst1 = not _pdb_starts_with_cryst1(source_path)
+    with source_path.open("r", encoding="utf-8", errors="ignore") as source, output_path.open(
+        "w", encoding="utf-8", newline=""
+    ) as output:
+        if added_cryst1:
+            output.write("CRYST1    1.000    1.000    1.000  90.00  90.00  90.00 P 1           1\n")
+        shutil.copyfileobj(source, output)
+    return added_cryst1
+
+
 def compute_secondary_structure(pdb_path: Path, sequence_length: int, flags: Optional[Dict[str, Any]] = None) -> List[str]:
     """Compute per-residue secondary structure labels.
 
@@ -832,7 +872,7 @@ def compute_secondary_structure(pdb_path: Path, sequence_length: int, flags: Opt
             mark_flag(flags, "secondary_structure_method", "unknown_missing_pdb")
         return ["U"] * sequence_length
 
-    dssp_executable = shutil.which("mkdssp") or shutil.which("dssp")
+    dssp_executable = _resolve_dssp_executable()
     if dssp_executable:
         try:
             from Bio.PDB import DSSP, PDBParser  # type: ignore
@@ -850,14 +890,20 @@ def compute_secondary_structure(pdb_path: Path, sequence_length: int, flags: Opt
                     next_index += 1
 
             ss = ["U"] * sequence_length
-            dssp = DSSP(model, str(pdb_path), dssp=dssp_executable)
-            for key in dssp.keys():
-                index = residue_to_index.get(key)
-                if index is None or index >= sequence_length:
-                    continue
-                ss[index] = _map_dssp_code(str(dssp[key][2]))
+            with tempfile.TemporaryDirectory(prefix="scord_dssp_") as tmp_dir:
+                dssp_pdb_path = Path(tmp_dir) / pdb_path.name
+                added_cryst1 = _write_dssp_compatible_pdb(pdb_path, dssp_pdb_path)
+                dssp = DSSP(model, str(dssp_pdb_path), dssp=dssp_executable)
+                for key in dssp.keys():
+                    index = residue_to_index.get(key)
+                    if index is None or index >= sequence_length:
+                        continue
+                    ss[index] = _map_dssp_code(str(dssp[key][2]))
             if flags is not None:
                 mark_flag(flags, "secondary_structure_method", "dssp")
+                mark_flag(flags, "dssp_executable", dssp_executable)
+                if added_cryst1:
+                    mark_flag(flags, "dssp_dummy_cryst1_added", True)
             return ss
         except Exception as exc:
             if flags is not None:

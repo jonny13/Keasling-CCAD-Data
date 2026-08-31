@@ -4,13 +4,6 @@ __pycache__/
 chainA_alignments_json/
 chainA_alignments_pdbs/
 data/
-tmp_per_domain_viz_smoke/
-tmp_rawscore_pairwise_20/
-tmp_rawscore_per_domain_20/
-tmp_rawscore_weighted_pairwise_20/
-tmp_rawscore_weighted_per_domain_20/
-tmp_zscore_pairwise_smoke/
-tmp_zscore_per_domain_smoke/
 foldmason_by_domain_architecture/
 OpenFoldStructures/
 UniDoc/
